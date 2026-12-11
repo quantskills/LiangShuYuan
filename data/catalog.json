@@ -2,10 +2,10 @@
   "generatedAt": "2026-12-11T06:09:55Z",
   "summary": {
     "cohortsCovered": 4,
-    "totalSkills": 122,
-    "totalExternalRepos": 123,
+    "totalSkills": 121,
+    "totalExternalRepos": 122,
     "publicExternalRepos": 122,
-    "privateExternalRepos": 1,
+    "privateExternalRepos": 0,
     "newlyPublishedPublicRepos": 37,
     "openedFromPrivateRepos": 10,
     "existingPublicReposUpdated": 75,
@@ -28,25 +28,6 @@
           "url": "https://github.com/quantskills/skill-a1-lhb-tracking",
           "visibility": "PUBLIC",
           "origin": "update_existing_public"
-        }
-      ]
-    },
-    {
-      "cohort": "LEGACY-2026-01",
-      "cohortLabel": "量枢院一期（2026年5月）",
-      "phaseDir": "phase-01",
-      "taskNumber": "A2",
-      "board": "Skill",
-      "title": "首板低开低吸",
-      "author": "林木茂盛🌳",
-      "score": 70,
-      "grade": null,
-      "orgRepos": [
-        {
-          "name": "alpha-a2-first-limit-up-with-low-open",
-          "url": "https://github.com/quantskills/alpha-a2-first-limit-up-with-low-open",
-          "visibility": "PRIVATE",
-          "origin": "keep_private_add_badge"
         }
       ]
     },

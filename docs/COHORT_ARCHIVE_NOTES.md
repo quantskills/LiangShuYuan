@@ -5,10 +5,9 @@
 ## 1. 架构与迁出汇总
 
 - `quantskills/LiangShuYuan` 不在仓库内部存放 Skill 源码，仅承担量枢院介绍、公开荣誉榜、外部仓库导航与三平台实测策略展厅职责。
-- 量枢院 1～4 期全部 **122 项**验收通过 Skill/Agent 均托管于 `quantskills` 组织外部独立仓库（合计 **123** 个仓库，所有仓库 `README.md` 开头均已写入统一的量枢院醒目标识与成员昵称）：
+- 量枢院 1～4 期 **121 项**公开 Skill/Agent 均托管于 `quantskills` 组织外部独立公开仓库（合计 **122** 个公开仓库，所有仓库 `README.md` 开头均已写入统一的量枢院醒目标识与成员昵称）：
   - **75 个原有 `PUBLIC` 组织仓库**（对应 74 项，二期 `JUL-03` 对应 2 仓）：保留原仓并补充顶部量枢院标识与成员署名。
   - **10 个全量历史扫描干净的原 `PRIVATE` 组织仓库**：已转为 `PUBLIC` 并补充顶部量枢院标识与成员署名。
-  - **1 个原 `PRIVATE` 组织仓库保留私有**：`quantskills/alpha-a2-first-limit-up-with-low-open` 因早期初始提交历史中检出遗留明文凭据，按安全策略跳过公开并保持 `PRIVATE`（已在仓内 `README.md` 补充量枢院标识）。
   - **37 个新建 `PUBLIC` 组织仓库**：将原未入组织的 37 项清洗脱敏 Skill 独立建仓发布至 `quantskills` 组织并统一补充顶部量枢院标识与成员署名。
 - **未单独建 Skill 仓的 11 项通过成果**（纯 EVO/QUBE 策略、重型实验数据包或无效链接）：已在 [三平台实测策略展厅](https://quantskills.github.io/LiangShuYuan/) 中完整展示策略思路与平台实测结论。
 
@@ -54,11 +53,10 @@
 | `LSY-04` | `TS202610304DC56F01` | **裴景峰** | 国债期货曲线分析-基于CTD与转换因子的DV01中性构仓及曲线形态识别 | [`quantskills/skill-lsy-qs-rates-curve-on-demand`](https://github.com/quantskills/skill-lsy-qs-rates-curve-on-demand) |
 | `LSY-04` | `TS20261030DAFB3AFD` | **裴景峰** | 从多头的股指期货的基差管理的优化路径建立指数增强的配置效果 | [`quantskills/skill-lsy-qs-index-futures-basis-research`](https://github.com/quantskills/skill-lsy-qs-index-futures-basis-research) |
 
-## 3. 10 个由私有转为公开的仓库 + 1 个保留私有仓库
+## 3. 10 个由私有转为公开的仓库
 
 | 期次 | 题号/编号 | 作者 | 仓库 | 最终可见性 | 说明 |
 |---|---|---|---|---|---|
-| `LEGACY-2026-01` | `A2` | **林木茂盛🌳** | [`quantskills/alpha-a2-first-limit-up-with-low-open`](https://github.com/quantskills/alpha-a2-first-limit-up-with-low-open) | `PRIVATE` | 早期提交含历史凭据，按安全策略保持私有 |
 | `LEGACY-2026-01` | `F11` | **Tibo今天按了吗** | [`quantskills/alpha-f11-seat-ensemble`](https://github.com/quantskills/alpha-f11-seat-ensemble) | `PUBLIC` | 全量历史无凭据，已转公开并加顶标 |
 | `LEGACY-2026-01` | `F2` | **Stephen_** | [`quantskills/alpha-f001-seat-long-short-disagreement`](https://github.com/quantskills/alpha-f001-seat-long-short-disagreement) | `PUBLIC` | 全量历史无凭据，已转公开并加顶标 |
 | `LEGACY-2026-01` | `F4` | **Tibo今天按了吗** | [`quantskills/alpha-f4-oipd`](https://github.com/quantskills/alpha-f4-oipd) | `PUBLIC` | 全量历史无凭据，已转公开并加顶标 |

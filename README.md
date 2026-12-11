@@ -5,12 +5,12 @@
 [![Showcase](https://img.shields.io/badge/在线策略展厅-QuantStudio%20%7C%20EVO%20%7C%20QUBE-0e6ba8)](https://quantskills.github.io/LiangShuYuan/)
 [![Website](https://img.shields.io/badge/量枢院官网-lsy.quant789.com-0f172a)](https://lsy.quant789.com/)
 [![Honors](https://img.shields.io/badge/公开荣誉榜-lsy.quant789.com%2Fhonors-f59e0b)](https://lsy.quant789.com/honors)
-[![Cohorts](https://img.shields.io/badge/覆盖期次-1～4期（共122项Skill）-10b981)](#往期-skill-总目录)
+[![Cohorts](https://img.shields.io/badge/覆盖期次-1～4期（共121项Skill）-10b981)](#往期-skill-总目录)
 [![Sync](https://img.shields.io/badge/数据快照-2026.12.11-6366f1)](#公开荣誉榜)
 
 <table align="center"><tr>
 <td align="center"><strong>1～4 期</strong><br><sub>已结期覆盖</sub></td>
-<td align="center"><strong>122</strong><br><sub>往期 Skill 总计</sub></td>
+<td align="center"><strong>121</strong><br><sub>往期公开 Skill</sub></td>
 <td align="center"><strong>122</strong><br><sub>外部独立公开仓</sub></td>
 <td align="center"><strong>133</strong><br><sub>三平台实测策略</sub></td>
 <td align="center"><strong>28</strong><br><sub>公开荣誉榜成员</sub></td>
@@ -30,7 +30,7 @@
 
 本仓库作为量枢院成果总入口，**不在本仓库内部存放 Skill 源码**：
 
-- **全量外部独立建仓**：量枢院 1～4 期全部 **122 项**验收通过的 Skill/Agent 均以独立仓库形式托管于 [quantskills 组织仓库列表](https://github.com/orgs/quantskills/repositories)（共 123 个仓库，其中 122 个公开仓，1 个因早期历史保护保持私有）。每个量枢院成员仓库的 `README.md` 开头均带有统一的**量枢院醒目标识、所属期次与成员署名**。
+- **全量外部独立建仓**：量枢院 1～4 期 **121 项**公开 Skill/Agent 均以独立公开仓库形式托管于 [quantskills 组织仓库列表](https://github.com/orgs/quantskills/repositories)（共 122 个公开仓，二期 `JUL-03` 对应 2 仓）。每个量枢院成员仓库的 `README.md` 开头均带有统一的**量枢院醒目标识、所属期次与成员署名**。
 - **三平台实测策略展厅**：访问 [量枢院三平台实测策略展厅](https://quantskills.github.io/LiangShuYuan/)，可按 **QuantStudio**、**EVO**、**QUBE** 三大运行平台与 1～4 期次检索浏览全部 **133 项**可跑通策略的研究逻辑与实测结论。
 - **安全与合规边界**：所有新迁出及由私有转公开的仓库均已完成脱敏与全量提交历史密钥扫描，纯研究与教育用途，不构成投资建议。详细迁出与清洗记录见 [`docs/COHORT_ARCHIVE_NOTES.md`](./docs/COHORT_ARCHIVE_NOTES.md)。
 
@@ -204,25 +204,24 @@
 <a id="往期-skill-总目录"></a>
 ## 📚 往期 Skill 总目录（1～4 期）
 
-| 期次 | 状态 | 往期 Skill 总数 | 外部独立公开仓 | 保留私有仓 |
-|---|---:|---:|---:|---:|
-| [量枢院一期（2026年5月）](#phase-01) | 已结期 | **22** | **21** | 1 |
-| [量枢院二期（2026年7月）](#phase-02) | 已结期 | **44** | **44** | 0 |
-| [量枢院三期（2026年8月）](#phase-03) | 已结期 | **22** | **22** | 0 |
-| [量枢院四期（2026年11月）](#phase-04) | 已结期 | **34** | **34** | 0 |
+| 期次 | 状态 | 公开 Skill 数 | 外部独立公开仓 | 说明 |
+|---|---:|---:|---:|---|
+| [量枢院一期（2026年5月）](#phase-01) | 已结期 | **21** | **21** | 全部公开可访问 |
+| [量枢院二期（2026年7月）](#phase-02) | 已结期 | **44** | **45** | 含 `JUL-03` 对应 2 仓 |
+| [量枢院三期（2026年8月）](#phase-03) | 已结期 | **22** | **22** | 全部公开可访问 |
+| [量枢院四期（2026年11月）](#phase-04) | 已结期 | **34** | **34** | 全部公开可访问 |
 | **量枢院五期（2026年12月）** | 选题申报中 | *进行中* | — | 已发布 QuantStudio 40 题 / EVO 20 题 / QUBE 20 题（2026-12-17 开工） |
-| **合计（1～4 期已结期）** | — | **122** | **121 项（122 仓）** | **1** |
+| **合计（1～4 期已结期）** | — | **121** | **122** | 100% 外部公开独立仓 |
 
 <a id="phase-01"></a>
-### 量枢院一期（2026年5月）（共 22 项）
+### 量枢院一期（2026年5月）（共 21 项）
 
 <details open>
-<summary>展开/收起 量枢院一期（2026年5月） 完整 Skill 列表（22 项）</summary>
+<summary>展开/收起 量枢院一期（2026年5月） 完整 Skill 列表（21 项）</summary>
 
 | 编号 | 名称 | 作者 | 板块/题号 | 评分 | 外部独立仓库 |
 |---|---|---|---|:---:|---|
 | `A1` | 龙虎榜资金追踪 | **Duzey** | `Skill` | 86 | [`quantskills/skill-a1-lhb-tracking`](https://github.com/quantskills/skill-a1-lhb-tracking) |
-| `A2` | 首板低开低吸 | **林木茂盛🌳** | `Skill` | 70 | [`quantskills/alpha-a2-first-limit-up-with-low-open`](https://github.com/quantskills/alpha-a2-first-limit-up-with-low-open) 🔒 *(私有)* |
 | `A3` | 连板龙头接力 | **了不起的阿斗** | `Skill` | 65 | [`quantskills/skill-alpha-a3-streak-leader-relay`](https://github.com/quantskills/skill-alpha-a3-streak-leader-relay) |
 | `A5` | 涨停炸板回封 | **王哲** | `Skill` | 80 | [`quantskills/skill-lsy-a5-limitup-reopen-alpha`](https://github.com/quantskills/skill-lsy-a5-limitup-reopen-alpha) |
 | `A6` | 游资席位协同 | **Zenith_dj** | `Skill` | 80 | [`quantskills/skill-alpha-a06-hotmoney-reversal`](https://github.com/quantskills/skill-alpha-a06-hotmoney-reversal) |
@@ -398,7 +397,7 @@ LiangShuYuan/
 │       └── honors.json             # 公开荣誉榜快照
 ├── data/
 │   ├── honors.json                 # 同步自 https://lsy.quant789.com/api/v1/honors 的公开荣誉快照
-│   └── catalog.json                # 1～4 期全部 122 项 Skill 与外部组织仓库映射清单
+│   └── catalog.json                # 1～4 期 121 项公开 Skill 与外部组织仓库映射清单
 ├── scripts/
 │   └── sync_honors.py              # 一键刷新公开荣誉榜（同步更新 README.md 与 site/data/honors.json）
 └── docs/
