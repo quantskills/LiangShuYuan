@@ -14,7 +14,6 @@
     stats: null,
     honors: null,
     filtered: [],
-    activeDrawerIndex: -1,
   };
 
   const COHORT_ORDER = {
@@ -27,17 +26,14 @@
   const PLATFORM_INFO = {
     QuantStudio: {
       cls: "banner-qs",
-      badgeCls: "badge-qs",
       text: "QuantStudio 本地 AI 量化工作台：覆盖 3～4 期实测复跑通过 42 项（期货 CTA、风控执行、因子监控与交易助手）及 1～2 期 PandaData/QuantStudio 共创归档 66 项。",
     },
     EVO: {
       cls: "banner-evo",
-      badgeCls: "badge-evo",
       text: "EVO 演化研究引擎：20 项实测通过策略，聚焦 AI 策略搜索、红队反例检验、策略生命周期管理、同质化检测、动态资金分配与交易成本失效边界。",
     },
     QUBE: {
       cls: "banner-qube",
-      badgeCls: "badge-qube",
       text: "QUBE 原生回测与仿真引擎：三期 5 项通过验收（分时突破、波动压缩、公告与财报风控、K 线形态匹配）；量枢院五期已重开 QUBE 原生赛道 20 题（11 项已认领，2026-12-17 开工）。",
     },
   };
@@ -75,7 +71,6 @@
       btn.setAttribute("aria-pressed", String(active));
     });
     if (state.view === "honors") {
-      closeDrawer();
       renderHonors();
     }
     if (location.hash !== "#" + state.view) {
@@ -148,12 +143,10 @@
     empty.hidden = true;
 
     const frag = document.createDocumentFragment();
-    state.filtered.forEach((s, idx) => {
-      const card = document.createElement("button");
-      card.type = "button";
+    state.filtered.forEach((s) => {
+      const card = document.createElement("article");
       card.className = "strategy-card";
       card.dataset.platform = s.platform;
-      card.dataset.index = String(idx);
       card.innerHTML = `
         <div class="card-head">
           <div class="card-tags">
@@ -164,80 +157,19 @@
         </div>
         <h3 class="card-title">${escapeHtml(s.title)}</h3>
         <p class="card-summary">${escapeHtml(s.summary)}</p>
+        <div class="card-verify-box">
+          <div class="verify-chip">${escapeHtml(s.verificationMode)}</div>
+          <p class="card-verify-note">${escapeHtml(s.verificationNote)}</p>
+        </div>
         <div class="card-foot">
-          <span class="verify-chip" title="${escapeHtml(s.verificationMode)}">${escapeHtml(s.verificationMode)}</span>
           <span class="domain-label">${escapeHtml(s.domain)}</span>
+          <span class="domain-label">${escapeHtml(s.author)}</span>
         </div>
       `;
-      card.addEventListener("click", () => openDrawer(idx));
       frag.appendChild(card);
     });
     grid.innerHTML = "";
     grid.appendChild(frag);
-  }
-
-  function openDrawer(index) {
-    if (index < 0 || index >= state.filtered.length) return;
-    state.activeDrawerIndex = index;
-    const s = state.filtered[index];
-
-    $("drawerBadges").innerHTML = `
-      <span class="engine-badge ${platformBadgeClass(s.platform)}">${escapeHtml(s.platform)}</span>
-      <span class="cohort-chip">${escapeHtml(s.cohortName)}</span>
-      <span class="score-pill grade-${escapeHtml(s.grade || "A")}">${escapeHtml(formatScore(s))}</span>
-    `;
-
-    $("drawerPrev").disabled = index <= 0;
-    $("drawerNext").disabled = index >= state.filtered.length - 1;
-
-    $("drawerContent").innerHTML = `
-      <h2 id="drawerTitle" class="drawer-title">${escapeHtml(s.title)}</h2>
-
-      <div class="drawer-facts">
-        <div class="fact-item">
-          <span>运行平台</span>
-          <strong>${escapeHtml(s.platform)}</strong>
-        </div>
-        <div class="fact-item">
-          <span>课题 / 任务编号</span>
-          <strong class="mono">${escapeHtml(s.code)}</strong>
-        </div>
-        <div class="fact-item">
-          <span>研究领域</span>
-          <strong>${escapeHtml(s.domain)}</strong>
-        </div>
-        <div class="fact-item">
-          <span>公开贡献者</span>
-          <strong>${escapeHtml(s.author)}</strong>
-        </div>
-      </div>
-
-      <div class="dossier-block">
-        <h3>策略定位与核心思路</h3>
-        <p>${escapeHtml(s.summary)}</p>
-      </div>
-
-      <div class="dossier-block dossier-verify">
-        <h3>平台实测验证结论 · ${escapeHtml(s.verificationMode)}</h3>
-        <p>${escapeHtml(s.verificationNote)}</p>
-      </div>
-
-      <div class="no-source-notice">
-        <strong>无源码公开边界说明：</strong>本页面仅展示该策略在 <strong>${escapeHtml(s.platform)}</strong> 平台上的实测跑通档案、研究方向与适用边界，不提供任何策略代码、参数脚本或附件下载。研究结论受历史样本期与交易成本假设约束，不构成投资建议。
-      </div>
-    `;
-
-    $("drawerBackdrop").hidden = false;
-    $("strategyDrawer").hidden = false;
-    document.body.style.overflow = "hidden";
-    $("drawerClose").focus();
-  }
-
-  function closeDrawer() {
-    $("drawerBackdrop").hidden = true;
-    $("strategyDrawer").hidden = true;
-    document.body.style.overflow = "";
-    state.activeDrawerIndex = -1;
   }
 
   function renderHonors() {
@@ -248,9 +180,7 @@
     const isOverall = scope === "overall";
 
     $("thAchievement").hidden = !isOverall;
-    $("thBio").hidden = !isOverall;
 
-    // Podium for top 3 with positive points
     const top3 = ranking.filter((r) => r.points > 0).slice(0, 3);
     const medals = ["NO.1 · 榜首", "NO.2 · 榜眼", "NO.3 · 探花"];
     $("honorsPodium").innerHTML = top3
@@ -263,7 +193,6 @@
           </div>
           <div class="podium-name">${escapeHtml(r.nickname)}</div>
           <div class="podium-meta mono">${escapeHtml(r.memberNumber)} · ${r.scoredResultCount} 项计分成果${r.achievement ? " · " + escapeHtml(r.achievement.name) : ""}</div>
-          ${isOverall && r.bio ? `<p class="podium-bio">${escapeHtml(r.bio)}</p>` : ""}
         </article>
       `
       )
@@ -274,7 +203,6 @@
         const achCell = isOverall
           ? `<td><span class="ach-tag">${escapeHtml((r.achievement && r.achievement.name) || "—")}</span></td>`
           : "";
-        const bioCell = isOverall ? `<td>${escapeHtml(r.bio || "—")}</td>` : "";
         const medal = r.rank === 1 ? "🥇 1" : r.rank === 2 ? "🥈 2" : r.rank === 3 ? "🥉 3" : String(r.rank);
         return `
           <tr>
@@ -284,7 +212,6 @@
             ${achCell}
             <td class="col-num"><strong>${r.points}</strong></td>
             <td class="col-num">${r.scoredResultCount}</td>
-            ${bioCell}
           </tr>
         `;
       })
@@ -304,7 +231,6 @@
     $("cntEVO").textContent = String(stats.platforms.EVO || 0);
     $("cntQUBE").textContent = String(stats.platforms.QUBE || 0);
 
-    // Populate domain dropdown
     const domainSel = $("domainSelect");
     Object.entries(stats.domains)
       .sort((a, b) => b[1] - a[1])
@@ -315,7 +241,6 @@
         domainSel.appendChild(opt);
       });
 
-    // Honors summary
     if (state.honors && state.honors.overall) {
       const rank = state.honors.overall.ranking || [];
       $("navHonorsCount").textContent = String(rank.length);
@@ -404,26 +329,12 @@
     $("resetBtn").addEventListener("click", resetAll);
     $("emptyResetBtn").addEventListener("click", resetAll);
 
-    // Honors scope tabs
     document.querySelectorAll("#honorsTabs .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.honorsScope = btn.dataset.honorsScope;
         document.querySelectorAll("#honorsTabs .pill").forEach((b) => b.classList.toggle("is-active", b === btn));
         renderHonors();
       });
-    });
-
-    // Drawer controls & keyboard navigation
-    $("drawerClose").addEventListener("click", closeDrawer);
-    $("drawerBackdrop").addEventListener("click", closeDrawer);
-    $("drawerPrev").addEventListener("click", () => openDrawer(state.activeDrawerIndex - 1));
-    $("drawerNext").addEventListener("click", () => openDrawer(state.activeDrawerIndex + 1));
-
-    document.addEventListener("keydown", (e) => {
-      if ($("strategyDrawer").hidden) return;
-      if (e.key === "Escape") closeDrawer();
-      if (e.key === "ArrowLeft" && state.activeDrawerIndex > 0) openDrawer(state.activeDrawerIndex - 1);
-      if (e.key === "ArrowRight" && state.activeDrawerIndex < state.filtered.length - 1) openDrawer(state.activeDrawerIndex + 1);
     });
   }
 

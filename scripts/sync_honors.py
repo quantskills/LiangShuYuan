@@ -57,16 +57,13 @@ def render_honors_markdown(honors: dict) -> str:
     lines.append("")
     lines.append("### 累计积分总榜")
     lines.append("")
-    lines.append("| 排名 | 成员昵称 | 编号 | 成就等级 | 累计积分 | 计分成果数 | 个人宣言 |")
-    lines.append("|:---:|---|---|:---:|---:|---:|---|")
+    lines.append("| 排名 | 成员昵称 | 编号 | 成就等级 | 累计积分 | 计分成果数 |")
+    lines.append("|:---:|---|---|:---:|---:|---:|")
     for r in ranking:
         ach = (r.get("achievement") or {}).get("name") or "—"
-        bio = esc(r.get("bio"))
-        if len(bio) > 54:
-            bio = bio[:53] + "…"
         lines.append(
             f"| {medal(r['rank'])} | **{esc(r['nickname'])}** | `{esc(r['memberNumber'])}` | "
-            f"{esc(ach)} | **{r['points']}** | {r['scoredResultCount']} | {bio} |"
+            f"{esc(ach)} | **{r['points']}** | {r['scoredResultCount']} |"
         )
     lines.append("")
     lines.append("### 分期荣誉榜（1～4 期）")
@@ -98,7 +95,11 @@ def fetch_honors() -> dict:
     for key, url in ENDPOINTS.items():
         req = urllib.request.Request(url, headers={"User-Agent": "LiangShuYuan-Honors-Sync/1.0"})
         with urllib.request.urlopen(req, timeout=20) as resp:
-            out[key] = json.loads(resp.read().decode("utf-8"))["data"]
+            data = json.loads(resp.read().decode("utf-8"))["data"]
+        # Strip personal bio fields before persisting or displaying
+        for r in data.get("ranking", []):
+            r.pop("bio", None)
+        out[key] = data
     return out
 
 

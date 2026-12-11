@@ -1,6 +1,6 @@
 {
   "overall": {
-    "generatedAt": "2026-12-11T04:41:46.987Z",
+    "generatedAt": "2026-12-11T04:56:53.917Z",
     "publication": {
       "state": "PUBLISHED",
       "phase": null,
@@ -52,7 +52,6 @@
         "rank": 1,
         "memberNumber": "M005",
         "nickname": "易斋",
-        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
         "points": 836,
         "scoredResultCount": 11,
         "achievement": {
@@ -65,7 +64,6 @@
         "rank": 2,
         "memberNumber": "M006",
         "nickname": "熊出来没",
-        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
         "points": 720,
         "scoredResultCount": 9,
         "achievement": {
@@ -78,7 +76,6 @@
         "rank": 3,
         "memberNumber": "M015",
         "nickname": "了不起的阿斗",
-        "bio": "天空没有极限",
         "points": 707,
         "scoredResultCount": 9,
         "achievement": {
@@ -91,7 +88,6 @@
         "rank": 4,
         "memberNumber": "M016",
         "nickname": "logan",
-        "bio": null,
         "points": 685,
         "scoredResultCount": 9,
         "achievement": {
@@ -104,7 +100,6 @@
         "rank": 5,
         "memberNumber": "M004",
         "nickname": "Duzey",
-        "bio": null,
         "points": 635,
         "scoredResultCount": 9,
         "achievement": {
@@ -117,7 +112,6 @@
         "rank": 6,
         "memberNumber": "M014",
         "nickname": "林木茂盛🌳",
-        "bio": "第一届因子大赛收益率榜冠军🏆",
         "points": 584,
         "scoredResultCount": 8,
         "achievement": {
@@ -130,7 +124,6 @@
         "rank": 7,
         "memberNumber": "M009",
         "nickname": "Zenith_dj",
-        "bio": "AI+量化积极探索者",
         "points": 559,
         "scoredResultCount": 7,
         "achievement": {
@@ -143,7 +136,6 @@
         "rank": 8,
         "memberNumber": "M022",
         "nickname": "甫子君",
-        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
         "points": 479,
         "scoredResultCount": 7,
         "achievement": {
@@ -156,7 +148,6 @@
         "rank": 9,
         "memberNumber": "M008",
         "nickname": "德州扑大火🔥",
-        "bio": null,
         "points": 462,
         "scoredResultCount": 7,
         "achievement": {
@@ -169,7 +160,6 @@
         "rank": 10,
         "memberNumber": "M024",
         "nickname": "Roland",
-        "bio": null,
         "points": 437,
         "scoredResultCount": 6,
         "achievement": {
@@ -182,7 +172,6 @@
         "rank": 11,
         "memberNumber": "M018",
         "nickname": "房铎",
-        "bio": null,
         "points": 391,
         "scoredResultCount": 6,
         "achievement": {
@@ -195,7 +184,6 @@
         "rank": 12,
         "memberNumber": "M010",
         "nickname": "李其鸿",
-        "bio": "牛来。",
         "points": 360,
         "scoredResultCount": 5,
         "achievement": {
@@ -208,7 +196,6 @@
         "rank": 13,
         "memberNumber": "MB-2026-03-021",
         "nickname": "Xyy",
-        "bio": null,
         "points": 331,
         "scoredResultCount": 4,
         "achievement": {
@@ -221,7 +208,6 @@
         "rank": 14,
         "memberNumber": "M002",
         "nickname": "Stephen_",
-        "bio": null,
         "points": 323,
         "scoredResultCount": 4,
         "achievement": {
@@ -234,7 +220,6 @@
         "rank": 15,
         "memberNumber": "M011",
         "nickname": "直方大利",
-        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
         "points": 315,
         "scoredResultCount": 4,
         "achievement": {
@@ -247,7 +232,6 @@
         "rank": 16,
         "memberNumber": "M017",
         "nickname": "Tibo今天按了吗",
-        "bio": "Tibo大善人",
         "points": 307,
         "scoredResultCount": 4,
         "achievement": {
@@ -260,7 +244,6 @@
         "rank": 17,
         "memberNumber": "M013",
         "nickname": "王哲",
-        "bio": null,
         "points": 262,
         "scoredResultCount": 3,
         "achievement": {
@@ -273,7 +256,6 @@
         "rank": 18,
         "memberNumber": "M030",
         "nickname": "Jahseh",
-        "bio": null,
         "points": 255,
         "scoredResultCount": 4,
         "achievement": {
@@ -286,7 +268,6 @@
         "rank": 19,
         "memberNumber": "M012",
         "nickname": "🍀Julie🍀",
-        "bio": null,
         "points": 245,
         "scoredResultCount": 3,
         "achievement": {
@@ -299,7 +280,6 @@
         "rank": 20,
         "memberNumber": "M026",
         "nickname": "Frocir",
-        "bio": "HIT软件工程，腾讯架构师同盟会员",
         "points": 229,
         "scoredResultCount": 3,
         "achievement": {
@@ -312,7 +292,6 @@
         "rank": 21,
         "memberNumber": "MB-2026-03-010",
         "nickname": "裴景峰",
-        "bio": null,
         "points": 171,
         "scoredResultCount": 3,
         "achievement": {
@@ -325,7 +304,6 @@
         "rank": 22,
         "memberNumber": "MB-2026-03-017",
         "nickname": "董宏伟",
-        "bio": null,
         "points": 86,
         "scoredResultCount": 1,
         "achievement": {
@@ -338,7 +316,6 @@
         "rank": 23,
         "memberNumber": "MB-2026-03-024",
         "nickname": "久思",
-        "bio": null,
         "points": 84,
         "scoredResultCount": 1,
         "achievement": {
@@ -351,7 +328,6 @@
         "rank": 24,
         "memberNumber": "M003",
         "nickname": "ELVES郭建林",
-        "bio": null,
         "points": 63,
         "scoredResultCount": 1,
         "achievement": {
@@ -364,7 +340,6 @@
         "rank": 25,
         "memberNumber": "M019",
         "nickname": "春和景明",
-        "bio": null,
         "points": 63,
         "scoredResultCount": 1,
         "achievement": {
@@ -377,7 +352,6 @@
         "rank": 26,
         "memberNumber": "MB-2026-03-012",
         "nickname": "Ö",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -390,7 +364,6 @@
         "rank": 27,
         "memberNumber": "MB-2026-03-018",
         "nickname": "Theobald",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -403,7 +376,6 @@
         "rank": 28,
         "memberNumber": "MB-2026-03-019",
         "nickname": "没有名字",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -1392,7 +1364,7 @@
     ]
   },
   "LEGACY-2026-01": {
-    "generatedAt": "2026-12-11T04:41:47.116Z",
+    "generatedAt": "2026-12-11T04:56:54.043Z",
     "publication": {
       "state": "PUBLISHED",
       "phase": "CLOSED",
@@ -1450,7 +1422,6 @@
         "rank": 1,
         "memberNumber": "M006",
         "nickname": "熊出来没",
-        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
         "points": 250,
         "scoredResultCount": 3,
         "achievement": {
@@ -1463,7 +1434,6 @@
         "rank": 2,
         "memberNumber": "M015",
         "nickname": "了不起的阿斗",
-        "bio": "天空没有极限",
         "points": 210,
         "scoredResultCount": 3,
         "achievement": {
@@ -1476,7 +1446,6 @@
         "rank": 3,
         "memberNumber": "M009",
         "nickname": "Zenith_dj",
-        "bio": "AI+量化积极探索者",
         "points": 171,
         "scoredResultCount": 2,
         "achievement": {
@@ -1489,7 +1458,6 @@
         "rank": 4,
         "memberNumber": "M017",
         "nickname": "Tibo今天按了吗",
-        "bio": "Tibo大善人",
         "points": 132,
         "scoredResultCount": 2,
         "achievement": {
@@ -1502,7 +1470,6 @@
         "rank": 5,
         "memberNumber": "M002",
         "nickname": "Stephen_",
-        "bio": null,
         "points": 89,
         "scoredResultCount": 1,
         "achievement": {
@@ -1515,7 +1482,6 @@
         "rank": 6,
         "memberNumber": "M004",
         "nickname": "Duzey",
-        "bio": null,
         "points": 86,
         "scoredResultCount": 1,
         "achievement": {
@@ -1528,7 +1494,6 @@
         "rank": 7,
         "memberNumber": "M013",
         "nickname": "王哲",
-        "bio": null,
         "points": 80,
         "scoredResultCount": 1,
         "achievement": {
@@ -1541,7 +1506,6 @@
         "rank": 8,
         "memberNumber": "M018",
         "nickname": "房铎",
-        "bio": null,
         "points": 80,
         "scoredResultCount": 1,
         "achievement": {
@@ -1554,7 +1518,6 @@
         "rank": 9,
         "memberNumber": "M008",
         "nickname": "德州扑大火🔥",
-        "bio": null,
         "points": 79,
         "scoredResultCount": 1,
         "achievement": {
@@ -1567,7 +1530,6 @@
         "rank": 10,
         "memberNumber": "M012",
         "nickname": "🍀Julie🍀",
-        "bio": null,
         "points": 75,
         "scoredResultCount": 1,
         "achievement": {
@@ -1580,7 +1542,6 @@
         "rank": 11,
         "memberNumber": "M011",
         "nickname": "直方大利",
-        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
         "points": 70,
         "scoredResultCount": 1,
         "achievement": {
@@ -1593,7 +1554,6 @@
         "rank": 12,
         "memberNumber": "M014",
         "nickname": "林木茂盛🌳",
-        "bio": "第一届因子大赛收益率榜冠军🏆",
         "points": 70,
         "scoredResultCount": 1,
         "achievement": {
@@ -1606,7 +1566,6 @@
         "rank": 13,
         "memberNumber": "M003",
         "nickname": "ELVES郭建林",
-        "bio": null,
         "points": 63,
         "scoredResultCount": 1,
         "achievement": {
@@ -1619,7 +1578,6 @@
         "rank": 14,
         "memberNumber": "M019",
         "nickname": "春和景明",
-        "bio": null,
         "points": 63,
         "scoredResultCount": 1,
         "achievement": {
@@ -1632,7 +1590,6 @@
         "rank": 15,
         "memberNumber": "M010",
         "nickname": "李其鸿",
-        "bio": "牛来。",
         "points": 61,
         "scoredResultCount": 1,
         "achievement": {
@@ -1645,7 +1602,6 @@
         "rank": 16,
         "memberNumber": "M005",
         "nickname": "易斋",
-        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -1658,7 +1614,6 @@
         "rank": 17,
         "memberNumber": "M016",
         "nickname": "logan",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -1987,7 +1942,7 @@
     ]
   },
   "LEGACY-2026-02": {
-    "generatedAt": "2026-12-11T04:41:47.221Z",
+    "generatedAt": "2026-12-11T04:56:54.157Z",
     "publication": {
       "state": "PUBLISHED",
       "phase": "CLOSED",
@@ -2045,7 +2000,6 @@
         "rank": 1,
         "memberNumber": "M005",
         "nickname": "易斋",
-        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
         "points": 428,
         "scoredResultCount": 5,
         "achievement": {
@@ -2058,7 +2012,6 @@
         "rank": 2,
         "memberNumber": "M016",
         "nickname": "logan",
-        "bio": null,
         "points": 282,
         "scoredResultCount": 3,
         "achievement": {
@@ -2071,7 +2024,6 @@
         "rank": 3,
         "memberNumber": "M014",
         "nickname": "林木茂盛🌳",
-        "bio": "第一届因子大赛收益率榜冠军🏆",
         "points": 274,
         "scoredResultCount": 3,
         "achievement": {
@@ -2084,7 +2036,6 @@
         "rank": 4,
         "memberNumber": "M015",
         "nickname": "了不起的阿斗",
-        "bio": "天空没有极限",
         "points": 273,
         "scoredResultCount": 3,
         "achievement": {
@@ -2097,7 +2048,6 @@
         "rank": 5,
         "memberNumber": "M022",
         "nickname": "甫子君",
-        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
         "points": 248,
         "scoredResultCount": 3,
         "achievement": {
@@ -2110,7 +2060,6 @@
         "rank": 6,
         "memberNumber": "M011",
         "nickname": "直方大利",
-        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
         "points": 194,
         "scoredResultCount": 2,
         "achievement": {
@@ -2123,7 +2072,6 @@
         "rank": 7,
         "memberNumber": "M009",
         "nickname": "Zenith_dj",
-        "bio": "AI+量化积极探索者",
         "points": 188,
         "scoredResultCount": 2,
         "achievement": {
@@ -2136,7 +2084,6 @@
         "rank": 8,
         "memberNumber": "M010",
         "nickname": "李其鸿",
-        "bio": "牛来。",
         "points": 185,
         "scoredResultCount": 2,
         "achievement": {
@@ -2149,7 +2096,6 @@
         "rank": 9,
         "memberNumber": "M026",
         "nickname": "Frocir",
-        "bio": "HIT软件工程，腾讯架构师同盟会员",
         "points": 185,
         "scoredResultCount": 2,
         "achievement": {
@@ -2162,7 +2108,6 @@
         "rank": 10,
         "memberNumber": "M008",
         "nickname": "德州扑大火🔥",
-        "bio": null,
         "points": 183,
         "scoredResultCount": 2,
         "achievement": {
@@ -2175,7 +2120,6 @@
         "rank": 11,
         "memberNumber": "MB-2026-03-021",
         "nickname": "Xyy",
-        "bio": null,
         "points": 183,
         "scoredResultCount": 2,
         "achievement": {
@@ -2188,7 +2132,6 @@
         "rank": 12,
         "memberNumber": "M013",
         "nickname": "王哲",
-        "bio": null,
         "points": 182,
         "scoredResultCount": 2,
         "achievement": {
@@ -2201,7 +2144,6 @@
         "rank": 13,
         "memberNumber": "M006",
         "nickname": "熊出来没",
-        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
         "points": 177,
         "scoredResultCount": 2,
         "achievement": {
@@ -2214,7 +2156,6 @@
         "rank": 14,
         "memberNumber": "M017",
         "nickname": "Tibo今天按了吗",
-        "bio": "Tibo大善人",
         "points": 175,
         "scoredResultCount": 2,
         "achievement": {
@@ -2227,7 +2168,6 @@
         "rank": 15,
         "memberNumber": "M012",
         "nickname": "🍀Julie🍀",
-        "bio": null,
         "points": 170,
         "scoredResultCount": 2,
         "achievement": {
@@ -2240,7 +2180,6 @@
         "rank": 16,
         "memberNumber": "M018",
         "nickname": "房铎",
-        "bio": null,
         "points": 162,
         "scoredResultCount": 2,
         "achievement": {
@@ -2253,7 +2192,6 @@
         "rank": 17,
         "memberNumber": "M004",
         "nickname": "Duzey",
-        "bio": null,
         "points": 150,
         "scoredResultCount": 2,
         "achievement": {
@@ -2266,7 +2204,6 @@
         "rank": 18,
         "memberNumber": "M030",
         "nickname": "Jahseh",
-        "bio": null,
         "points": 92,
         "scoredResultCount": 1,
         "achievement": {
@@ -2279,7 +2216,6 @@
         "rank": 19,
         "memberNumber": "M024",
         "nickname": "Roland",
-        "bio": null,
         "points": 90,
         "scoredResultCount": 1,
         "achievement": {
@@ -2292,7 +2228,6 @@
         "rank": 20,
         "memberNumber": "M002",
         "nickname": "Stephen_",
-        "bio": null,
         "points": 89,
         "scoredResultCount": 1,
         "achievement": {
@@ -2966,7 +2901,7 @@
     ]
   },
   "LSY-03": {
-    "generatedAt": "2026-12-11T04:41:47.347Z",
+    "generatedAt": "2026-12-11T04:56:54.284Z",
     "publication": {
       "state": "PUBLISHED",
       "phase": "CLOSED",
@@ -3024,7 +2959,6 @@
         "rank": 1,
         "memberNumber": "M016",
         "nickname": "logan",
-        "bio": null,
         "points": 265,
         "scoredResultCount": 3,
         "achievement": {
@@ -3037,7 +2971,6 @@
         "rank": 2,
         "memberNumber": "M005",
         "nickname": "易斋",
-        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
         "points": 250,
         "scoredResultCount": 3,
         "achievement": {
@@ -3050,7 +2983,6 @@
         "rank": 3,
         "memberNumber": "M004",
         "nickname": "Duzey",
-        "bio": null,
         "points": 243,
         "scoredResultCount": 3,
         "achievement": {
@@ -3063,7 +2995,6 @@
         "rank": 4,
         "memberNumber": "M024",
         "nickname": "Roland",
-        "bio": null,
         "points": 187,
         "scoredResultCount": 2,
         "achievement": {
@@ -3076,7 +3007,6 @@
         "rank": 5,
         "memberNumber": "M006",
         "nickname": "熊出来没",
-        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
         "points": 182,
         "scoredResultCount": 2,
         "achievement": {
@@ -3089,7 +3019,6 @@
         "rank": 6,
         "memberNumber": "MB-2026-03-021",
         "nickname": "Xyy",
-        "bio": null,
         "points": 94,
         "scoredResultCount": 1,
         "achievement": {
@@ -3102,7 +3031,6 @@
         "rank": 7,
         "memberNumber": "M015",
         "nickname": "了不起的阿斗",
-        "bio": "天空没有极限",
         "points": 89,
         "scoredResultCount": 1,
         "achievement": {
@@ -3115,7 +3043,6 @@
         "rank": 8,
         "memberNumber": "M008",
         "nickname": "德州扑大火🔥",
-        "bio": null,
         "points": 88,
         "scoredResultCount": 1,
         "achievement": {
@@ -3128,7 +3055,6 @@
         "rank": 9,
         "memberNumber": "M002",
         "nickname": "Stephen_",
-        "bio": null,
         "points": 86,
         "scoredResultCount": 1,
         "achievement": {
@@ -3141,7 +3067,6 @@
         "rank": 10,
         "memberNumber": "MB-2026-03-017",
         "nickname": "董宏伟",
-        "bio": null,
         "points": 86,
         "scoredResultCount": 1,
         "achievement": {
@@ -3154,7 +3079,6 @@
         "rank": 11,
         "memberNumber": "M014",
         "nickname": "林木茂盛🌳",
-        "bio": "第一届因子大赛收益率榜冠军🏆",
         "points": 84,
         "scoredResultCount": 1,
         "achievement": {
@@ -3167,7 +3091,6 @@
         "rank": 12,
         "memberNumber": "M022",
         "nickname": "甫子君",
-        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
         "points": 84,
         "scoredResultCount": 1,
         "achievement": {
@@ -3180,7 +3103,6 @@
         "rank": 13,
         "memberNumber": "MB-2026-03-024",
         "nickname": "久思",
-        "bio": null,
         "points": 84,
         "scoredResultCount": 1,
         "achievement": {
@@ -3193,7 +3115,6 @@
         "rank": 14,
         "memberNumber": "M009",
         "nickname": "Zenith_dj",
-        "bio": "AI+量化积极探索者",
         "points": 81,
         "scoredResultCount": 1,
         "achievement": {
@@ -3206,7 +3127,6 @@
         "rank": 15,
         "memberNumber": "M018",
         "nickname": "房铎",
-        "bio": null,
         "points": 77,
         "scoredResultCount": 1,
         "achievement": {
@@ -3219,7 +3139,6 @@
         "rank": 16,
         "memberNumber": "M010",
         "nickname": "李其鸿",
-        "bio": "牛来。",
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3232,7 +3151,6 @@
         "rank": 17,
         "memberNumber": "M013",
         "nickname": "王哲",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3245,7 +3163,6 @@
         "rank": 18,
         "memberNumber": "M017",
         "nickname": "Tibo今天按了吗",
-        "bio": "Tibo大善人",
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3258,7 +3175,6 @@
         "rank": 19,
         "memberNumber": "M026",
         "nickname": "Frocir",
-        "bio": "HIT软件工程，腾讯架构师同盟会员",
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3271,7 +3187,6 @@
         "rank": 20,
         "memberNumber": "MB-2026-03-010",
         "nickname": "裴景峰",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3284,7 +3199,6 @@
         "rank": 21,
         "memberNumber": "MB-2026-03-012",
         "nickname": "Ö",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3297,7 +3211,6 @@
         "rank": 22,
         "memberNumber": "MB-2026-03-018",
         "nickname": "Theobald",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3310,7 +3223,6 @@
         "rank": 23,
         "memberNumber": "MB-2026-03-019",
         "nickname": "没有名字",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3323,7 +3235,7 @@
     "publications": []
   },
   "LSY-04": {
-    "generatedAt": "2026-12-11T04:41:47.448Z",
+    "generatedAt": "2026-12-11T04:56:54.392Z",
     "publication": {
       "state": "PUBLISHED",
       "phase": "CLOSED",
@@ -3381,7 +3293,6 @@
         "rank": 1,
         "memberNumber": "MB-2026-03-010",
         "nickname": "裴景峰",
-        "bio": null,
         "points": 171,
         "scoredResultCount": 3,
         "achievement": {
@@ -3394,7 +3305,6 @@
         "rank": 2,
         "memberNumber": "M030",
         "nickname": "Jahseh",
-        "bio": null,
         "points": 163,
         "scoredResultCount": 3,
         "achievement": {
@@ -3407,7 +3317,6 @@
         "rank": 3,
         "memberNumber": "M024",
         "nickname": "Roland",
-        "bio": null,
         "points": 160,
         "scoredResultCount": 3,
         "achievement": {
@@ -3420,7 +3329,6 @@
         "rank": 4,
         "memberNumber": "M005",
         "nickname": "易斋",
-        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
         "points": 158,
         "scoredResultCount": 3,
         "achievement": {
@@ -3433,7 +3341,6 @@
         "rank": 5,
         "memberNumber": "M004",
         "nickname": "Duzey",
-        "bio": null,
         "points": 156,
         "scoredResultCount": 3,
         "achievement": {
@@ -3446,7 +3353,6 @@
         "rank": 6,
         "memberNumber": "M014",
         "nickname": "林木茂盛🌳",
-        "bio": "第一届因子大赛收益率榜冠军🏆",
         "points": 156,
         "scoredResultCount": 3,
         "achievement": {
@@ -3459,7 +3365,6 @@
         "rank": 7,
         "memberNumber": "M022",
         "nickname": "甫子君",
-        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
         "points": 147,
         "scoredResultCount": 3,
         "achievement": {
@@ -3472,7 +3377,6 @@
         "rank": 8,
         "memberNumber": "M016",
         "nickname": "logan",
-        "bio": null,
         "points": 138,
         "scoredResultCount": 3,
         "achievement": {
@@ -3485,7 +3389,6 @@
         "rank": 9,
         "memberNumber": "M015",
         "nickname": "了不起的阿斗",
-        "bio": "天空没有极限",
         "points": 135,
         "scoredResultCount": 2,
         "achievement": {
@@ -3498,7 +3401,6 @@
         "rank": 10,
         "memberNumber": "M009",
         "nickname": "Zenith_dj",
-        "bio": "AI+量化积极探索者",
         "points": 119,
         "scoredResultCount": 2,
         "achievement": {
@@ -3511,7 +3413,6 @@
         "rank": 11,
         "memberNumber": "M010",
         "nickname": "李其鸿",
-        "bio": "牛来。",
         "points": 114,
         "scoredResultCount": 2,
         "achievement": {
@@ -3524,7 +3425,6 @@
         "rank": 12,
         "memberNumber": "M008",
         "nickname": "德州扑大火🔥",
-        "bio": null,
         "points": 112,
         "scoredResultCount": 3,
         "achievement": {
@@ -3537,7 +3437,6 @@
         "rank": 13,
         "memberNumber": "M006",
         "nickname": "熊出来没",
-        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
         "points": 111,
         "scoredResultCount": 2,
         "achievement": {
@@ -3550,7 +3449,6 @@
         "rank": 14,
         "memberNumber": "M018",
         "nickname": "房铎",
-        "bio": null,
         "points": 72,
         "scoredResultCount": 2,
         "achievement": {
@@ -3563,7 +3461,6 @@
         "rank": 15,
         "memberNumber": "M002",
         "nickname": "Stephen_",
-        "bio": null,
         "points": 59,
         "scoredResultCount": 1,
         "achievement": {
@@ -3576,7 +3473,6 @@
         "rank": 16,
         "memberNumber": "MB-2026-03-021",
         "nickname": "Xyy",
-        "bio": null,
         "points": 54,
         "scoredResultCount": 1,
         "achievement": {
@@ -3589,7 +3485,6 @@
         "rank": 17,
         "memberNumber": "M011",
         "nickname": "直方大利",
-        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
         "points": 51,
         "scoredResultCount": 1,
         "achievement": {
@@ -3602,7 +3497,6 @@
         "rank": 18,
         "memberNumber": "M026",
         "nickname": "Frocir",
-        "bio": "HIT软件工程，腾讯架构师同盟会员",
         "points": 44,
         "scoredResultCount": 1,
         "achievement": {
@@ -3615,7 +3509,6 @@
         "rank": 19,
         "memberNumber": "M012",
         "nickname": "🍀Julie🍀",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3628,7 +3521,6 @@
         "rank": 20,
         "memberNumber": "M013",
         "nickname": "王哲",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3641,7 +3533,6 @@
         "rank": 21,
         "memberNumber": "M017",
         "nickname": "Tibo今天按了吗",
-        "bio": "Tibo大善人",
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3654,7 +3545,6 @@
         "rank": 22,
         "memberNumber": "MB-2026-03-012",
         "nickname": "Ö",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3667,7 +3557,6 @@
         "rank": 23,
         "memberNumber": "MB-2026-03-017",
         "nickname": "董宏伟",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3680,7 +3569,6 @@
         "rank": 24,
         "memberNumber": "MB-2026-03-018",
         "nickname": "Theobald",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3693,7 +3581,6 @@
         "rank": 25,
         "memberNumber": "MB-2026-03-019",
         "nickname": "没有名字",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
@@ -3706,7 +3593,6 @@
         "rank": 26,
         "memberNumber": "MB-2026-03-024",
         "nickname": "久思",
-        "bio": null,
         "points": 0,
         "scoredResultCount": 0,
         "achievement": {
