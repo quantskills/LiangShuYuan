@@ -1,0 +1,3 @@
+interface:
+  display_name: "Strategy Release Gate"
+  short_description: "3-state gate (pass/reject/insufficient) detecting 6 strategy defect types before deployment."

@@ -1,0 +1,6 @@
+---
+description: Use announcement-scoring for A-share announcement bullish/bearish scoring (rule + LLM).
+alwaysApply: false
+---
+
+Read SKILL.md and references/api_guide.md, call score_title() / score_rows(), or read the production parquet.

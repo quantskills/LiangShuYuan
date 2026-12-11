@@ -1,0 +1,272 @@
+{
+  "version": "v2",
+  "config_version": "1.1.0",
+  "mode": "pilot",
+  "source_disclaimer": "PILOT模拟器，数字仅验证管线与停止规则逻辑，不构成研究结论；token_mode=proxy，不宣称精确token回报。",
+  "n_repeats": 6,
+  "main_aggregate_curve": [
+    {
+      "budget": "B0",
+      "avg_accuracy": 0.5907,
+      "total_valid": 18,
+      "total_errors": 7,
+      "total_cost": 25.0,
+      "avg_marginal_gain_per100": null
+    },
+    {
+      "budget": "B1",
+      "avg_accuracy": 0.6414,
+      "total_valid": 16,
+      "total_errors": 9,
+      "total_cost": 50.0,
+      "avg_marginal_gain_per100": 5.0617
+    },
+    {
+      "budget": "B2",
+      "avg_accuracy": 0.7117,
+      "total_valid": 18,
+      "total_errors": 7,
+      "total_cost": 90.0,
+      "avg_marginal_gain_per100": 4.3982
+    },
+    {
+      "budget": "B3",
+      "avg_accuracy": 0.7,
+      "total_valid": 19,
+      "total_errors": 6,
+      "total_cost": 137.5,
+      "avg_marginal_gain_per100": -0.6173
+    },
+    {
+      "budget": "B4",
+      "avg_accuracy": 0.8025,
+      "total_valid": 20,
+      "total_errors": 5,
+      "total_cost": 187.5,
+      "avg_marginal_gain_per100": 5.1235
+    }
+  ],
+  "marginal_gain_ci": {
+    "B0": {
+      "mean": null,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 0
+    },
+    "B1": {
+      "mean": 5.0617,
+      "ci_low": -3.3345,
+      "ci_high": 13.4579,
+      "n": 6
+    },
+    "B2": {
+      "mean": 4.3982,
+      "ci_low": 0.6918,
+      "ci_high": 8.1045,
+      "n": 6
+    },
+    "B3": {
+      "mean": -0.6173,
+      "ci_low": -5.9438,
+      "ci_high": 4.7092,
+      "n": 6
+    },
+    "B4": {
+      "mean": 5.1235,
+      "ci_low": 2.0412,
+      "ci_high": 8.2057,
+      "n": 6
+    }
+  },
+  "stopping_decision": {
+    "theta_floor": 0.02,
+    "rule": "当某档相对上一档的边际有效结论增益/百算力单位 < theta_floor，且在该档之后连续min_consecutive档均不反弹，则停止在上一档。",
+    "steps": [
+      {
+        "budget": "B1",
+        "marginal_gain_per100": 5.0617,
+        "total_cost": 50.0,
+        "avg_accuracy": 0.6414,
+        "above_theta": true
+      },
+      {
+        "budget": "B2",
+        "marginal_gain_per100": 4.3982,
+        "total_cost": 90.0,
+        "avg_accuracy": 0.7117,
+        "above_theta": true
+      },
+      {
+        "budget": "B3",
+        "marginal_gain_per100": -0.6173,
+        "total_cost": 137.5,
+        "avg_accuracy": 0.7,
+        "above_theta": false
+      },
+      {
+        "budget": "B4",
+        "marginal_gain_per100": 5.1235,
+        "total_cost": 187.5,
+        "avg_accuracy": 0.8025,
+        "above_theta": true
+      }
+    ],
+    "stop_budget": "B2",
+    "cost_at_stop": 90.0,
+    "cost_at_B4": 187.5,
+    "cost_saved_vs_B4": 97.5,
+    "cost_saved_pct": 52.0,
+    "accuracy_at_stop": 0.7117,
+    "accuracy_at_B4": 0.8025,
+    "accuracy_given_up": 0.0908,
+    "worth_it": false,
+    "accuracy_loss_tolerance": 0.03,
+    "conclusion_template": "停止规则判定：追加计算到 B2 即达边际阈值(θ=0.02)；相比最高档B4节省成本 97.5(52.0%)，准确率代价 0.0908。"
+  },
+  "dev_holdout_validation": {
+    "dev_curve": [
+      {
+        "budget": "B0",
+        "avg_accuracy": 0.6204,
+        "total_valid": 5,
+        "total_errors": 3,
+        "total_cost": 8.0,
+        "avg_marginal_gain_per100": null
+      },
+      {
+        "budget": "B1",
+        "avg_accuracy": 0.6389,
+        "total_valid": 4,
+        "total_errors": 4,
+        "total_cost": 16.0,
+        "avg_marginal_gain_per100": 1.8518
+      },
+      {
+        "budget": "B2",
+        "avg_accuracy": 0.6759,
+        "total_valid": 5,
+        "total_errors": 3,
+        "total_cost": 28.8,
+        "avg_marginal_gain_per100": 2.3148
+      },
+      {
+        "budget": "B3",
+        "avg_accuracy": 0.6759,
+        "total_valid": 7,
+        "total_errors": 1,
+        "total_cost": 44.0,
+        "avg_marginal_gain_per100": -0.0
+      },
+      {
+        "budget": "B4",
+        "avg_accuracy": 0.7315,
+        "total_valid": 6,
+        "total_errors": 2,
+        "total_cost": 60.0,
+        "avg_marginal_gain_per100": 2.7778
+      }
+    ],
+    "holdout_curve": [
+      {
+        "budget": "B0",
+        "avg_accuracy": 0.5741,
+        "total_valid": 13,
+        "total_errors": 4,
+        "total_cost": 17.0,
+        "avg_marginal_gain_per100": null
+      },
+      {
+        "budget": "B1",
+        "avg_accuracy": 0.6429,
+        "total_valid": 12,
+        "total_errors": 5,
+        "total_cost": 34.0,
+        "avg_marginal_gain_per100": 6.8783
+      },
+      {
+        "budget": "B2",
+        "avg_accuracy": 0.7242,
+        "total_valid": 13,
+        "total_errors": 4,
+        "total_cost": 61.2,
+        "avg_marginal_gain_per100": 5.0843
+      },
+      {
+        "budget": "B3",
+        "avg_accuracy": 0.7123,
+        "total_valid": 12,
+        "total_errors": 5,
+        "total_cost": 93.5,
+        "avg_marginal_gain_per100": -0.6266
+      },
+      {
+        "budget": "B4",
+        "avg_accuracy": 0.8353,
+        "total_valid": 14,
+        "total_errors": 3,
+        "total_cost": 127.5,
+        "avg_marginal_gain_per100": 6.1508
+      }
+    ],
+    "detail": {
+      "dev_n_repeats": 6,
+      "holdout_n_repeats": 6,
+      "dev_stop_budget": "B2",
+      "method": "theta在dev曲线定档，holdout曲线检查该档边际增益是否同样低于theta（一次性，不调参）",
+      "holdout_ok": false,
+      "reason": "pilot为确定性模拟器，模型输出非真实，不构成holdout验证证据；真实结论须用EVO实跑输出"
+    }
+  },
+  "value_acceptance": {
+    "V_suggested": 0.8,
+    "V_candidates": [
+      0,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "evidence": [
+      "已给出停止档位",
+      "已量化成本节省",
+      "已量化质量代价",
+      "改变了实际决策",
+      "期货回放边界已声明"
+    ],
+    "decision_impact": {
+      "changed_decision": true,
+      "what": "从'全程加到B4'改为'到B2档停止'",
+      "cost_saved_pct": 52.0
+    },
+    "holdout_validated": false,
+    "replay_boundary_declared": true,
+    "note": "V为建议分，须由负责人确认后生效；评审模型DeepSeek Flash整理证据。",
+    "acceptance_text": "相对冻结基线B0，停止规则把研究工作流从'一味加算力'改为'到B2档即停'，节省成本约52.0%，准确率代价0.0908。适用边界：仅限冻结模型/任务/工作流，跨模型或开放策略搜索不适用。"
+  },
+  "futures_replay": {
+    "replay_type": "等价回放（非期货模拟赛实盘核验）",
+    "boundary_statement": "当前未接入期货模拟赛下单接口，交易执行核验不在本次交付范围内。本回放仅比较研究决策信号质量（判分正确率）与成本，不等同于交易收益核验。",
+    "in_scope": [
+      "研究决策信号质量对比",
+      "计算成本对比",
+      "停止规则一致性"
+    ],
+    "out_of_scope": [
+      "期货实盘/模拟赛下单",
+      "成交滑点与手续费",
+      "资金曲线与夏普",
+      "策略容量"
+    ],
+    "full_load_strategy": {
+      "budget": "B4",
+      "accuracy": 0.8025,
+      "cost": 187.5
+    },
+    "stop_rule_strategy": {
+      "budget": "B2",
+      "accuracy": 0.7117,
+      "cost": 90.0
+    },
+    "decision_parity": false,
+    "requirement_to_close": "接入PandaAI期货模拟赛接口后，用同一冻结工作流输出的下单信号回测，补交易执行核验。"
+  }
+}

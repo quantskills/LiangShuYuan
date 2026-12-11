@@ -1,0 +1,14 @@
+Raw receipts 22 | requested rows 255 of 255
+Missing rows []
+Started UTC: 2026-11-12T14:05:28.196921+00:00
+Traceback (most recent call last):
+  File "/Users/dmiwu/work/PythonProject/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-oos-2026-20261112/run_oos.py", line 163, in <module>
+    main()
+    ~~~~^^
+  File "/Users/dmiwu/work/PythonProject/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-oos-2026-20261112/run_oos.py", line 101, in main
+    option_ledgers, fills, attempts = replay_options(days, TEST, chain, expiries, quotes, atm, limits, schedules)
+                                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dmiwu/work/PythonProject/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-2025-20261112/options.py", line 202, in replay_options
+    assert day < expiries[legs[0][0][0]], (arm, day, holding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('FOMC_LONG_HOLD', '20260713', {'id': '2026-06-17', 'known': '20260608', 'legs': ((('TA2608.CZC', 'C', 6600), 1), (('TA2608.CZC', 'P', 6600), 1)), 'orders': {'20260610': 10, '20260618': 0}})

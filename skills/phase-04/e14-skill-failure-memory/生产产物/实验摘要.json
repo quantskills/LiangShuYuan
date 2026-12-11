@@ -1,0 +1,97 @@
+{
+  "summary": {
+    "n_records": 400,
+    "primary_condition": "趋势市",
+    "conditions": [
+      "趋势市",
+      "震荡市",
+      "熊市",
+      "全市场"
+    ],
+    "budget": 40,
+    "rounds": 50,
+    "space_size": 100
+  },
+  "comparison": {
+    "condition": "趋势市",
+    "budget": 40,
+    "rounds": 50,
+    "space_size": 100,
+    "no_memory": {
+      "duplicate_rate": 0.1525,
+      "avg_trials": 40.0,
+      "avg_discoveries": 6.0
+    },
+    "with_memory": {
+      "duplicate_rate": 0.0,
+      "avg_trials": 40.0,
+      "avg_discoveries": 7.74
+    }
+  },
+  "value_summary": {
+    "duplicate_rate_saved": 0.1525,
+    "duplicate_rate_reduction_pct": 100.0,
+    "discoveries_gain": 1.74,
+    "verdict": "有记忆显著减少重复试错、同等预算下发现更多有效假设"
+  },
+  "robustness": {
+    "趋势市": {
+      "no_memory_duplicate_rate": 0.1525,
+      "with_memory_duplicate_rate": 0.0,
+      "no_memory_discoveries": 6.0,
+      "with_memory_discoveries": 7.74,
+      "discoveries_gain": 1.74
+    },
+    "震荡市": {
+      "no_memory_duplicate_rate": 0.152,
+      "with_memory_duplicate_rate": 0.0,
+      "no_memory_discoveries": 6.82,
+      "with_memory_discoveries": 8.3,
+      "discoveries_gain": 1.48
+    },
+    "熊市": {
+      "no_memory_duplicate_rate": 0.145,
+      "with_memory_duplicate_rate": 0.0,
+      "no_memory_discoveries": 6.8,
+      "with_memory_discoveries": 8.26,
+      "discoveries_gain": 1.46
+    },
+    "全市场": {
+      "no_memory_duplicate_rate": 0.151,
+      "with_memory_duplicate_rate": 0.0,
+      "no_memory_discoveries": 6.82,
+      "with_memory_discoveries": 8.38,
+      "discoveries_gain": 1.56
+    }
+  },
+  "robustness_conclusion": {
+    "conditions_tested": [
+      "趋势市",
+      "震荡市",
+      "熊市",
+      "全市场"
+    ],
+    "all_reduce_duplicate_to_zero": true,
+    "all_positive_discoveries_gain": true,
+    "discoveries_gain_min": 1.46,
+    "discoveries_gain_max": 1.74,
+    "duplicate_rate_no_memory_min": 0.145,
+    "duplicate_rate_no_memory_max": 0.1525
+  },
+  "variant_rejection": {
+    "case": "H001 在震荡市失败、趋势市有效",
+    "conditional_memory": {
+      "scope": "conditional",
+      "H001_rejected_in_good_regime": false,
+      "rejected_valid_variants": []
+    },
+    "global_memory": {
+      "scope": "global",
+      "H001_rejected_in_good_regime": true,
+      "rejected_valid_variants": [
+        "H001"
+      ]
+    },
+    "conclusion": "条件感知记忆正确保留 H001；全局拉黑误拒 H001 —— 证明记录失败条件（而非一刀切拉黑）是避免误杀有价值变体的关键"
+  }
+}

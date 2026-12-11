@@ -1,0 +1,9 @@
+- insert:
+    - id: pandaai-authorization
+      name: '@deepseek-ai/dsh-authorization'
+    - id: pandaai-connect
+      name: '@panda-ai/dsh-connect'
+    - id: pandaai-data
+      name: '@panda-ai/dsh-data'
+    - id: pandaai-data-view
+      name: '@panda-ai/dsh-data-view'

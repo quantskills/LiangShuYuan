@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优先股监控报告{% if filter_desc %} — {{ filter_desc }}{% endif %}</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+  body { font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; max-width: 1400px; margin: 0 auto; padding: 24px; background: #f5f5f5; color: #333; }
+  h1 { color: #0a1628; border-bottom: 3px solid #002FA7; padding-bottom: 8px; margin-bottom: 8px; }
+  h2 { color: #001F6E; margin-top: 36px; margin-bottom: 12px; }
+  .subtitle { color: #666; font-size: .9em; margin-bottom: 24px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 20px 0; }
+  .card { background: linear-gradient(135deg, #002FA7 0%, #001F6E 100%); color: #fff; padding: 20px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+  .card .num { font-size: 2em; font-weight: bold; }
+  .card .label { font-size: .85em; opacity: .85; margin-top: 4px; }
+  .chart-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+  .chart-box { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.1); height: 360px; }
+  .chart-box.full { grid-column: 1 / -1; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.1); margin: 16px 0; }
+  th { background: #002FA7; color: #fff; padding: 10px 14px; text-align: left; font-weight: 500; }
+  td { padding: 8px 14px; border-bottom: 1px solid #eee; }
+  tr:hover td { background: #f0f0f5; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .footer { margin-top: 40px; font-size: .85em; color: #888; text-align: center; padding: 20px; }
+  @media (max-width: 768px) { .chart-row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<h1>🏦 优先股监控报告</h1>
+{% if filter_desc %}<div class="subtitle">过滤: {{ filter_desc }}</div>{% endif %}
+<div class="subtitle">生成时间: {{ generated_at }}</div>
+
+<div class="cards">
+  <div class="card"><div class="num">{{ total }}</div><div class="label">优先股总数</div></div>
+  <div class="card"><div class="num">{{ issued }}</div><div class="label">已发行</div></div>
+  <div class="card"><div class="num">{{ issuer_count }}</div><div class="label">发行主体数</div></div>
+  <div class="card"><div class="num">{{ with_dividend }}</div><div class="label">有分红记录</div></div>
+  <div class="card"><div class="num">{{ with_trading }}</div><div class="label">近期有成交</div></div>
+</div>
+
+{% if yield_data %}
+<h2>🥇 股息率排行 Top20（票面 vs DDM 实际）</h2>
+<div class="chart-box" id="chart-yield"></div>
+{% if show_ddm_table %}
+<table>
+<thead><tr><th>代码</th><th>名称</th><th>发行主体</th><th>票面股息率</th><th>DDM股息率</th><th>差值</th><th>进度</th></tr></thead>
+<tbody>
+{% for r in yield_data %}
+<tr><td>{{ r.symbol }}</td><td>{{ r.name }}</td><td>{{ r.issuer }}</td><td class="num">{{ r.yield }}%</td><td class="num">{{ '%.2f%%'|format(r.ddm_yield) if r.ddm_yield is not none else '-' }}</td><td class="num">{{ '%+.2f'|format(r.yield_diff) if r.yield_diff is not none else '-' }}</td><td>{{ r.progress }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+{% endif %}
+
+{% if ddm_rows %}
+<h2>💎 DDM 内在价值 Top10（要求回报率 {{ ddm_required_return }}%）</h2>
+<table>
+<thead><tr><th>代码</th><th>名称</th><th>每股分红(元)</th><th>DDM股息率</th><th>内在价值(元)</th></tr></thead>
+<tbody>
+{% for r in ddm_rows %}
+<tr><td>{{ r.symbol }}</td><td>{{ r.name }}</td><td class="num">{{ r.div }}</td><td class="num">{{ '%.2f%%'|format(r.ddm_yield) if r.ddm_yield is not none else '-' }}</td><td class="num">{{ r.value }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+
+<div class="chart-row">
+  {% if issuer_chart %}
+  <div class="chart-box" id="chart-issuer"></div>
+  {% endif %}
+  {% if progress_chart %}
+  <div class="chart-box" id="chart-progress"></div>
+  {% endif %}
+</div>
+
+<div class="chart-row">
+  {% if scale_chart %}
+  <div class="chart-box" id="chart-scale"></div>
+  {% endif %}
+  {% if placement_chart %}
+  <div class="chart-box" id="chart-placement"></div>
+  {% endif %}
+</div>
+
+<div class="chart-row">
+  {% if accumulation_chart %}
+  <div class="chart-box" id="chart-accumulation"></div>
+  {% endif %}
+  {% if at1_chart %}
+  <div class="chart-box" id="chart-at1"></div>
+  {% endif %}
+</div>
+
+{% if rating_rows %}
+<h2>📋 优先股评级</h2>
+<table>
+<thead><tr><th>代码</th><th>评级机构</th><th>评级日期</th><th>评级</th></tr></thead>
+<tbody>
+{% for r in rating_rows %}
+<tr><td>{{ r.symbol }}</td><td>{{ r.agency }}</td><td>{{ r.date }}</td><td>{{ r.level }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+
+{% if credit_rows %}
+<h2>⭐ 发行主体信用评级</h2>
+<table>
+<thead><tr><th>发行主体</th><th>评级</th><th>展望</th><th>评级机构</th><th>评级日期</th></tr></thead>
+<tbody>
+{% for r in credit_rows %}
+<tr><td>{{ r.issuer }}</td><td>{{ r.level }}</td><td>{{ r.outlook }}</td><td>{{ r.company }}</td><td>{{ r.date }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+
+{% if div_rows %}
+<h2>💰 分红记录</h2>
+<table>
+<thead><tr><th>代码</th><th>名称</th><th>除权日</th><th>股息率</th><th>税前股息</th><th>分红总额(万元)</th></tr></thead>
+<tbody>
+{% for r in div_rows %}
+<tr><td>{{ r.symbol }}</td><td>{{ r.name }}</td><td>{{ r.date }}</td><td class="num">{{ r.rate }}</td><td class="num">{{ r.pre_tax }}</td><td class="num">{{ r.total }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+
+{% if trading_rows %}
+<h2>📊 大宗成交活跃度 Top10</h2>
+<table>
+<thead><tr><th>代码</th><th>名称</th><th>成交笔数</th><th>成交总额(万元)</th></tr></thead>
+<tbody>
+{% for r in trading_rows %}
+<tr><td>{{ r.symbol }}</td><td>{{ r.name }}</td><td class="num">{{ r.trades }}</td><td class="num">{{ r.amount }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+
+<h2>📋 全量优先股列表</h2>
+<table>
+<thead><tr><th>代码</th><th>名称</th><th>发行主体</th><th>票面股息率</th><th>DDM股息率</th><th>面值</th><th>进度</th><th>发行量(万股)</th><th>股息属性</th><th>转股风险</th></tr></thead>
+<tbody>
+{% for r in list_rows %}
+<tr><td>{{ r.symbol }}</td><td>{{ r.name }}</td><td>{{ r.issuer }}</td><td class="num">{{ r.yield }}</td><td class="num">{{ r.ddm_yield }}</td><td class="num">{{ r.face_value }}</td><td>{{ r.progress }}</td><td class="num">{{ r.volume }}</td><td>{{ r.accumulated }}</td><td>{{ r.at1_risk }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+
+<div class="footer">数据来源: PandaAI · 优先股 7 接口打包</div>
+
+<script>
+{% if yield_data %}
+(function(){
+  var chart = echarts.init(document.getElementById('chart-yield'));
+  chart.setOption({
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+    grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+    xAxis: { type: 'value', name: '股息率(%)', axisLabel: { formatter: '{value}%' } },
+    yAxis: { type: 'category', data: [{% for r in yield_data %}'{{ r.symbol }} {{ r.name }}'{% if not loop.last %},{% endif %}{% endfor %}], inverse: true },
+    series: [{
+      type: 'bar', data: [{% for r in yield_data %}{ value: {{ r.yield }}, itemStyle: { color: {% if r.yield >= 6 %}'#e94560'{% elif r.yield >= 5 %}'#f5a623'{% else %}'#002FA7'{% endif %} } }{% if not loop.last %},{% endif %}{% endfor %}],
+      barMaxWidth: 20,
+      label: { show: true, position: 'right', formatter: '{c}%' }
+    }]
+  });
+})();
+{% endif %}
+
+{% if issuer_chart %}
+(function(){
+  var chart = echarts.init(document.getElementById('chart-issuer'));
+  chart.setOption({
+    title: { text: '🏛️ 发行主体分布', left: 'center', textStyle: { fontSize: 14 } },
+    tooltip: { trigger: 'item', formatter: '{b}: {c} ({d}%)' },
+    series: [{
+      type: 'pie', radius: ['40%', '70%'],
+      data: [{% for r in issuer_chart %}{ name: '{{ r.name }}', value: {{ r.value }} }{% if not loop.last %},{% endif %}{% endfor %}],
+      label: { formatter: '{b}\n{d}%' }
+    }]
+  });
+})();
+{% endif %}
+
+{% if progress_chart %}
+(function(){
+  var chart = echarts.init(document.getElementById('chart-progress'));
+  chart.setOption({
+    title: { text: '🔄 进度状态分布', left: 'center', textStyle: { fontSize: 14 } },
+    tooltip: { trigger: 'item', formatter: '{b}: {c} ({d}%)' },
+    series: [{
+      type: 'pie',
+      data: [{% for r in progress_chart %}{ name: '{{ r.name }}', value: {{ r.value }} }{% if not loop.last %},{% endif %}{% endfor %}],
+      label: { formatter: '{b}\n{d}%' }
+    }]
+  });
+})();
+{% endif %}
+
+{% if scale_chart %}
+(function(){
+  var chart = echarts.init(document.getElementById('chart-scale'));
+  chart.setOption({
+    title: { text: '💰 发行规模分布', left: 'center', textStyle: { fontSize: 14 } },
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+    xAxis: { type: 'category', data: [{% for r in scale_chart %}'{{ r.name }}'{% if not loop.last %},{% endif %}{% endfor %}] },
+    yAxis: { type: 'value' },
+    series: [{ type: 'bar', data: [{% for r in scale_chart %}{ value: {{ r.value }}, itemStyle: { color: '#002FA7' } }{% if not loop.last %},{% endif %}{% endfor %}], barMaxWidth: 40 }]
+  });
+})();
+{% endif %}
+
+{% if placement_chart %}
+(function(){
+  var chart = echarts.init(document.getElementById('chart-placement'));
+  chart.setOption({
+    title: { text: '🏢 配售机构类型分布', left: 'center', textStyle: { fontSize: 14 } },
+    tooltip: { trigger: 'item', formatter: '{b}: {c} ({d}%)' },
+    series: [{
+      type: 'pie', radius: ['40%', '70%'],
+      data: [{% for r in placement_chart %}{ name: '{{ r.name }}', value: {{ r.value }} }{% if not loop.last %},{% endif %}{% endfor %}],
+      label: { formatter: '{b}\n{d}%' }
+    }]
+  });
+})();
+{% endif %}
+
+{% if accumulation_chart %}
+(function(){
+  var chart = echarts.init(document.getElementById('chart-accumulation'));
+  chart.setOption({
+    title: { text: '🧾 股息属性（累积/非累积）', left: 'center', textStyle: { fontSize: 14 } },
+    tooltip: { trigger: 'item', formatter: '{b}: {c} ({d}%)' },
+    series: [{
+      type: 'pie', radius: ['40%', '70%'],
+      data: [{% for r in accumulation_chart %}{ name: '{{ r.name }}', value: {{ r.value }} }{% if not loop.last %},{% endif %}{% endfor %}],
+      label: { formatter: '{b}\n{d}%' }
+    }]
+  });
+})();
+{% endif %}
+
+{% if at1_chart %}
+(function(){
+  var chart = echarts.init(document.getElementById('chart-at1'));
+  chart.setOption({
+    title: { text: '⚠️ AT1 / 转股风险分布', left: 'center', textStyle: { fontSize: 14 } },
+    tooltip: { trigger: 'item', formatter: '{b}: {c} ({d}%)' },
+    series: [{
+      type: 'pie', radius: ['40%', '70%'],
+      data: [{% for r in at1_chart %}{ name: '{{ r.name }}', value: {{ r.value }} }{% if not loop.last %},{% endif %}{% endfor %}],
+      label: { formatter: '{b}\n{d}%' }
+    }]
+  });
+})();
+{% endif %}
+</script>
+</body>
+</html>

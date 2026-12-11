@@ -1,0 +1,20 @@
+{
+  "name": "strategy-scoring",
+  "version": "1.1.0",
+  "description": "Six-dimension strategy scoring / health check BUILD",
+  "author": "pandaAI-homework",
+  "tags": ["quant", "strategy", "scoring", "backtest", "risk", "build"],
+  "category": "build-strategy-evaluation",
+  "spec": {
+    "build_id": "SSS",
+    "build_name": "strategy-scoring",
+    "build_type": "evaluation-type",
+    "data_source": "用户输入回测指标 / 内置演示样例"
+  },
+  "scripts": {
+    "build": "开发产物/scripts/build.py",
+    "score": "开发产物/scripts/strategy_score.py",
+    "test": "开发产物/scripts/test.py",
+    "validate": "开发产物/scripts/validate_build.py"
+  }
+}

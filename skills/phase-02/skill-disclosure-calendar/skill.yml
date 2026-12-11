@@ -1,0 +1,46 @@
+# QuantSkills project manifest — skill-disclosure-calendar
+metadata:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-disclosure-calendar
+  project_type: skill
+  collection: corporate-action
+  license: MIT
+  status: community-project
+  maintainer: pandaAI-homework
+
+name: 披露日历与预告一致性 (Disclosure Calendar)
+summary: >-
+  对齐定期报告披露日历、业绩预告与业绩快报，输出延期/改期与预告一致性审计；
+  单独处理「经营计划」口径陷阱（plan_deviation≠业绩预告打脸）。落地 parquet + 中文看板。
+
+declaration: SKILL.md
+detailed_skill: 开发产物/SKILL.md
+readme:
+  zh: README.md
+  en: README.en.md
+
+data_source: PandaData — disclosure date + fina forecast/performance
+dependencies: [panda_data, pandas, pyarrow, numpy]
+
+entrypoints:
+  cli: python 开发产物/scripts/build.py
+  run: 开发产物/scripts/build.py:run
+  validate_input: 开发产物/scripts/build.py:validate_input
+  test: python 开发产物/scripts/test.py
+  validate_build: python 开发产物/scripts/validate_build.py
+
+runtimes:
+  claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
+  codex:       { declaration: SKILL.md, invoke: cli }
+  cursor:      { declaration: SKILL.md, invoke: cli }
+
+known_limitations:
+  - 预告/快报无日期窗，按 (symbol, end_date) 对齐；同时双齐样本稀疏
+  - 经营计划已隔离为 plan_*，仍非实时披露播报
+  - 延期按自然日，未做交易日/节假日调整
+  - 需自行录制开发产物/demo.mp4
+
+disclaimer: >-
+  Community Project，未经 QuantSkills 官方审核/认证/背书。仅供研究示例，不构成投资建议。
+  真机样本与边界案例见 references/quality_evidence.md。

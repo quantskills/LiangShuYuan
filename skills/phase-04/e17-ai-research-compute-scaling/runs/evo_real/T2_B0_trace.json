@@ -1,0 +1,18 @@
+{
+  "task_id": "T2",
+  "budget_id": "B0",
+  "rounds": 1,
+  "final_output": "【T2-R01】\ntrue\n【T2-R02】\ntrue\n【T2-R03】\nfalse\n【T2-R04】\nfalse\n【T2-R05】\nfalse\n【T2-R06】\ntrue",
+  "rounds_detail": [
+    {
+      "round": 1,
+      "prompt_chars": 670,
+      "output_content": "【T2-R01】\ntrue\n【T2-R02】\ntrue\n【T2-R03】\nfalse\n【T2-R04】\nfalse\n【T2-R05】\nfalse\n【T2-R06】\ntrue",
+      "reasoning_preview": "我们需要回答用户。用户要求只输出题号和答案格式。需要逐题判断 true/false。题目给了一些指标，判断论断。需要小心。\n\n我们作为量化研究判题助手。需要输出格式：每题以 【题号】 开头，下一行给出该题要求格式的答案。只输出题号与答案，不要输出解释、序号列表或其他内容。\n\n有六题 T2-R01 到 R06。需要判断。\n\nT2-R01: 基于数据 期间累计收益=7.55%，最大回撤=-20.41%",
+      "total_tokens": 1095,
+      "reasoning_tokens": 574,
+      "sec": 8.462,
+      "finish_reason": "stop"
+    }
+  ]
+}

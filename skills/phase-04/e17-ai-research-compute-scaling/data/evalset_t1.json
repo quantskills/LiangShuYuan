@@ -1,0 +1,159 @@
+{
+  "task_id": "T1",
+  "task_name": "因子有效性判断(真实数据)",
+  "version": "2.1-real",
+  "judge_mode": "rule_based",
+  "answer_space": [
+    "effective_positive",
+    "effective_negative",
+    "ineffective"
+  ],
+  "decision_rule": "|IC均值|>=0.02 且 |t|>=1.5 判有效(符号定方向)，否则无效。IC由真实日线实算。",
+  "_data_note": "数据来自PandaData真实日线接口，答案由真实数据按冻结规则计算得出，可复算。",
+  "items": [
+    {
+      "id": "T1-RMOM20",
+      "split": "dev",
+      "prompt": "因子：20日动量。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=-0.0863，IC标准差=0.0694，样本股票数=10，t值=-3.93。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "effective_negative",
+      "ground_truth_detail": {
+        "ic_mean": -0.0863,
+        "ic_sd": 0.0694,
+        "t": -3.93,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RMOM60",
+      "split": "holdout",
+      "prompt": "因子：60日动量。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=-0.0978，IC标准差=0.0739，样本股票数=10，t值=-4.18。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "effective_negative",
+      "ground_truth_detail": {
+        "ic_mean": -0.0978,
+        "ic_sd": 0.0739,
+        "t": -4.18,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RREV5",
+      "split": "holdout",
+      "prompt": "因子：5日短期反转。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=0.0008，IC标准差=0.0888，样本股票数=10，t值=0.03。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "ineffective",
+      "ground_truth_detail": {
+        "ic_mean": 0.0008,
+        "ic_sd": 0.0888,
+        "t": 0.03,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RVOL20",
+      "split": "holdout",
+      "prompt": "因子：20日波动率(反向/低波)。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=0.0106，IC标准差=0.0715，样本股票数=10，t值=0.47。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "ineffective",
+      "ground_truth_detail": {
+        "ic_mean": 0.0106,
+        "ic_sd": 0.0715,
+        "t": 0.47,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RVOL60",
+      "split": "holdout",
+      "prompt": "因子：60日波动率(反向/低波)。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=0.0361，IC标准差=0.0486，样本股票数=10，t值=2.35。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "effective_positive",
+      "ground_truth_detail": {
+        "ic_mean": 0.0361,
+        "ic_sd": 0.0486,
+        "t": 2.35,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RAMT20",
+      "split": "holdout",
+      "prompt": "因子：20日成交额趋势。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=0.0076，IC标准差=0.0562，样本股票数=10，t值=0.43。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "ineffective",
+      "ground_truth_detail": {
+        "ic_mean": 0.0076,
+        "ic_sd": 0.0562,
+        "t": 0.43,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RAMT5",
+      "split": "dev",
+      "prompt": "因子：5日成交额趋势。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=0.0000，IC标准差=0.0000，样本股票数=10，t值=0.00。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "ineffective",
+      "ground_truth_detail": {
+        "ic_mean": 0.0,
+        "ic_sd": 0.0,
+        "t": 0.0,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RPOS60",
+      "split": "dev",
+      "prompt": "因子：60日价格位置。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=-0.0484，IC标准差=0.0730，样本股票数=10，t值=-2.09。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "effective_negative",
+      "ground_truth_detail": {
+        "ic_mean": -0.0484,
+        "ic_sd": 0.073,
+        "t": -2.09,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    },
+    {
+      "id": "T1-RPOS20",
+      "split": "holdout",
+      "prompt": "因子：20日价格位置。基于PandaData真实日线，在10只A股蓝筹2023-2024年上计算的时序IC：IC均值=-0.0058，IC标准差=0.0763，样本股票数=10，t值=-0.24。按规则(|IC|>=0.02且|t|>=1.5判有效，符号定方向)判断该因子有效性与方向。只输出：effective_positive / effective_negative / ineffective。",
+      "answer": "ineffective",
+      "ground_truth_detail": {
+        "ic_mean": -0.0058,
+        "ic_sd": 0.0763,
+        "t": -0.24,
+        "n_stocks": 10,
+        "rule": "|IC|>=0.02 & |t|>=1.5"
+      },
+      "source": "PandaData getStockDaily 真实日线，10只A股 2023-01~2024-12"
+    }
+  ],
+  "split_manifest": {
+    "dev_ids": [
+      "T1-RMOM20",
+      "T1-RAMT5",
+      "T1-RPOS60"
+    ],
+    "holdout_ids": [
+      "T1-RMOM60",
+      "T1-RREV5",
+      "T1-RVOL20",
+      "T1-RVOL60",
+      "T1-RAMT20",
+      "T1-RPOS20"
+    ],
+    "dev_ratio": 0.3,
+    "seed": 42,
+    "method": "seeded_shuffle(42133) per task, top 3/9 -> dev"
+  }
+}

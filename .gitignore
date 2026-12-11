@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / IDE / OS
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

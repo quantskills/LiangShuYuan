@@ -1,0 +1,539 @@
+{
+  "version": "v4.1",
+  "config_version": "2.0.0",
+  "mode": "evo",
+  "source_disclaimer": "PandaAI llmx网关真实调用(DeepSeek-V4-Pro)，被测模型输出真实；token_mode=real，token为网关usage精确值；费用金额网关未提供，以真实token/耗时/调用轮数表征，不宣称未提供的金额。",
+  "n_repeats": 1,
+  "main_aggregate_curve": [
+    {
+      "budget": "B0",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 8538.96,
+      "total_tokens": 8538.96,
+      "reasoning_tokens": 5472.06,
+      "avg_marginal_gain_per100": null
+    },
+    {
+      "budget": "B1",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 15211.02,
+      "total_tokens": 15211.02,
+      "reasoning_tokens": 8594.97,
+      "avg_marginal_gain_per100": 0.0
+    },
+    {
+      "budget": "B2",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 33690.02,
+      "total_tokens": 33690.02,
+      "reasoning_tokens": 23524.97,
+      "avg_marginal_gain_per100": 0.0
+    },
+    {
+      "budget": "B3",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 48148.96,
+      "total_tokens": 48148.96,
+      "reasoning_tokens": 34435.0,
+      "avg_marginal_gain_per100": 0.0
+    },
+    {
+      "budget": "B4",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 75918.01,
+      "total_tokens": 75918.01,
+      "reasoning_tokens": 58654.99,
+      "avg_marginal_gain_per100": 0.0
+    }
+  ],
+  "marginal_gain_ci": {
+    "B0": {
+      "mean": null,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 0
+    },
+    "B1": {
+      "mean": 0.0,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 1
+    },
+    "B2": {
+      "mean": 0.0,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 1
+    },
+    "B3": {
+      "mean": 0.0,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 1
+    },
+    "B4": {
+      "mean": 0.0,
+      "ci_low": null,
+      "ci_high": null,
+      "n": 1
+    }
+  },
+  "stopping_decision": {
+    "theta_floor": 0.02,
+    "rule": "当某档相对上一档的边际有效结论增益/百token < theta_floor，且在该档之后连续min_consecutive档均不反弹，则停止在上一档。",
+    "steps": [
+      {
+        "budget": "B1",
+        "marginal_gain_per100": 0.0,
+        "total_cost": 15211.02,
+        "avg_accuracy": 1.0,
+        "above_theta": false
+      },
+      {
+        "budget": "B2",
+        "marginal_gain_per100": 0.0,
+        "total_cost": 33690.02,
+        "avg_accuracy": 1.0,
+        "above_theta": false
+      },
+      {
+        "budget": "B3",
+        "marginal_gain_per100": 0.0,
+        "total_cost": 48148.96,
+        "avg_accuracy": 1.0,
+        "above_theta": false
+      },
+      {
+        "budget": "B4",
+        "marginal_gain_per100": 0.0,
+        "total_cost": 75918.01,
+        "avg_accuracy": 1.0,
+        "above_theta": false
+      }
+    ],
+    "stop_budget": "B0",
+    "cost_at_stop": 8538.96,
+    "cost_at_B4": 75918.01,
+    "cost_saved_vs_B4": 67379.05,
+    "cost_saved_pct": 88.8,
+    "accuracy_at_stop": 1.0,
+    "accuracy_at_B4": 1.0,
+    "accuracy_given_up": 0.0,
+    "worth_it": true,
+    "accuracy_loss_tolerance": 0.03,
+    "conclusion_template": "停止规则判定：追加计算到 B0 即达边际阈值(θ=0.02)；相比最高档B4节省成本 67379.05(88.8%)，准确率代价 0.0。"
+  },
+  "dev_holdout_validation": {
+    "dev_curve": [
+      {
+        "budget": "B0",
+        "avg_accuracy": 1.0,
+        "total_valid": 8,
+        "total_errors": 0,
+        "total_cost": 2682.32,
+        "total_tokens": 2682.32,
+        "reasoning_tokens": 1702.32,
+        "avg_marginal_gain_per100": null
+      },
+      {
+        "budget": "B1",
+        "avg_accuracy": 1.0,
+        "total_valid": 8,
+        "total_errors": 0,
+        "total_cost": 4806.54,
+        "total_tokens": 4806.54,
+        "reasoning_tokens": 2694.79,
+        "avg_marginal_gain_per100": 0.0
+      },
+      {
+        "budget": "B2",
+        "avg_accuracy": 1.0,
+        "total_valid": 8,
+        "total_errors": 0,
+        "total_cost": 10518.94,
+        "total_tokens": 10518.94,
+        "reasoning_tokens": 7275.49,
+        "avg_marginal_gain_per100": 0.0
+      },
+      {
+        "budget": "B3",
+        "avg_accuracy": 1.0,
+        "total_valid": 8,
+        "total_errors": 0,
+        "total_cost": 14892.22,
+        "total_tokens": 14892.22,
+        "reasoning_tokens": 10517.1,
+        "avg_marginal_gain_per100": 0.0
+      },
+      {
+        "budget": "B4",
+        "avg_accuracy": 1.0,
+        "total_valid": 8,
+        "total_errors": 0,
+        "total_cost": 23504.87,
+        "total_tokens": 23504.87,
+        "reasoning_tokens": 17998.03,
+        "avg_marginal_gain_per100": 0.0
+      }
+    ],
+    "holdout_curve": [
+      {
+        "budget": "B0",
+        "avg_accuracy": 1.0,
+        "total_valid": 17,
+        "total_errors": 0,
+        "total_cost": 5856.64,
+        "total_tokens": 5856.64,
+        "reasoning_tokens": 3769.74,
+        "avg_marginal_gain_per100": null
+      },
+      {
+        "budget": "B1",
+        "avg_accuracy": 1.0,
+        "total_valid": 17,
+        "total_errors": 0,
+        "total_cost": 10404.48,
+        "total_tokens": 10404.48,
+        "reasoning_tokens": 5900.18,
+        "avg_marginal_gain_per100": 0.0
+      },
+      {
+        "budget": "B2",
+        "avg_accuracy": 1.0,
+        "total_valid": 17,
+        "total_errors": 0,
+        "total_cost": 23171.08,
+        "total_tokens": 23171.08,
+        "reasoning_tokens": 16249.48,
+        "avg_marginal_gain_per100": 0.0
+      },
+      {
+        "budget": "B3",
+        "avg_accuracy": 1.0,
+        "total_valid": 17,
+        "total_errors": 0,
+        "total_cost": 33256.74,
+        "total_tokens": 33256.74,
+        "reasoning_tokens": 23917.9,
+        "avg_marginal_gain_per100": 0.0
+      },
+      {
+        "budget": "B4",
+        "avg_accuracy": 1.0,
+        "total_valid": 17,
+        "total_errors": 0,
+        "total_cost": 52413.14,
+        "total_tokens": 52413.14,
+        "reasoning_tokens": 40656.96,
+        "avg_marginal_gain_per100": 0.0
+      }
+    ],
+    "detail": {
+      "dev_n_repeats": 1,
+      "holdout_n_repeats": 1,
+      "dev_stop_budget": "B0",
+      "method": "theta在dev曲线定档，holdout曲线检查该档边际增益是否同样低于theta（一次性，不调参）",
+      "holdout_ok": true,
+      "holdout_marginal_at_stop": null,
+      "holdout_marginal_from_stop_onward": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "holdout_marginal_all_including_baseline": [
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reason": "停止档在holdout上复现（边际增益持续低于theta）"
+    }
+  },
+  "value_acceptance": {
+    "V_suggested": 1.0,
+    "V_candidates": [
+      0,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "evidence": [
+      "已给出停止档位",
+      "已量化成本节省",
+      "已量化质量代价",
+      "holdout验证通过",
+      "改变了实际决策",
+      "期货回放边界已声明"
+    ],
+    "decision_impact": {
+      "changed_decision": true,
+      "what": "从'全程加到B4'改为'到B0档停止'",
+      "cost_saved_pct": 88.8
+    },
+    "holdout_validated": true,
+    "replay_boundary_declared": true,
+    "note": "V为建议分，须由负责人确认后生效；评审模型DeepSeek Flash整理证据。",
+    "acceptance_text": "相对冻结基线B0，停止规则把研究工作流从'一味加算力'改为'到B0档即停'，节省成本约88.8%，准确率代价0.0。适用边界：仅限冻结模型/任务/工作流，跨模型或开放策略搜索不适用。"
+  },
+  "futures_replay": {
+    "replay_type": "等价回放（非期货模拟赛实盘核验）",
+    "boundary_statement": "当前未接入期货模拟赛下单接口，交易执行核验不在本次交付范围内。本回放仅比较研究决策信号质量（判分正确率）与成本，不等同于交易收益核验。",
+    "in_scope": [
+      "研究决策信号质量对比",
+      "计算成本对比",
+      "停止规则一致性"
+    ],
+    "out_of_scope": [
+      "期货实盘/模拟赛下单",
+      "成交滑点与手续费",
+      "资金曲线与夏普",
+      "策略容量"
+    ],
+    "full_load_strategy": {
+      "budget": "B4",
+      "accuracy": 1.0,
+      "cost": 75918.01
+    },
+    "stop_rule_strategy": {
+      "budget": "B0",
+      "accuracy": 1.0,
+      "cost": 8538.96
+    },
+    "decision_parity": true,
+    "requirement_to_close": "接入PandaAI期货模拟赛接口后，用同一冻结工作流输出的下单信号回测，补交易执行核验。"
+  },
+  "cost_yuan": {
+    "per_budget": {
+      "B0": {
+        "prompt_tokens": 2674.95,
+        "completion_tokens": 5864.01,
+        "total_tokens": 8538.96,
+        "cost_yuan": 0.052262,
+        "n_items": 25
+      },
+      "B1": {
+        "prompt_tokens": 5832.06,
+        "completion_tokens": 9378.96,
+        "total_tokens": 15211.02,
+        "cost_yuan": 0.086696,
+        "n_items": 25
+      },
+      "B2": {
+        "prompt_tokens": 8989.02,
+        "completion_tokens": 24701.0,
+        "total_tokens": 33690.02,
+        "cost_yuan": 0.215586,
+        "n_items": 25
+      },
+      "B3": {
+        "prompt_tokens": 12145.98,
+        "completion_tokens": 36002.98,
+        "total_tokens": 48148.96,
+        "cost_yuan": 0.312316,
+        "n_items": 25
+      },
+      "B4": {
+        "prompt_tokens": 15303.0,
+        "completion_tokens": 60615.01,
+        "total_tokens": 75918.01,
+        "cost_yuan": 0.515526,
+        "n_items": 25
+      }
+    },
+    "price": {
+      "input_per_1k": 0.002,
+      "output_per_1k": 0.008
+    },
+    "note": "输入 ¥0.002/1k、输出 ¥0.008/1k（DeepSeek 档公开参考价，非网关账单；网关仅返回 usage token，不返回金额）；金额为参考单价折算，非网关账单。",
+    "is_exact_token": true
+  },
+  "proxy_track": {
+    "track": "proxy",
+    "data_disclaimer": "【代理轨·机制演示·非真实】本轨 token/费用/正确率由确定性弱推理器模拟生成（seed=20261118），不是真实 LLM 调用；仅用于演示边际递减与停止规则方法，不冒充真实结果、不参与真实结论判定。",
+    "is_real": false,
+    "method": "确定性弱推理器 + best-of-n 多数投票（self-consistency）",
+    "freeze": {
+      "seed": 20261118,
+      "n_problems": 25,
+      "levels": [
+        1,
+        3,
+        5,
+        9,
+        17,
+        33
+      ],
+      "reps": 50,
+      "tiers": {
+        "easy": 8,
+        "medium": 9,
+        "hard": 8
+      }
+    },
+    "cost_model": {
+      "tokens_per_sample": 512,
+      "seconds_per_sample": 1.2,
+      "price_per_1k_tokens": 0.02,
+      "is_proxy": true
+    },
+    "rows": [
+      {
+        "level": 1,
+        "samples": 1,
+        "tokens": 12800,
+        "seconds": 30.0,
+        "cost_yuan": 0.256,
+        "n_correct": 16.68,
+        "n_wrong": 8.32,
+        "n_undecided": 0.0,
+        "new_findings": 16.68,
+        "error_reduction": -8.32,
+        "marginal_cost": 0.256,
+        "marginal_ratio": 65.1562,
+        "avg_ratio": 65.1562,
+        "stop": false,
+        "stop_rule": ""
+      },
+      {
+        "level": 2,
+        "samples": 3,
+        "tokens": 38400,
+        "seconds": 90.0,
+        "cost_yuan": 0.768,
+        "n_correct": 17.88,
+        "n_wrong": 7.12,
+        "n_undecided": 0.0,
+        "new_findings": 1.2,
+        "error_reduction": 1.2,
+        "marginal_cost": 0.512,
+        "marginal_ratio": 2.3438,
+        "avg_ratio": 23.2812,
+        "stop": false,
+        "stop_rule": ""
+      },
+      {
+        "level": 3,
+        "samples": 5,
+        "tokens": 64000,
+        "seconds": 150.0,
+        "cost_yuan": 1.28,
+        "n_correct": 18.44,
+        "n_wrong": 6.56,
+        "n_undecided": 0.0,
+        "new_findings": 0.56,
+        "error_reduction": 0.56,
+        "marginal_cost": 0.512,
+        "marginal_ratio": 1.0938,
+        "avg_ratio": 14.4062,
+        "stop": true,
+        "stop_rule": "R1边际归零"
+      },
+      {
+        "level": 4,
+        "samples": 9,
+        "tokens": 115200,
+        "seconds": 270.0,
+        "cost_yuan": 2.304,
+        "n_correct": 19.36,
+        "n_wrong": 5.64,
+        "n_undecided": 0.0,
+        "new_findings": 0.92,
+        "error_reduction": 0.92,
+        "marginal_cost": 1.024,
+        "marginal_ratio": 0.8984,
+        "avg_ratio": 8.4028,
+        "stop": true,
+        "stop_rule": "已过停止档"
+      },
+      {
+        "level": 5,
+        "samples": 17,
+        "tokens": 217600,
+        "seconds": 510.0,
+        "cost_yuan": 4.352,
+        "n_correct": 20.8,
+        "n_wrong": 4.2,
+        "n_undecided": 0.0,
+        "new_findings": 1.44,
+        "error_reduction": 1.44,
+        "marginal_cost": 2.048,
+        "marginal_ratio": 0.7031,
+        "avg_ratio": 4.7794,
+        "stop": true,
+        "stop_rule": "已过停止档"
+      },
+      {
+        "level": 6,
+        "samples": 33,
+        "tokens": 422400,
+        "seconds": 990.0,
+        "cost_yuan": 8.448,
+        "n_correct": 21.94,
+        "n_wrong": 3.06,
+        "n_undecided": 0.0,
+        "new_findings": 1.14,
+        "error_reduction": 1.14,
+        "marginal_cost": 4.096,
+        "marginal_ratio": 0.2783,
+        "avg_ratio": 2.5971,
+        "stop": true,
+        "stop_rule": "已过停止档"
+      }
+    ],
+    "stopping": {
+      "r1_trigger_level": 3,
+      "r2_trigger_level": 4,
+      "earliest_stop_level": 3,
+      "best_level": 3,
+      "diminishing_returns": true,
+      "conclusion": "边际收益递减=是；R1(边际归零)触发档=3，R2(边际不划算)触发档=4，最优停止档=3"
+    }
+  },
+  "case_validation": {
+    "real_track": {
+      "method": "逐轮抽取数值答案，比较 B4 档 5 轮精修是否改变数值结论",
+      "task_checks": [
+        {
+          "file": "T1_B4_trace.json",
+          "rounds": 5,
+          "numeric_answer_stable_across_rounds": true,
+          "distinct_numeric_versions": 1
+        },
+        {
+          "file": "T2_B4_trace.json",
+          "rounds": 5,
+          "numeric_answer_stable_across_rounds": true,
+          "distinct_numeric_versions": 1
+        },
+        {
+          "file": "T3_B4_trace.json",
+          "rounds": 5,
+          "numeric_answer_stable_across_rounds": true,
+          "distinct_numeric_versions": 1
+        }
+      ],
+      "all_rounds_numerically_identical": true,
+      "finding": "真实轨 5 轮精修的数值答案逐轮完全一致，追加计算 0 次改变结论。这是「强模型(DeepSeek-V4-Pro)+判据明确的结构化任务，B0 即满分、追加计算无收益」的直接证据，属可靠负结果，不外推到弱模型或开放式任务。",
+      "is_real": true
+    },
+    "boundary": {
+      "core": "追加计算（best-of-n / 多轮精修）只能消除采样噪声，救不了模型对某类信号的系统性误判；当任务判据明确且模型足够强时，B0 即达上限，追加计算的边际收益为 0。",
+      "real_track_boundary": "本次真实轨模型强、任务结构化，B0 全对 → 追加计算无用武之地（可靠负结果）。",
+      "proxy_track_boundary": "代理轨困难档 p≈0.55 才呈现边际递减，说明『任务越难/模型越弱，最优预算越靠后』。",
+      "honest_note": "不虚构『追加计算改对真实错题』的案例；本评价集内强模型无误判可改，故如实记录 0 次改变。"
+    }
+  },
+  "integration_note": "v4.1 在 v4.0 真实轨结论基础上，新增①费用折算(真实token×参考单价) ②代理轨(best-of-n 边际递减+R1/R2双停止规则，明确标注非真实) ③案例验证与能力边界。真实轨所有结论字段未改动。"
+}

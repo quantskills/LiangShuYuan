@@ -1,0 +1,24 @@
+{
+  "name": "lynch-peg-hunter",
+  "version": "1.0.0",
+  "description": "Peter Lynch PEG 成长股筛选 BUILD：输出 PEG、成长质量、可选分析师一致性、评分、信号和阻断原因，并提供只消费 signals/prices 的轻量回测与 HTML 报告框架。",
+  "asset_type": "stock",
+  "tags": ["quant", "build", "stock", "peg", "growth", "development"],
+  "data_source": "PandaAI data (panda_data)",
+  "build_type": "hybrid",
+  "scripts": {
+    "build": "scripts/build.py",
+    "test": "scripts/test.py",
+    "backtest": "scripts/backtest.py",
+    "export_production": "scripts/export_production.py"
+  },
+  "references": [
+    "references/api_guide.md",
+    "references/formulas.md"
+  ],
+  "production_skill": "production/SKILL.md",
+  "production_outputs": [
+    "lynch_peg_signals.parquet",
+    "lynch_peg_build_results.parquet"
+  ]
+}

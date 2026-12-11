@@ -1,0 +1,14 @@
+Raw receipts 22 | requested rows 255 of 255
+Missing rows []
+Started UTC: 2026-11-12T14:04:10.684703+00:00
+Traceback (most recent call last):
+  File "/Users/dmiwu/work/PythonProject/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-oos-2026-20261112/run_oos.py", line 163, in <module>
+    main()
+    ~~~~^^
+  File "/Users/dmiwu/work/PythonProject/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-oos-2026-20261112/run_oos.py", line 99, in main
+    schedules, events = event_schedules(days, TEST, atm, chain, 2026)
+                        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dmiwu/work/PythonProject/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-oos-2026-20261112/fomc.py", line 20, in event_schedules
+    assert len(named_dates) == 8, named_dates
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [('January', '28'), ('March', '18'), ('April', '29'), ('June', '17'), ('July', '29'), ('September', '16'), ('October', '28'), ('December', '9'), ('January', '27')]

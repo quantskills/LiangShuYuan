@@ -1,0 +1,11 @@
+{
+  "start_date": "2026-01-05",
+  "trading_days": 20,
+  "stocks_per_day": 20,
+  "industries": 3,
+  "industry_date_combinations": 60,
+  "seed": 18,
+  "rule_version": "v1.0.0",
+  "data_version": "panda-data-v1",
+  "data_date": "20260130"
+}

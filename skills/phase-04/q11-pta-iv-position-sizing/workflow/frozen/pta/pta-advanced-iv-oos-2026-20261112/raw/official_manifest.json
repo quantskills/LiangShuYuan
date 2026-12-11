@@ -1,0 +1,2378 @@
+[
+  {
+    "day": "20260105",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260105/OptionDataDaily.txt",
+    "sha256": "94cc4df46d8e8feebe7a400366052bfa96d244f731f94e5facc21b30a0ff5014"
+  },
+  {
+    "day": "20260105",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260105/FutureDataDaily.txt",
+    "sha256": "38a1375d615b36b72b7700ed903f39e857aca19f79e3a0136c69e5fd0a1be34f"
+  },
+  {
+    "day": "20260106",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260106/OptionDataDaily.txt",
+    "sha256": "d844ba23059457c9cf9a54408018a62c9bc318ede36c3c51c7f23740b78e7907"
+  },
+  {
+    "day": "20260106",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260106/FutureDataDaily.txt",
+    "sha256": "fc5c58f063c1431580498f4b964e450e2bad861c2fa1e53657aefd2c55d5c6ef"
+  },
+  {
+    "day": "20260107",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260107/OptionDataDaily.txt",
+    "sha256": "10728d41c091c74337dc6caa6f98fb7ffb2c38f9edcade3481f8a0cad4355b2e"
+  },
+  {
+    "day": "20260107",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260107/FutureDataDaily.txt",
+    "sha256": "7e5c4e60a3c1375ef58ee93761dc11dfaae15c3ee1598e2342522712bdfbf7ee"
+  },
+  {
+    "day": "20260108",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260108/OptionDataDaily.txt",
+    "sha256": "650ecb4317abbcccd6d594158b3b479f200fb4c1cc07f16c64cdabfcbae94366"
+  },
+  {
+    "day": "20260108",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260108/FutureDataDaily.txt",
+    "sha256": "d7bfdc68b4cf2b65652bf3f61ec1289109679ad1662b14562a54ff07816c53dd"
+  },
+  {
+    "day": "20260109",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260109/OptionDataDaily.txt",
+    "sha256": "67cf4c533fbe423f6fd6572a54abca20c2d5c8525afe617d6f13ac3bf6e53d9b"
+  },
+  {
+    "day": "20260109",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260109/FutureDataDaily.txt",
+    "sha256": "57b508ff7c9e6058eec1a478e69479b08ff61e3db04adb3a4a529ead2bc53f21"
+  },
+  {
+    "day": "20260112",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260112/OptionDataDaily.txt",
+    "sha256": "f0813f1060bce540fa3c69968d8b17d4e59a14fcdf45ddb32bd76d65fe313bc1"
+  },
+  {
+    "day": "20260112",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260112/FutureDataDaily.txt",
+    "sha256": "8adadf158e530a208c053031712d37963079c1bdfe60fc70a67b4c582c9083c2"
+  },
+  {
+    "day": "20260113",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260113/OptionDataDaily.txt",
+    "sha256": "e50a8d83a6dc62608a6a5b1fcec25c219ec3d231d96aa1786300d7a6bb37385b"
+  },
+  {
+    "day": "20260113",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260113/FutureDataDaily.txt",
+    "sha256": "922816072ef795ae6f216b40a0fac3e16e095e3c01ec2628f28b532854e6ca7e"
+  },
+  {
+    "day": "20260114",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260114/OptionDataDaily.txt",
+    "sha256": "1670b49f28e8fb2d57622a9483a69f2284f12eebe5f0323e11575db914cd7649"
+  },
+  {
+    "day": "20260114",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260114/FutureDataDaily.txt",
+    "sha256": "c02e0c1747a6a0ceced31e40c70b5c78b6feb66fd19c760f25c7949c93711d1d"
+  },
+  {
+    "day": "20260115",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260115/OptionDataDaily.txt",
+    "sha256": "cb075eb7a5e0b8c78a5ab7b8f3e47ecf617a02017aa51822aa4edc08d703f6a2"
+  },
+  {
+    "day": "20260115",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260115/FutureDataDaily.txt",
+    "sha256": "dc46a07e977b4008338c2b86ddeac43d422739148f577582237a21199abfae80"
+  },
+  {
+    "day": "20260116",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260116/OptionDataDaily.txt",
+    "sha256": "f1336f5dad884c7a3a4d80932d6032b6188c12772bdf01cef384a4ad30519418"
+  },
+  {
+    "day": "20260116",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260116/FutureDataDaily.txt",
+    "sha256": "e384cd22b5f72ac53b9770f6b28bcdc9448cb081947f6b0888a7a538b890a155"
+  },
+  {
+    "day": "20260119",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260119/OptionDataDaily.txt",
+    "sha256": "08e05375066f59aaa6995af54062b70c028bb8e79a650dcd523a8f21baa53d54"
+  },
+  {
+    "day": "20260119",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260119/FutureDataDaily.txt",
+    "sha256": "69b07835d37196f988d0c926873e5639bdcf4454d97b6929f38af2b58b8ff51b"
+  },
+  {
+    "day": "20260120",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260120/OptionDataDaily.txt",
+    "sha256": "87413b9f3af93fa911b70fdda76d10dd98520495640b50c621c6f31fffe85fe3"
+  },
+  {
+    "day": "20260120",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260120/FutureDataDaily.txt",
+    "sha256": "32592d00d80630e8db4b5c54bccb74dd522ad06981f509c113dfad97f6aa0ea6"
+  },
+  {
+    "day": "20260121",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260121/OptionDataDaily.txt",
+    "sha256": "d2c9cfd0179853b60754b2e5f8eec68048346ae41f06a3a0722ab6c24417d840"
+  },
+  {
+    "day": "20260121",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260121/FutureDataDaily.txt",
+    "sha256": "a58e1244afbf5ddb69931d849b2471e8b3921be5f903057977a31b086884e2d8"
+  },
+  {
+    "day": "20260122",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260122/OptionDataDaily.txt",
+    "sha256": "1453e260e099858689ea5093fe66ae26c0236694adaddfadbf73a3d0bea261fd"
+  },
+  {
+    "day": "20260122",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260122/FutureDataDaily.txt",
+    "sha256": "b6dab2128d62b625ae49a8354bce46146ccedfeb265d677b12529dec861d0f75"
+  },
+  {
+    "day": "20260123",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260123/OptionDataDaily.txt",
+    "sha256": "201eb6b19979588c9e083398903bc6971c1884a3447e319221e9a35418cd1359"
+  },
+  {
+    "day": "20260123",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260123/FutureDataDaily.txt",
+    "sha256": "6778f024e745c599fa9c20d6103414948220f260bde7abc949ec62297fa93933"
+  },
+  {
+    "day": "20260126",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260126/OptionDataDaily.txt",
+    "sha256": "4e336366e09f465950647bd16e3f883833056d5ade8139ea088f65c28ef13a56"
+  },
+  {
+    "day": "20260126",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260126/FutureDataDaily.txt",
+    "sha256": "8e65c0d0f2bf98d80d30d9fa20cf904a40782c1a0a83c075d562acd0226222ab"
+  },
+  {
+    "day": "20260127",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260127/OptionDataDaily.txt",
+    "sha256": "5588371e386c5b240a240bb349ba11d0366761d73b4267fd6d1b097bb5a1ae5b"
+  },
+  {
+    "day": "20260127",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260127/FutureDataDaily.txt",
+    "sha256": "76ae4f8e80411db12c32762b9160cb762f7149a0ed9858ef2073ac93c06c93ab"
+  },
+  {
+    "day": "20260128",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260128/OptionDataDaily.txt",
+    "sha256": "025e0eec31198c82be8b99817a31082156eb4facd14660405df33667e5e6e2cd"
+  },
+  {
+    "day": "20260128",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260128/FutureDataDaily.txt",
+    "sha256": "f75d324334d908627df31df6bf3a3cef68f77c28f6d6f0474efd163ed928238a"
+  },
+  {
+    "day": "20260129",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260129/OptionDataDaily.txt",
+    "sha256": "618538c18e8a2bbe9ab1bb669e0e9767fe2b29e82225e9346710af8a84341aec"
+  },
+  {
+    "day": "20260129",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260129/FutureDataDaily.txt",
+    "sha256": "ae0a735bc62afd322c4682a23428906b93ca9a643bb9ba87ca6922aee0b81c02"
+  },
+  {
+    "day": "20260130",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260130/OptionDataDaily.txt",
+    "sha256": "c586c2c2ea6a2abacf70aa43c410eb4ad540ee4f912fe436909f91b103f0d855"
+  },
+  {
+    "day": "20260130",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260130/FutureDataDaily.txt",
+    "sha256": "ce167c5cc4b2f8330b3416fcdb7c45b785ec822a2b970e41fada8569ea065090"
+  },
+  {
+    "day": "20260202",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260202/OptionDataDaily.txt",
+    "sha256": "23dc801f7518eb312ec76e9eb4fc81ee6204a6a31d1be49b3c6b6b3761976792"
+  },
+  {
+    "day": "20260202",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260202/FutureDataDaily.txt",
+    "sha256": "2786df400d2bcf846228f353afa715c54d354ae09dedce79cc31322056cfc0bd"
+  },
+  {
+    "day": "20260203",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260203/OptionDataDaily.txt",
+    "sha256": "8f1cbf093c53104fd953933433ce014a9c438b13ee3d8c84c2b97eea6bf7d77a"
+  },
+  {
+    "day": "20260203",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260203/FutureDataDaily.txt",
+    "sha256": "ef7b4e8d9c7884899b167e1036eb32b649d7ccab6461b0de3b8e694e9c862e39"
+  },
+  {
+    "day": "20260204",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260204/OptionDataDaily.txt",
+    "sha256": "d1e1ebbd59c20d8fb31d2516f345d46e320f4e90810199650ce388b771d9c252"
+  },
+  {
+    "day": "20260204",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260204/FutureDataDaily.txt",
+    "sha256": "e6425590b65cb85eb5a40b071879d2635f48ea85fff7311a58a8913994d8557e"
+  },
+  {
+    "day": "20260205",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260205/OptionDataDaily.txt",
+    "sha256": "5d0329bbb2bbf95d19cf116c846e8194080bcf4b61fc65814c6013bf1ebf7299"
+  },
+  {
+    "day": "20260205",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260205/FutureDataDaily.txt",
+    "sha256": "546f0b8536030f557408ffa440b59013db9fad1e2586b04e1d84dc1fc14d4bf2"
+  },
+  {
+    "day": "20260206",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260206/OptionDataDaily.txt",
+    "sha256": "376bce2551541f55a30c391ba3a7dd3c37ee04adac59e3fe10eb334406a1005d"
+  },
+  {
+    "day": "20260206",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260206/FutureDataDaily.txt",
+    "sha256": "7d919daa342683dfde5b87fb99bb729f362391d0a422b4194231d3eccd1ece89"
+  },
+  {
+    "day": "20260209",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260209/OptionDataDaily.txt",
+    "sha256": "484803ddf854cbef99fa6948165ebdcc6c2420474eb81e5aa57012490dbe72e6"
+  },
+  {
+    "day": "20260209",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260209/FutureDataDaily.txt",
+    "sha256": "1fa2d04cf0c1285470e984646caab342050b3b6247b8b9ab80163f672216af80"
+  },
+  {
+    "day": "20260210",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260210/OptionDataDaily.txt",
+    "sha256": "bfcad41bb5b2781c48bb94f7f9d65130044205c3c26f2734bc8cb6cecfffdfc8"
+  },
+  {
+    "day": "20260210",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260210/FutureDataDaily.txt",
+    "sha256": "ddb8c11d6b60b86d6bf5e22c9ac8a23fa58f74d28e02ed3de6a48b4c665e56ed"
+  },
+  {
+    "day": "20260211",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260211/OptionDataDaily.txt",
+    "sha256": "a0b78e72455bf6bccec4d32304a583f06b2a0b77abe5d77bd81a1841d02d0c20"
+  },
+  {
+    "day": "20260211",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260211/FutureDataDaily.txt",
+    "sha256": "986b8c18759d5a8a596a8bb383a72871ac5a46ba6e2c2fc92d335423f0fefc66"
+  },
+  {
+    "day": "20260212",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260212/OptionDataDaily.txt",
+    "sha256": "3ae0d6f23f485e8948763ca28cf8b1587977b27ba969cbef10946a3d9d774caf"
+  },
+  {
+    "day": "20260212",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260212/FutureDataDaily.txt",
+    "sha256": "8926683c94da34763b1d8e305e9e94b992e07d9df0b8b9468d110d9798310f8e"
+  },
+  {
+    "day": "20260213",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260213/OptionDataDaily.txt",
+    "sha256": "120f9fb97bf4fdf928561d4dc9fe28b2c7741bb14ce38d1fd586c77886c5dc63"
+  },
+  {
+    "day": "20260213",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260213/FutureDataDaily.txt",
+    "sha256": "4a20106bfdb325910d88dcc842c0df30183617d62db48b591b77e111d6867c17"
+  },
+  {
+    "day": "20260224",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260224/OptionDataDaily.txt",
+    "sha256": "2fdfb36cfeab21f0708b61a9680fce2330c04a9af6f47c98275a2bb445d83bd4"
+  },
+  {
+    "day": "20260224",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260224/FutureDataDaily.txt",
+    "sha256": "4dc040e27060a5e409885df3e66bcf8fbe74dd64e545b2fd8d9cb38adb3e2580"
+  },
+  {
+    "day": "20260225",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260225/OptionDataDaily.txt",
+    "sha256": "afb27338bb588d12843fc8599cd313cea3cb0f3006884843c344f787dad036cf"
+  },
+  {
+    "day": "20260225",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260225/FutureDataDaily.txt",
+    "sha256": "a303486139e0d12736febce43526f607513dbf08e67f73bf7ca55333e6a2bbbc"
+  },
+  {
+    "day": "20260226",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260226/OptionDataDaily.txt",
+    "sha256": "1dc85f9baf112a4c9a125387af4224e31395989670d01f59dbbd308df46ec4d2"
+  },
+  {
+    "day": "20260226",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260226/FutureDataDaily.txt",
+    "sha256": "c013d78241fb3ae455573ddcef030608a6ec8944b56e6bbfe9a7dc6ed61f819f"
+  },
+  {
+    "day": "20260227",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260227/OptionDataDaily.txt",
+    "sha256": "4257fe34e6d42979396215445b29652efbb90795058e2d3a2a173b3a588f9d67"
+  },
+  {
+    "day": "20260227",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260227/FutureDataDaily.txt",
+    "sha256": "bde8a3b13512b6f515fd594ca17f55b3242d35b4ce0fbbf69c03022ba9141435"
+  },
+  {
+    "day": "20260302",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260302/OptionDataDaily.txt",
+    "sha256": "06311e58c7b433801b06f4eefdc0da68c923bfc2d3cf0aa0bacaf1e1b546bec3"
+  },
+  {
+    "day": "20260302",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260302/FutureDataDaily.txt",
+    "sha256": "b43a9ab97a7bae3d3271cc5c9f63ff59b7e8b9a6a05edcaca281640a20f2ef0c"
+  },
+  {
+    "day": "20260303",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260303/OptionDataDaily.txt",
+    "sha256": "0aa531626466dcc0c742da9da2c12673e3ca0befe9d83ba353f525df0ee10187"
+  },
+  {
+    "day": "20260303",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260303/FutureDataDaily.txt",
+    "sha256": "f8f9ef9f8379098cebf59308397d13b1e922c9d7021367815bef525de97af28a"
+  },
+  {
+    "day": "20260304",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260304/OptionDataDaily.txt",
+    "sha256": "ee1a6e41c90dc15f0f07d8e896e3886a4308583d1e268fa6820b9b3c68b8ffcb"
+  },
+  {
+    "day": "20260304",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260304/FutureDataDaily.txt",
+    "sha256": "8366dcb4e8a82a135422ef14debb8475169452b2dd9a5529f3cfc3402c93068c"
+  },
+  {
+    "day": "20260305",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260305/OptionDataDaily.txt",
+    "sha256": "0b134ce75c3c599fb921043fee9e0fead8203399c6176598d3847a1cb8e8f5f1"
+  },
+  {
+    "day": "20260305",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260305/FutureDataDaily.txt",
+    "sha256": "89e98dd391588ab95cb92622c9e6b2392df1f391f6bed69b1d98b98fea28c017"
+  },
+  {
+    "day": "20260306",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260306/OptionDataDaily.txt",
+    "sha256": "613e3a7c7d724b5ce67034cbb3cfedce391ad7c7c7d01aeabab468cd962c7511"
+  },
+  {
+    "day": "20260306",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260306/FutureDataDaily.txt",
+    "sha256": "f6c328d22f69278af2cc03933a59ba2275503079046b52fa8bb88dca2a4ace26"
+  },
+  {
+    "day": "20260309",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260309/OptionDataDaily.txt",
+    "sha256": "850b9a8ab692b3978485b1f812648bab76a817ec9b948ea1d11d9412f50aa7f3"
+  },
+  {
+    "day": "20260309",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260309/FutureDataDaily.txt",
+    "sha256": "a19087818463a14af1e6dc9b0897ac88ae0bf4bbc20ee45680087011174c975c"
+  },
+  {
+    "day": "20260310",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260310/OptionDataDaily.txt",
+    "sha256": "7e164540f2d666519ad893c561bc07659ef57fcbe493a7e572bee78bf9b9e772"
+  },
+  {
+    "day": "20260310",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260310/FutureDataDaily.txt",
+    "sha256": "243d0f2b1cbdced9713e749d2156cf5f83fe3e29179b1a1be8cebbb840689710"
+  },
+  {
+    "day": "20260311",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260311/OptionDataDaily.txt",
+    "sha256": "d63cf2a64bd129bc79b8c88086a800730116e9e69eb08d751c325c4ff67db42f"
+  },
+  {
+    "day": "20260311",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260311/FutureDataDaily.txt",
+    "sha256": "9ace116bad40dd083ff573e7d192a47f9addb5e0bf28cb3f4326468816f640d2"
+  },
+  {
+    "day": "20260312",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260312/OptionDataDaily.txt",
+    "sha256": "a9737175dcc30abb76008112075e16ff9e826a74794d21c731399f6ed6f24564"
+  },
+  {
+    "day": "20260312",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260312/FutureDataDaily.txt",
+    "sha256": "b0aeec7d934fd180f01fc385db57520e7bbd90e29fd2c8a7917e3543614bb520"
+  },
+  {
+    "day": "20260313",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260313/OptionDataDaily.txt",
+    "sha256": "2af1417109dae071e59815996fea8c5d15d4f6d5b8921aa904f5583392f47ec0"
+  },
+  {
+    "day": "20260313",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260313/FutureDataDaily.txt",
+    "sha256": "d703444f34e4bd949590873488c86848351e28447c53ebf2cec56fc998b1533b"
+  },
+  {
+    "day": "20260316",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260316/OptionDataDaily.txt",
+    "sha256": "33d16388ef446c5c102339ee699f02dc509006af9901343f4ea988e641f134bb"
+  },
+  {
+    "day": "20260316",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260316/FutureDataDaily.txt",
+    "sha256": "60223fe8a11524e26ba09e1235bdb0903613a670e45482b0408af55d84ee7360"
+  },
+  {
+    "day": "20260317",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260317/OptionDataDaily.txt",
+    "sha256": "7d9ef89fd53cdaad964257ed3b88891ba8640c1d1430c7a684e9ac63475dab10"
+  },
+  {
+    "day": "20260317",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260317/FutureDataDaily.txt",
+    "sha256": "f2f22e48c7016ea5254b650f45666dd400c978308fd1ef4fa2c1a8657f0b23d7"
+  },
+  {
+    "day": "20260318",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260318/OptionDataDaily.txt",
+    "sha256": "585f8878ce3d8f6fa35b036642a8bcf831eabb3a67c6f2b3de493278f61b63af"
+  },
+  {
+    "day": "20260318",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260318/FutureDataDaily.txt",
+    "sha256": "ce2015d191179b422d098f7ec844b60fa31a1f14c2ac03284129be7b0924eddd"
+  },
+  {
+    "day": "20260319",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260319/OptionDataDaily.txt",
+    "sha256": "afebc8758b1a172427ad8be325f3a0462727014f91cf8ae543b8ea1363a5e608"
+  },
+  {
+    "day": "20260319",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260319/FutureDataDaily.txt",
+    "sha256": "47240d61aaf6f00bb9d05a42c42f8a31a8563e65f33d7e231255b22d9b3a6464"
+  },
+  {
+    "day": "20260320",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260320/OptionDataDaily.txt",
+    "sha256": "437a43f22c114459cfb51f44c12e16a7a99daf06188b41ac571ab4cbb7cf6222"
+  },
+  {
+    "day": "20260320",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260320/FutureDataDaily.txt",
+    "sha256": "1da9b93cd59c8496a11cecfb9487856bb7903a9d44e743a9e35ddc13603e5e1b"
+  },
+  {
+    "day": "20260323",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260323/OptionDataDaily.txt",
+    "sha256": "6e71f622948b9dde181f1670461f81720ef495dd6abf84b30815b10b5b5f539b"
+  },
+  {
+    "day": "20260323",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260323/FutureDataDaily.txt",
+    "sha256": "54abbee99b40b385d025e8eb15fe83f3fd7a4df82f2e564d326b1a850f564d20"
+  },
+  {
+    "day": "20260324",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260324/OptionDataDaily.txt",
+    "sha256": "e7a6a2249e8954bae5f20e61aeb77403ba1f0372dc6ebb9c3fbfb0e1d3b1e21d"
+  },
+  {
+    "day": "20260324",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260324/FutureDataDaily.txt",
+    "sha256": "7629813fe1a93411495fdef0688f91a3d72192d6e0ddeaa08c5790840f36aad3"
+  },
+  {
+    "day": "20260325",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260325/OptionDataDaily.txt",
+    "sha256": "15f0cb7b05c75ce61377e7bc1073778ea0e066646f6953e8dd27ead9fd5823cb"
+  },
+  {
+    "day": "20260325",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260325/FutureDataDaily.txt",
+    "sha256": "d62899c0a27db617cef136c1fedad6793a19ea4f02c74758ebaf917d02b69a56"
+  },
+  {
+    "day": "20260326",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260326/OptionDataDaily.txt",
+    "sha256": "48cd871bac5606afd0834c23bffdc1d8fc4be7dde233a7fbd12faaab30a1a0d4"
+  },
+  {
+    "day": "20260326",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260326/FutureDataDaily.txt",
+    "sha256": "1a95c63b837f5af0c56509b6f85714bdc89dc6d03595d9f2d375fc8aa12f578f"
+  },
+  {
+    "day": "20260327",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260327/OptionDataDaily.txt",
+    "sha256": "ed862fb7996673e284ccf62d4f81bfbcb5dd74067c8fb713fc8167851b69b21a"
+  },
+  {
+    "day": "20260327",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260327/FutureDataDaily.txt",
+    "sha256": "95787a9e3a68098d9a044dc4c26f6ad010258e25102375a34b8e8bbaa33afed0"
+  },
+  {
+    "day": "20260330",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260330/OptionDataDaily.txt",
+    "sha256": "93c4d98a617990e660d2257aa0a1e30114e24844c4878ffad60a4b14c8c21f75"
+  },
+  {
+    "day": "20260330",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260330/FutureDataDaily.txt",
+    "sha256": "28867334738143853585e66b90d12a13f74952b1c06bb542eb39e05f01197950"
+  },
+  {
+    "day": "20260331",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260331/OptionDataDaily.txt",
+    "sha256": "358d0e241abd580b18212990ba1af3d9a540a9a53ffa517f6cca5ddd08afa2eb"
+  },
+  {
+    "day": "20260331",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260331/FutureDataDaily.txt",
+    "sha256": "a887d5b9ebc12d4755ce9ac73546ae9649a9ab2f2c10487600fab91c8ace148b"
+  },
+  {
+    "day": "20260401",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260401/OptionDataDaily.txt",
+    "sha256": "4a095cff23dedcc5a0be7eae2f212ad145dd950fa737ca3c7183626f25dcffa8"
+  },
+  {
+    "day": "20260401",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260401/FutureDataDaily.txt",
+    "sha256": "56f570114839ca633565522f7de8b5fa08ab9fa7dc1c03ef410d6a98254653c5"
+  },
+  {
+    "day": "20260402",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260402/OptionDataDaily.txt",
+    "sha256": "2f1f01bbed24471518f9b7c533758a0ce3fb34154036de402ad793c235401719"
+  },
+  {
+    "day": "20260402",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260402/FutureDataDaily.txt",
+    "sha256": "57d087c85bf59274632fcfd6102a0e2073b1c7b67b2d9240dce1c02d30fa98cc"
+  },
+  {
+    "day": "20260403",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260403/OptionDataDaily.txt",
+    "sha256": "738241c81f99917b36a842c70dd87c70fa9fdec8759c5648b6b8b22d10709698"
+  },
+  {
+    "day": "20260403",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260403/FutureDataDaily.txt",
+    "sha256": "ac4d5d853b189e02af13065c664944c5461d364b36132e736466391927c9071c"
+  },
+  {
+    "day": "20260407",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260407/OptionDataDaily.txt",
+    "sha256": "32bcc837d77a0a53ca27dcab4eeee51b4c4ee50b24d6d9e128b53494faf6bc13"
+  },
+  {
+    "day": "20260407",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260407/FutureDataDaily.txt",
+    "sha256": "3f243ebf445d68f2c3fcdc3e415c027b98efeeaa5f8a516401abd0d39fa3c8e0"
+  },
+  {
+    "day": "20260408",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260408/OptionDataDaily.txt",
+    "sha256": "a3a3996ba4a6946754b131893c8689225659b3ad69e916f44ed36e767621d4b7"
+  },
+  {
+    "day": "20260408",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260408/FutureDataDaily.txt",
+    "sha256": "00e6d5d621f7a83f936fc292ebabd430b26ac14b40e93c27552690fe2a3f7f3e"
+  },
+  {
+    "day": "20260409",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260409/OptionDataDaily.txt",
+    "sha256": "05801708032363b943a7450a9929ff4369b9cb4fdf3657c13057d3f50e09667e"
+  },
+  {
+    "day": "20260409",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260409/FutureDataDaily.txt",
+    "sha256": "c86faf054470d2b057b37c5740ffd2feef3fc87fc2c02f74bc1153add71ea658"
+  },
+  {
+    "day": "20260410",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260410/OptionDataDaily.txt",
+    "sha256": "c5314b62861fd17b06afe7bf605e882c5938f7e71a7b0f0737bf9d9face86d58"
+  },
+  {
+    "day": "20260410",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260410/FutureDataDaily.txt",
+    "sha256": "620b3009a435483f2ea3ee0e9772e2a01fe28b240b8bf319fcf7d5d28cfce597"
+  },
+  {
+    "day": "20260413",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260413/OptionDataDaily.txt",
+    "sha256": "16b088a0a0bc8c9b05b365aa89f5d3540125c3846e2da1ae0179d8fbb78f5a91"
+  },
+  {
+    "day": "20260413",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260413/FutureDataDaily.txt",
+    "sha256": "5a44d7a371b091a2b3eec0f0559adc861f36d660dd4c7d2f0d553a144b2cc6a1"
+  },
+  {
+    "day": "20260414",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260414/OptionDataDaily.txt",
+    "sha256": "a95c98a7199f89528de219a66b372c0c9bb21ff9a1c1a1aed54832bc5e930e6f"
+  },
+  {
+    "day": "20260414",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260414/FutureDataDaily.txt",
+    "sha256": "457855ac9daafb61a71072717a6345461f33394d2c95fff6daf4f583c20fd353"
+  },
+  {
+    "day": "20260415",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260415/OptionDataDaily.txt",
+    "sha256": "ff55bcc8d71d60aa352bffc7a78c3afdd818ad7f48c4a45319072744b3de4bab"
+  },
+  {
+    "day": "20260415",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260415/FutureDataDaily.txt",
+    "sha256": "479a5d7ee3cb744181c87c0497ae5c778c32ed02cf4cc7b94797a6dc416d8d17"
+  },
+  {
+    "day": "20260416",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260416/OptionDataDaily.txt",
+    "sha256": "8f1447573c9f0afdbe2bc85e827b3bf4ebfedee5b3d38d2ac872f901161fd60f"
+  },
+  {
+    "day": "20260416",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260416/FutureDataDaily.txt",
+    "sha256": "01bcb439be8a63076b397ec503db825fd0205dea62461ede8746d8a0d0cba852"
+  },
+  {
+    "day": "20260417",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260417/OptionDataDaily.txt",
+    "sha256": "6ecdf3023f9eae707c02471f57daa30086f1b71cd981e431ab20b4efccb46425"
+  },
+  {
+    "day": "20260417",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260417/FutureDataDaily.txt",
+    "sha256": "646c812393fe5b3c233c6bc352d0685fece88ce66eef3eae333cf53eda6ba4cd"
+  },
+  {
+    "day": "20260420",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260420/OptionDataDaily.txt",
+    "sha256": "1beedce3f3706ef057d3e9e97147284f41fd43a6c8c940d703fac23956aa8e8b"
+  },
+  {
+    "day": "20260420",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260420/FutureDataDaily.txt",
+    "sha256": "3d896c5510dfbef48a73ab55abdedca1741ed4bd7cf7e2984fe7abc04a5bd9cb"
+  },
+  {
+    "day": "20260421",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260421/OptionDataDaily.txt",
+    "sha256": "d1da66fb03d31d2611511afd551189bf6c6281fdea99fb1022814e163e811841"
+  },
+  {
+    "day": "20260421",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260421/FutureDataDaily.txt",
+    "sha256": "b9976988c2896475d94a06851c0fbb2925f63bb5acdd1f40395d88235b507898"
+  },
+  {
+    "day": "20260422",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260422/OptionDataDaily.txt",
+    "sha256": "8b2631150122ca17a965d1e9f681c4fd07c7fad1733367aae226ae71197ad81d"
+  },
+  {
+    "day": "20260422",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260422/FutureDataDaily.txt",
+    "sha256": "80bd0ea70e22dfcb58f83b66df9639786e246f3a7905e95c3a4c3fd21b2506f9"
+  },
+  {
+    "day": "20260423",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260423/OptionDataDaily.txt",
+    "sha256": "a89e82db7232815839c1cc539bdd6d91306e32b0f4fc49ceaf39a5c19070b955"
+  },
+  {
+    "day": "20260423",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260423/FutureDataDaily.txt",
+    "sha256": "00ff1045997221a6e1caae7f1baf4610aea7a95b91f609c7e5605d5e437f3698"
+  },
+  {
+    "day": "20260424",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260424/OptionDataDaily.txt",
+    "sha256": "c638a932e45a9c73380f681faa9d91bdb63a7f3f25ce3e44129b1a4782431380"
+  },
+  {
+    "day": "20260424",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260424/FutureDataDaily.txt",
+    "sha256": "2491ce2f57355d540138f7b3a9e25ca0199f03e97ab4837826f594945b9e37ca"
+  },
+  {
+    "day": "20260427",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260427/OptionDataDaily.txt",
+    "sha256": "c1f2d565663f170d9e6f64aa9378f3dd69105374371fa4cc5e20b9c1ca7467d8"
+  },
+  {
+    "day": "20260427",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260427/FutureDataDaily.txt",
+    "sha256": "c73abf8b420991ab354e978f39c92d90dc3ce4ef08dc5b7cdfc8cc0b2cdd5238"
+  },
+  {
+    "day": "20260428",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260428/OptionDataDaily.txt",
+    "sha256": "f76b51de5a41e03301ebd7ccbccd56319c5035756a6e0931ec9b7e0a4304df8c"
+  },
+  {
+    "day": "20260428",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260428/FutureDataDaily.txt",
+    "sha256": "75b116a258455d63df69c853fe29bbfe9bc08ca08b747aaa762268d671978f1f"
+  },
+  {
+    "day": "20260429",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260429/OptionDataDaily.txt",
+    "sha256": "4b795ee50811ef05b9cfd01f331a3c361841b196d3b7fddb0c1859a426f313db"
+  },
+  {
+    "day": "20260429",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260429/FutureDataDaily.txt",
+    "sha256": "c629be36d9455cd28623feffb1417da2e555f8637e470c3678bca24fb2878424"
+  },
+  {
+    "day": "20260430",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260430/OptionDataDaily.txt",
+    "sha256": "11301b4888be44637795d8ac91ae2602036ba2bebfacd7566d8761764aa13b3b"
+  },
+  {
+    "day": "20260430",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260430/FutureDataDaily.txt",
+    "sha256": "4b9ecd3ca480ea901ba7bd50c5b9d8362a4a17afb64dc33ef140f898feedbaeb"
+  },
+  {
+    "day": "20260506",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260506/OptionDataDaily.txt",
+    "sha256": "2cc6729f85af9f2df76cff29bb6b1b0b571759c7f9816ae10669da6191053ef8"
+  },
+  {
+    "day": "20260506",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260506/FutureDataDaily.txt",
+    "sha256": "151cc4f40ba7201bfba4dd689541b1ad141bccb0bdacdea7ceedacbb82cf7d6f"
+  },
+  {
+    "day": "20260507",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260507/OptionDataDaily.txt",
+    "sha256": "a79d6037f508fc825b9baf465858e8a6573fd7a2da6a2de151357c733da529ac"
+  },
+  {
+    "day": "20260507",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260507/FutureDataDaily.txt",
+    "sha256": "96237d1182b1c1b8339ed22f9f0df96f7a7e7ee128f7af3b4f9b15f9b699b239"
+  },
+  {
+    "day": "20260508",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260508/OptionDataDaily.txt",
+    "sha256": "63eb374463a45c601eeec889278a81774a8b0598185926a92a8b74db228927ff"
+  },
+  {
+    "day": "20260508",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260508/FutureDataDaily.txt",
+    "sha256": "36dbf560f2b6c2ab6e260912591f53cfea1e92eca89785aa20a1eafd6a66c099"
+  },
+  {
+    "day": "20260511",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260511/OptionDataDaily.txt",
+    "sha256": "15a1dba872379f03d8e536470dbeca60f332612139a4cbebf400459e2cec225d"
+  },
+  {
+    "day": "20260511",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260511/FutureDataDaily.txt",
+    "sha256": "1df2581b1134e78f0b17e2cd950ed9a9197ef487af5c79290acef83bcb26457a"
+  },
+  {
+    "day": "20260512",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260512/OptionDataDaily.txt",
+    "sha256": "8aecbbe945414b6e524c2dea61edf1e7934e446b6d6c4d8a883094997b656012"
+  },
+  {
+    "day": "20260512",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260512/FutureDataDaily.txt",
+    "sha256": "1a9984a11d4b45472390b5b81c2b18fffb5a328e9f88dc1cde608a6920ef50eb"
+  },
+  {
+    "day": "20260513",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260513/OptionDataDaily.txt",
+    "sha256": "ebc2cfd61bf8fe6a408f9c23607f3328a3a2404dafd6fa375afeeead1af82e41"
+  },
+  {
+    "day": "20260513",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260513/FutureDataDaily.txt",
+    "sha256": "51969c579df36d8d9e4af041570df747317d3443401492c20f8ba82a1a7d9b6c"
+  },
+  {
+    "day": "20260514",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260514/OptionDataDaily.txt",
+    "sha256": "df7e94022439240240f994eacaaa4cf07ce9883131ffad845e37497bd7ecd053"
+  },
+  {
+    "day": "20260514",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260514/FutureDataDaily.txt",
+    "sha256": "98f00de208426259eb1a29297eb57aa0108b050b801668c40e19f86bdbdab171"
+  },
+  {
+    "day": "20260515",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260515/OptionDataDaily.txt",
+    "sha256": "0fdd4bc036c9b898f2018a8404e1f98af5a8cf1b47fdcc06ad6ece2844b18d14"
+  },
+  {
+    "day": "20260515",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260515/FutureDataDaily.txt",
+    "sha256": "b4eb9d6327f322e9eb406c054fc7774339ff9db312d1e75ed65d5f13c24742a7"
+  },
+  {
+    "day": "20260518",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260518/OptionDataDaily.txt",
+    "sha256": "c824d963598e28a1d2be6e0edf34231178e742f98a1cf9ff803d252b687e874a"
+  },
+  {
+    "day": "20260518",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260518/FutureDataDaily.txt",
+    "sha256": "40e442149ae56882f8fc8cc2160366899651a66589e3cc0f783789e8dad0ea0e"
+  },
+  {
+    "day": "20260519",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260519/OptionDataDaily.txt",
+    "sha256": "12c601f71e24d304c4e10a254ba0fc28d859db0334465e6103d574989d5fd0d2"
+  },
+  {
+    "day": "20260519",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260519/FutureDataDaily.txt",
+    "sha256": "8b0807952b423b20977fd8e6a0e0d2b133c3d5332696286db325f52e69498951"
+  },
+  {
+    "day": "20260520",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260520/OptionDataDaily.txt",
+    "sha256": "f5cc6420a75852208b8b3049d9bcd8cbe399dfdfc1f51d8f3ed63f3edef4d879"
+  },
+  {
+    "day": "20260520",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260520/FutureDataDaily.txt",
+    "sha256": "5f65e5cea1c192d7d47bc28748305b1c763e1e97a53f3f6e59a5bd71a698a7df"
+  },
+  {
+    "day": "20260521",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260521/OptionDataDaily.txt",
+    "sha256": "ca29ff963a263b884dda75aa0c7f1fbf1f761ceab4f363ff0f67a92ec533f3c0"
+  },
+  {
+    "day": "20260521",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260521/FutureDataDaily.txt",
+    "sha256": "d6d0302ae8074b298bbe1c388c1955a9132fc1c69d5e453ba5b38ebce9b66de0"
+  },
+  {
+    "day": "20260522",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260522/OptionDataDaily.txt",
+    "sha256": "ea3e48f0d8c6f1be0d6847f1646f67925469ebf58c58087ecf68ab077c2e8945"
+  },
+  {
+    "day": "20260522",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260522/FutureDataDaily.txt",
+    "sha256": "40ed73f963210ac4e070188ab91b1d1eedffdf9adc694403764d2f962369b8a4"
+  },
+  {
+    "day": "20260525",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260525/OptionDataDaily.txt",
+    "sha256": "00203038bfb3d344b8e91720944d583ff21a6762b40db365363bd62038175df3"
+  },
+  {
+    "day": "20260525",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260525/FutureDataDaily.txt",
+    "sha256": "339b6a1ff85d76abff287049f7335058ace8dd26ca235e7d0b25065e62a5f585"
+  },
+  {
+    "day": "20260526",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260526/OptionDataDaily.txt",
+    "sha256": "39e7ef582f0703b8036e302488a21dfa8891ab1ae0a23a3ef59e1c50817da8f8"
+  },
+  {
+    "day": "20260526",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260526/FutureDataDaily.txt",
+    "sha256": "5ae60cd776e6b416c805245791b3e5e215e0ecd21aa410ff9f107cd99771c4d1"
+  },
+  {
+    "day": "20260527",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260527/OptionDataDaily.txt",
+    "sha256": "bfec998a4f1686bf04fdd81f61925306e2e1ca1955c86e44e5308552a32e4651"
+  },
+  {
+    "day": "20260527",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260527/FutureDataDaily.txt",
+    "sha256": "6f340e74c8d68ead24031eab5b92602a8eef08089729002743242a291523650f"
+  },
+  {
+    "day": "20260528",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260528/OptionDataDaily.txt",
+    "sha256": "b57a5d86eea7a5ca6183dd9e8b7f67ea035ecabb2cc7154f3f89df406e317c58"
+  },
+  {
+    "day": "20260528",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260528/FutureDataDaily.txt",
+    "sha256": "5a7d46cff46948ae91e16c7048f21c3f61fee8beec5a0969d0fdfbc21d3e42ad"
+  },
+  {
+    "day": "20260529",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260529/OptionDataDaily.txt",
+    "sha256": "69b2b46262f5384398034d6327de65a913375d7465e30613783c43b9c9079f90"
+  },
+  {
+    "day": "20260529",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260529/FutureDataDaily.txt",
+    "sha256": "703f170ba90442b49ea66991c07d18df52feba9cbf6b119695e71f5c7bf0533f"
+  },
+  {
+    "day": "20260601",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260601/OptionDataDaily.txt",
+    "sha256": "d219abae91ac495ab6d37523996dad479f6b548db1b7f6fd7440d25fd5ed799e"
+  },
+  {
+    "day": "20260601",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260601/FutureDataDaily.txt",
+    "sha256": "7137b3593bc0189b44d626a9a282be71d60e7b701005f7eaa08a50fd6672e920"
+  },
+  {
+    "day": "20260602",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260602/OptionDataDaily.txt",
+    "sha256": "d638588a11769e6d9be5dc27521db3cfdb56c4de385cbb56b9f488d0bf26b8b8"
+  },
+  {
+    "day": "20260602",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260602/FutureDataDaily.txt",
+    "sha256": "01e308144581d249b7df1da98dfed063914222717edede5f5eb6edd421e55695"
+  },
+  {
+    "day": "20260603",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260603/OptionDataDaily.txt",
+    "sha256": "9d5cb09161a6456dbc1a325470f759bcaed7dbf6cef7d963b950aeda0ab2fd8f"
+  },
+  {
+    "day": "20260603",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260603/FutureDataDaily.txt",
+    "sha256": "fee6c3ee5411d1761b5f20352c71504f626c7f98b55aae827d81d4ad5461cb16"
+  },
+  {
+    "day": "20260604",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260604/OptionDataDaily.txt",
+    "sha256": "4c817804665a54efbc94eed069d5c606e2c776eea9732a8001376d0df7aaab00"
+  },
+  {
+    "day": "20260604",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260604/FutureDataDaily.txt",
+    "sha256": "81de0695558953b48ae1c43477ddca5586232770b884af6ba8b73706d3527321"
+  },
+  {
+    "day": "20260605",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260605/OptionDataDaily.txt",
+    "sha256": "5ae8abfe7ed9667584b7027fe238d80643b2f1f41d3b183650fb590306ade834"
+  },
+  {
+    "day": "20260605",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260605/FutureDataDaily.txt",
+    "sha256": "ec847d68405c249d8b7b8d015223d2c846fb113b1374623da0afd2596a9754a1"
+  },
+  {
+    "day": "20260608",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260608/OptionDataDaily.txt",
+    "sha256": "5c140c2c8fe4067905e42a10f94aff17626b74ab94743b35f0ca348c5b9fd9d4"
+  },
+  {
+    "day": "20260608",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260608/FutureDataDaily.txt",
+    "sha256": "1fc9f398fb2cad0aa62e1ff7fb115f50eacd5411454e9a3522d068bd8ad42190"
+  },
+  {
+    "day": "20260609",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260609/OptionDataDaily.txt",
+    "sha256": "2e554dcbf6cf88b0aa84b42c44dda6f7e67d55bc6719cb3e19fcb0d9e361b0ad"
+  },
+  {
+    "day": "20260609",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260609/FutureDataDaily.txt",
+    "sha256": "948e8c4f95b4ab981695b93f1fb1b25231486ce013297e5d9a06eaa2d5daeb4c"
+  },
+  {
+    "day": "20260610",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260610/OptionDataDaily.txt",
+    "sha256": "18000ffcb636a0a9b4c162d37169ba6e0fcf2885baa43d5df9d530938555c925"
+  },
+  {
+    "day": "20260610",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260610/FutureDataDaily.txt",
+    "sha256": "751e557ae5822d38d5634f7e750a1f3e032d6b9248380546e2d0e90e3f758054"
+  },
+  {
+    "day": "20260611",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260611/OptionDataDaily.txt",
+    "sha256": "f310cc233cab1d708c4841570cb84c28f3bc1d0b34720a0b814b35b1095d3213"
+  },
+  {
+    "day": "20260611",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260611/FutureDataDaily.txt",
+    "sha256": "49fde0a3e9d27ff4122fd5a3fdce6b9b12412dfd992405778db041e9da121cbb"
+  },
+  {
+    "day": "20260612",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260612/OptionDataDaily.txt",
+    "sha256": "2a0bb20ccc2cfcc681d519464355db96cd0dff4e039df40d2e4995d1a874040b"
+  },
+  {
+    "day": "20260612",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260612/FutureDataDaily.txt",
+    "sha256": "345fdccd5a47fec8793780a9eeaa57264c898a2e8b79c2fd3892fb123a1ec4fc"
+  },
+  {
+    "day": "20260615",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260615/OptionDataDaily.txt",
+    "sha256": "79bc97448ee52834a6088878c4d77ca90ff1ac764c6dc149596965f1786bd9aa"
+  },
+  {
+    "day": "20260615",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260615/FutureDataDaily.txt",
+    "sha256": "a0e82ad06cfd52f3322d62e3fa272ec3649aaee70fb32dc0c20bcbfd658e712d"
+  },
+  {
+    "day": "20260616",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260616/OptionDataDaily.txt",
+    "sha256": "3674a309fadb8611a3aa99e683aaff64016c761fad13536f307900a589d3161e"
+  },
+  {
+    "day": "20260616",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260616/FutureDataDaily.txt",
+    "sha256": "06996010c728a70fe1fd48bf1ba433dc7653e4a55692cdf79506a6deb260dd5c"
+  },
+  {
+    "day": "20260617",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260617/OptionDataDaily.txt",
+    "sha256": "5ecfce19a944fb0db111e5730507943197f4514241e718f1fe130e9bd5281775"
+  },
+  {
+    "day": "20260617",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260617/FutureDataDaily.txt",
+    "sha256": "01bb354a68a890a3ca9730cae938b1a4174a47f8ba2a87125721248f06cad2b5"
+  },
+  {
+    "day": "20260618",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260618/OptionDataDaily.txt",
+    "sha256": "bd94a79ee096bf465e2f413683ccdb8b00c83291a7e0947b050fd849f8840abd"
+  },
+  {
+    "day": "20260618",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260618/FutureDataDaily.txt",
+    "sha256": "c969a1edcb600d206ac46f91ef4869600c96f1c78aa79f81f6f87554482f7787"
+  },
+  {
+    "day": "20260622",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260622/OptionDataDaily.txt",
+    "sha256": "80e6a03d519a795197ebdc9926fee2ac51e4a29fe919ae3ec0c10e0940785dfd"
+  },
+  {
+    "day": "20260622",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260622/FutureDataDaily.txt",
+    "sha256": "224e1006095031e8db8b908c75f581ae46f81fadbc6fcbe14cdce1b2e3f5cfd3"
+  },
+  {
+    "day": "20260623",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260623/OptionDataDaily.txt",
+    "sha256": "31bf2839e0a6be6afacd5ab703566033f6cd09ff997773d4f019aa4500267674"
+  },
+  {
+    "day": "20260623",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260623/FutureDataDaily.txt",
+    "sha256": "a637aaac207681c9bdffdeba22ba9297e790d2caa1e5e05d4c99076a81218b83"
+  },
+  {
+    "day": "20260624",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260624/OptionDataDaily.txt",
+    "sha256": "6c6315c0c9c288924fb460f794ad9ed8c8c3e9f8ba0927c4ee83d5df45f6eb0f"
+  },
+  {
+    "day": "20260624",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260624/FutureDataDaily.txt",
+    "sha256": "e3cac86dcb2c591a117933d655a5d473057caaefdedd49664f1f35d563fee530"
+  },
+  {
+    "day": "20260625",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260625/OptionDataDaily.txt",
+    "sha256": "1e9f72e5718a6a9fb2717ebc6cc659d41e864e4eb6f7500a35bcfc7dec348bdb"
+  },
+  {
+    "day": "20260625",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260625/FutureDataDaily.txt",
+    "sha256": "827d922023093c307f05467c30f02d0f6e72bf55fac4ecfbf1be7b77435fb737"
+  },
+  {
+    "day": "20260626",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260626/OptionDataDaily.txt",
+    "sha256": "cce418fb0d1281902d8cde442bde7461f27f312c33ba33e6fae03ab919555e90"
+  },
+  {
+    "day": "20260626",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260626/FutureDataDaily.txt",
+    "sha256": "237282457709d70b7b45869e56d113a4b96921074982338864944b5eb3d45d00"
+  },
+  {
+    "day": "20260629",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260629/OptionDataDaily.txt",
+    "sha256": "f32f9df60da60778138da16910170cc759ae781e4210e20e41fd2d55cd451ece"
+  },
+  {
+    "day": "20260629",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260629/FutureDataDaily.txt",
+    "sha256": "16281f7e59cf23b33509f76e269ada5d80e72923f51ef97a887ce04d122a387b"
+  },
+  {
+    "day": "20260630",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260630/OptionDataDaily.txt",
+    "sha256": "a5cfcfb3719d38c32ec6fbc7b21a91b9ac9ecb5da157fa725d05f86f961a44b1"
+  },
+  {
+    "day": "20260630",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260630/FutureDataDaily.txt",
+    "sha256": "9b1da063265e32aa81b07cf74d25800ffc3543aba1a3ddc6f0ac6388c297c760"
+  },
+  {
+    "day": "20260701",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260701/OptionDataDaily.txt",
+    "sha256": "e3a3a135cf932c8370baefaaad45b491dd07cf2d38f76c1535d0e867908fa5e4"
+  },
+  {
+    "day": "20260701",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260701/FutureDataDaily.txt",
+    "sha256": "712fe7d61b923f6d3787baf87fdd29b331e9578beba145c47a2bf28bbbbd68a8"
+  },
+  {
+    "day": "20260702",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260702/OptionDataDaily.txt",
+    "sha256": "dbe11343e672f349d720ea167d2f0176e3449fc820ded5ff2b4593940ff1fdee"
+  },
+  {
+    "day": "20260702",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260702/FutureDataDaily.txt",
+    "sha256": "ed5b365815da3ee60d011a15bd9f01785ec584c81cddd9b60cdd8d26ea9f31ba"
+  },
+  {
+    "day": "20260703",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260703/OptionDataDaily.txt",
+    "sha256": "c5e93d96809161b3a2ad139905770fd5417b0e8c1467a22a61d38c7fa7718488"
+  },
+  {
+    "day": "20260703",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260703/FutureDataDaily.txt",
+    "sha256": "1c47bb72f1ce2e3592f33e80a8a70539987c8447d42d5c24f390868fd585ca87"
+  },
+  {
+    "day": "20260706",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260706/OptionDataDaily.txt",
+    "sha256": "91772566be38f61470c53ec92c171fe3923064efa19e2cff9caa0012b053bd31"
+  },
+  {
+    "day": "20260706",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260706/FutureDataDaily.txt",
+    "sha256": "df79879a9befd4361d0004ab89d3f1743f2f9ba7cb92d96385859b72057520f6"
+  },
+  {
+    "day": "20260707",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260707/OptionDataDaily.txt",
+    "sha256": "763ff79ced0835ea1f490c6673b71a2223cb18d3f2f8dea721844cfc1d0297e2"
+  },
+  {
+    "day": "20260707",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260707/FutureDataDaily.txt",
+    "sha256": "943a01ec069495935a618fde2f9928f16d36d981a09fdc50ad1c87fa81643ba0"
+  },
+  {
+    "day": "20260708",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260708/OptionDataDaily.txt",
+    "sha256": "5b32b96ee305848556b89fa5f3278dce684f43749a685f233b67c6f495176689"
+  },
+  {
+    "day": "20260708",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260708/FutureDataDaily.txt",
+    "sha256": "b352ae518a74811de50dee55f980d3ae8cb23ec353a4cc9abf160f33e053588f"
+  },
+  {
+    "day": "20260709",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260709/OptionDataDaily.txt",
+    "sha256": "9c08ab4a5af8e1274b91ab7292e2fdeef93bd2b9a52a62296afd65d7abe8069a"
+  },
+  {
+    "day": "20260709",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260709/FutureDataDaily.txt",
+    "sha256": "59787aff6fc6ea8d2c7b4e229c1eb911c66b1016acfa12b0bc54eb614180d6d4"
+  },
+  {
+    "day": "20260710",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260710/OptionDataDaily.txt",
+    "sha256": "54e4d6de75f45cbc2f20621286691f9e0d778a35846b09d6e31c432e75a39812"
+  },
+  {
+    "day": "20260710",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260710/FutureDataDaily.txt",
+    "sha256": "67503cedf2455a1177704990768f0e28ffba4f46a360af07fc2a436bb867aa63"
+  },
+  {
+    "day": "20260713",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260713/OptionDataDaily.txt",
+    "sha256": "81d7e1be6d4af46faf1b1102dca933a22006cf32dc23b0057b0c749e702f133f"
+  },
+  {
+    "day": "20260713",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260713/FutureDataDaily.txt",
+    "sha256": "36b28d8b28dccf899aaf0c0d0792a81788e4ce1ba69032ac28af654f5c04ebc0"
+  },
+  {
+    "day": "20260714",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260714/OptionDataDaily.txt",
+    "sha256": "c05427baa2f0b32d1213442466322aa56a8932ff009503aec824b4cb4d8d6432"
+  },
+  {
+    "day": "20260714",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260714/FutureDataDaily.txt",
+    "sha256": "aa9f87b99346ab7f2ff01028b68ac9ea4627c3b4925dff4b02023bfd03712975"
+  },
+  {
+    "day": "20260715",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260715/OptionDataDaily.txt",
+    "sha256": "0a8607bb8b3f06025b0f4ec2bd1dc29d1c46c2f31467412c462ac79cb045b4a9"
+  },
+  {
+    "day": "20260715",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260715/FutureDataDaily.txt",
+    "sha256": "d58de8104d139dc066f3274ad5e9a79534018963e974a0203296c53b1cf03563"
+  },
+  {
+    "day": "20260716",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260716/OptionDataDaily.txt",
+    "sha256": "ff9f1a3e20e4db2ab1846d1d297845b638d7dd62288b927cec1da7de7132866b"
+  },
+  {
+    "day": "20260716",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260716/FutureDataDaily.txt",
+    "sha256": "6a9653eb335c203114f7bd6f4271b4252266aa47cfc243982de4581f93672da7"
+  },
+  {
+    "day": "20260717",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260717/OptionDataDaily.txt",
+    "sha256": "7c2459d70ffb3afe68b4767c9df7b50b6001feb8d7ff9e230345549fccf1115c"
+  },
+  {
+    "day": "20260717",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260717/FutureDataDaily.txt",
+    "sha256": "b66955432e1c49d21d3bbb9db2f4a2ed0fd85d6b1e932330d45807020a1f7e94"
+  },
+  {
+    "day": "20260720",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260720/OptionDataDaily.txt",
+    "sha256": "e09a94afe9362f39aae4d4a28374affa63fc7ad4a64a2c04183161733f3febd1"
+  },
+  {
+    "day": "20260720",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260720/FutureDataDaily.txt",
+    "sha256": "fef9d561169d88b07a482ed21d0241f17b45c9e0d820d203de744e347bd8dcd3"
+  },
+  {
+    "day": "20260721",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260721/OptionDataDaily.txt",
+    "sha256": "8b4e808d3de6c753df5c0ee98ff668f88358cf8e03be250fa9b41dbdddef45d8"
+  },
+  {
+    "day": "20260721",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260721/FutureDataDaily.txt",
+    "sha256": "6156a92d125358bd04919f1715bd3a6483f6a7822cf793c26fe50064b7e4134b"
+  },
+  {
+    "day": "20260722",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260722/OptionDataDaily.txt",
+    "sha256": "1214024f849f8f4b8fd780852141c06dd9a0c796072f425f3e1558b257bf8a41"
+  },
+  {
+    "day": "20260722",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260722/FutureDataDaily.txt",
+    "sha256": "bb2d6c5b8ecb3c52b882f139be1a56d3170ee92f9528fb6f3661d4241f15dd83"
+  },
+  {
+    "day": "20260723",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260723/OptionDataDaily.txt",
+    "sha256": "7745c3dca525a61d68e62ea985d79a3f805a868b502fc92f39696c4a24e8898c"
+  },
+  {
+    "day": "20260723",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260723/FutureDataDaily.txt",
+    "sha256": "0b5adb938b179505855480e2b60d4db2a1af65169ee9128d21323a9dd1f6b5fb"
+  },
+  {
+    "day": "20260724",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260724/OptionDataDaily.txt",
+    "sha256": "c725c73ffd2f5790cc889f0c72e9f16960a006ed6433ee0e726f2d6812f1116c"
+  },
+  {
+    "day": "20260724",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260724/FutureDataDaily.txt",
+    "sha256": "92ca441d37a744fd8c241c4325ea9d6aeaa35a343ba516df3affec794683df30"
+  },
+  {
+    "day": "20260727",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260727/OptionDataDaily.txt",
+    "sha256": "5ed7578898f3d6d880c32def56588d6ebe6eff5e3c5c162dda0d50f67800bf95"
+  },
+  {
+    "day": "20260727",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260727/FutureDataDaily.txt",
+    "sha256": "0c10af4399229e20bbde797290a80fbe5cf1698816a45950a27ca6ec93d72c39"
+  },
+  {
+    "day": "20260728",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260728/OptionDataDaily.txt",
+    "sha256": "e594cf69e20fe394f92a23f0e439035721b3dc418e9baa9b0965c824aa003050"
+  },
+  {
+    "day": "20260728",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260728/FutureDataDaily.txt",
+    "sha256": "3d5e7a4698788f69f7e798410dbfc3597429aeef6a0c04f07fbf00908216330a"
+  },
+  {
+    "day": "20260729",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260729/OptionDataDaily.txt",
+    "sha256": "1b1fbe6a6365b7c5a51646229fab5aef7db434004ad5162967d5c3305fb3e3ea"
+  },
+  {
+    "day": "20260729",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260729/FutureDataDaily.txt",
+    "sha256": "caf43ee6ea888e2b047b0a4d243e6f3c8f55387cd9bc90cefa1cdd1f5abe379f"
+  },
+  {
+    "day": "20260730",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260730/OptionDataDaily.txt",
+    "sha256": "8d649b67411224dbfbe8e06ef78d74a4d65feffb5a08fd8f1ceeaf679cb7ac98"
+  },
+  {
+    "day": "20260730",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260730/FutureDataDaily.txt",
+    "sha256": "593d72de9d2366b841431725bfbe791be2d0f772507e7ff70d1e86f1f622ad5e"
+  },
+  {
+    "day": "20260731",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260731/OptionDataDaily.txt",
+    "sha256": "f6e8e931e7eb573b26f88e8f82a3361e41c475cded2148a92ac3a0a75acd79d7"
+  },
+  {
+    "day": "20260731",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260731/FutureDataDaily.txt",
+    "sha256": "d96409577561326f420c23173859e30fd4413fa377862c536ee71289d4c2a9fd"
+  },
+  {
+    "day": "20260803",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260803/OptionDataDaily.txt",
+    "sha256": "fc5c558ab0dd233e65b80527bc57869c063ba58d9e81bc10f4e39eb84feeface"
+  },
+  {
+    "day": "20260803",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260803/FutureDataDaily.txt",
+    "sha256": "a03a156a7728b7d9ead7ba62825d0580b13ac1adddd95e7e18245f7212450c40"
+  },
+  {
+    "day": "20260804",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260804/OptionDataDaily.txt",
+    "sha256": "f48162cf98710993b09d92c7016a49afae342c47a6e8de79065b1296c5a85b07"
+  },
+  {
+    "day": "20260804",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260804/FutureDataDaily.txt",
+    "sha256": "489800dd60302bf52f36bfc6a664822cb641928a1306b76f566ee09c5b9d9754"
+  },
+  {
+    "day": "20260805",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260805/OptionDataDaily.txt",
+    "sha256": "4d65641188c4ef3badfec489db57e237fd7449a11b014e8c855888d8353f4ac4"
+  },
+  {
+    "day": "20260805",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260805/FutureDataDaily.txt",
+    "sha256": "a7c17e0b69ff7990950c04ad625249acf6768c38fcb34691fd66a9d5661d9e61"
+  },
+  {
+    "day": "20260806",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260806/OptionDataDaily.txt",
+    "sha256": "4f47cecee3e6852a591dffcd4ec8e3b267574029072ee2b8a66cf1655f7cc41f"
+  },
+  {
+    "day": "20260806",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260806/FutureDataDaily.txt",
+    "sha256": "eb7be309fbe91a01d7722f2db2cb7c6fff6d7f2fa68d8d128e7f6d51a0406918"
+  },
+  {
+    "day": "20260807",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260807/OptionDataDaily.txt",
+    "sha256": "8bbf2e962d950d06713b199c871e801822ede3f429ce214bb11413b9413b0a07"
+  },
+  {
+    "day": "20260807",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260807/FutureDataDaily.txt",
+    "sha256": "2f26b30599d6cc7e08381695c51d609ce9871192c2ce1c2a71fe8821d703ff6b"
+  },
+  {
+    "day": "20260810",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260810/OptionDataDaily.txt",
+    "sha256": "8bf992b03793c037070c06118f00d4e0833e6683329b0c18c8dc37c410129d48"
+  },
+  {
+    "day": "20260810",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260810/FutureDataDaily.txt",
+    "sha256": "8398f921532e74213907ece86e84eaafe277bb7c369cc1210e3e22ee330fe782"
+  },
+  {
+    "day": "20260811",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260811/OptionDataDaily.txt",
+    "sha256": "25ea909ef0f0fd34a8138ec71b68c34f8714c63dbb70a0e8a8caf365e901992a"
+  },
+  {
+    "day": "20260811",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260811/FutureDataDaily.txt",
+    "sha256": "0afbe9aa48b5ebdb4bab66ac07e3e516e528b2061304c7795c80403f54acccfe"
+  },
+  {
+    "day": "20260812",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260812/OptionDataDaily.txt",
+    "sha256": "e7b308088ca1b2c8ea37d77e887802ea82bb6a957ea330249c171960bf7ffcee"
+  },
+  {
+    "day": "20260812",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260812/FutureDataDaily.txt",
+    "sha256": "ae610a19d65e7e0885cd995e099d6707404f88e5d5d4ecabac4a4118d205b68a"
+  },
+  {
+    "day": "20260813",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260813/OptionDataDaily.txt",
+    "sha256": "69f8356ee0bf1e584139c00f3eb711d4744d0bd1d1708b5462e0d9029ac821c5"
+  },
+  {
+    "day": "20260813",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260813/FutureDataDaily.txt",
+    "sha256": "10ea70ec744861b09e20866238b02099db53ea6caec1fd4f107bfbd86c5ffebc"
+  },
+  {
+    "day": "20260814",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260814/OptionDataDaily.txt",
+    "sha256": "56b795e1e7afccc2c94248c9120c834cafb62241bb02ec2db90fbcfb9a80a69f"
+  },
+  {
+    "day": "20260814",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260814/FutureDataDaily.txt",
+    "sha256": "5f6a6fde1199c1d8f26d77e7498f086103075a6ba6958f3f0b69f443bd211425"
+  },
+  {
+    "day": "20260817",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260817/OptionDataDaily.txt",
+    "sha256": "f5cbb66474aa5b5b7d2dc1a4f728146d5e8d604a1c4635f84bdeb4075d18d303"
+  },
+  {
+    "day": "20260817",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260817/FutureDataDaily.txt",
+    "sha256": "8fad2d23f14ccbfa2c5a6209c5f5d1af092e9f8967c8e240792acefaa5bf9c40"
+  },
+  {
+    "day": "20260818",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260818/OptionDataDaily.txt",
+    "sha256": "8860cef3681132c3e04e4b264e8da55f2f40cfe869f45197a391d74af3ce9e63"
+  },
+  {
+    "day": "20260818",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260818/FutureDataDaily.txt",
+    "sha256": "38d768b972fa3604e3da44b8e30713a71ec74cf5a275e83655b7e182f0b7d1ee"
+  },
+  {
+    "day": "20260819",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260819/OptionDataDaily.txt",
+    "sha256": "fcf99e78305f9eccad4c8391c91eaadb0cc636c8a1a3bcf9d4ff1cfa37d48c57"
+  },
+  {
+    "day": "20260819",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260819/FutureDataDaily.txt",
+    "sha256": "72ed5211d2106b29b4fd926e9cf05ebbfa2ef43ddb5899e20446debe3ca95dc5"
+  },
+  {
+    "day": "20260820",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260820/OptionDataDaily.txt",
+    "sha256": "eb481df06ee76760351562646794a608bc053221a9125ba949f0ddd673d7124e"
+  },
+  {
+    "day": "20260820",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260820/FutureDataDaily.txt",
+    "sha256": "3fa3401551bc992918e98233b867c55d2a2d9f68f0ac009f5ec0598ec9982a13"
+  },
+  {
+    "day": "20260821",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260821/OptionDataDaily.txt",
+    "sha256": "23ec23d4f6c6a6df65ac875015e9bd62886dd0671cc887e6fc216a3aa47ceebd"
+  },
+  {
+    "day": "20260821",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260821/FutureDataDaily.txt",
+    "sha256": "0af8977f65c5caf25fc8665758d8230eb7afc65a9df94b93d5275eb5efb56963"
+  },
+  {
+    "day": "20260824",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260824/OptionDataDaily.txt",
+    "sha256": "76d5f1364502876412e21f42b75cffcc45dae1ed2bd8220f811e243c6417c738"
+  },
+  {
+    "day": "20260824",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260824/FutureDataDaily.txt",
+    "sha256": "d25adcf4d890306eb95d08226b9ba52dc60eac12c011dec2a55eb50d2ca26a57"
+  },
+  {
+    "day": "20260825",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260825/OptionDataDaily.txt",
+    "sha256": "3a2de5cf619c933f3b01cea67ebebb72c84657264b638d2b58d75962ac5d2f0d"
+  },
+  {
+    "day": "20260825",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260825/FutureDataDaily.txt",
+    "sha256": "e66fd92b22eb09714098d81e9fc4f4a1348dee8c2c693e2dbb9df3fe568d62a2"
+  },
+  {
+    "day": "20260826",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260826/OptionDataDaily.txt",
+    "sha256": "347cadd22325da0f5de99687ce032badbc58723ed05c8a9e6f44cd17312d2f1f"
+  },
+  {
+    "day": "20260826",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260826/FutureDataDaily.txt",
+    "sha256": "bfa84538b7964f41aae4212fe1302d449099daab0f77e04253b1e4391fe4eb28"
+  },
+  {
+    "day": "20260827",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260827/OptionDataDaily.txt",
+    "sha256": "e4a491042ed2857a409391832105f297c8a418c4b88f84059d9d385c8f15d513"
+  },
+  {
+    "day": "20260827",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260827/FutureDataDaily.txt",
+    "sha256": "ff03d4cc6a853010f5ea5a2e3b4d257e862a49d509e56d789dc5517b15ca8dfb"
+  },
+  {
+    "day": "20260828",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260828/OptionDataDaily.txt",
+    "sha256": "b5271ca61268504bd1ee579ae38f48c34d857be3107920684dbfc414d9d2388a"
+  },
+  {
+    "day": "20260828",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260828/FutureDataDaily.txt",
+    "sha256": "1e5a1fc5094eee5b3626a1d53df19c932a4f2c28403e36197ed7b8797e33099d"
+  },
+  {
+    "day": "20260831",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260831/OptionDataDaily.txt",
+    "sha256": "449326cf45c9f05b0918c65877f163d334599007f877cd35cd97b5bf053c241d"
+  },
+  {
+    "day": "20260831",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260831/FutureDataDaily.txt",
+    "sha256": "75cc18e546ea324d310c85e3bae2c3d962796dec3e0b0a0b8755fd420565b2f2"
+  },
+  {
+    "day": "20260901",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260901/OptionDataDaily.txt",
+    "sha256": "f73d809c82a3682eedc2076962c1243bbd1787c611a2e064b8d41026f1e188c3"
+  },
+  {
+    "day": "20260901",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260901/FutureDataDaily.txt",
+    "sha256": "c2f84c4611fb632feba6eb1eb1b0eb88e011263f5f6b77a2a649df15495400da"
+  },
+  {
+    "day": "20260902",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260902/OptionDataDaily.txt",
+    "sha256": "2a7620ba9eb82717ddfe2951483ac17f89204acb54815d5d0fd3030150a81bb3"
+  },
+  {
+    "day": "20260902",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260902/FutureDataDaily.txt",
+    "sha256": "fa33c582dc9e0aef7d34cb451e46434e264ba79679a03668827ddb79f568b5de"
+  },
+  {
+    "day": "20260903",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260903/OptionDataDaily.txt",
+    "sha256": "f5a3fedf4ff0bbb5ee97270c8608aced89a6128de426465b4b6c4ac1de31c8c4"
+  },
+  {
+    "day": "20260903",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260903/FutureDataDaily.txt",
+    "sha256": "cd24ca8e569b95cc4857bccfed7fd5e8f95d4457f44f5603885b31741d062674"
+  },
+  {
+    "day": "20260904",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260904/OptionDataDaily.txt",
+    "sha256": "627612f415256d336c90324f0be791b25c5f63abba4718cf325a09ccece71eb5"
+  },
+  {
+    "day": "20260904",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260904/FutureDataDaily.txt",
+    "sha256": "910f00ba4ecd8b1666df6dd61ce5d80a07f943bf36e4099b2cbb3b71e51c715c"
+  },
+  {
+    "day": "20260907",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260907/OptionDataDaily.txt",
+    "sha256": "ecacf7c5a644924ac2c1152c4a8fca261a5c84841a7b0766280413f4026e3821"
+  },
+  {
+    "day": "20260907",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260907/FutureDataDaily.txt",
+    "sha256": "38986dbc77c6a31ee5596298c66332c495b604799975bee5805ad426d88c70e1"
+  },
+  {
+    "day": "20260908",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260908/OptionDataDaily.txt",
+    "sha256": "7926834b45975e1d8fdb7e00400d8cd8b89b511b70181b1ef049d6ef2e683469"
+  },
+  {
+    "day": "20260908",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260908/FutureDataDaily.txt",
+    "sha256": "04ec7a6834fbaa8fa188cb17e2e9c00a89a4d77453bf9db9c98b6c782fc77f44"
+  },
+  {
+    "day": "20260909",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260909/OptionDataDaily.txt",
+    "sha256": "29784f26f1fccef3114abaf989279fe1cf2f1077d0fa84e4014d500bbc2d0cfa"
+  },
+  {
+    "day": "20260909",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260909/FutureDataDaily.txt",
+    "sha256": "09fcbe164228545ac14e2b4ac4a75644915e31c46e4ce928c903384f698709c9"
+  },
+  {
+    "day": "20260910",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260910/OptionDataDaily.txt",
+    "sha256": "bcf77b391207efa2c8ceb9927eb2cf87fadc976503f0ae217af9e3e13fe0d545"
+  },
+  {
+    "day": "20260910",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260910/FutureDataDaily.txt",
+    "sha256": "5f91f27612cff3d73840261823b7b040b97ba6afa6f5e6cf1decd8b749eccb90"
+  },
+  {
+    "day": "20260911",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260911/OptionDataDaily.txt",
+    "sha256": "4cb443bbfdbb021f8b5d2cd42e08e701c07905ac4ea92dae048ed686d47b1c37"
+  },
+  {
+    "day": "20260911",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260911/FutureDataDaily.txt",
+    "sha256": "aca7995a1166fb235c81a45bfeee2e5d725f0f9633154704c4458b1db87b7d4b"
+  },
+  {
+    "day": "20260914",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260914/OptionDataDaily.txt",
+    "sha256": "b5b0daed453e2cebed36b2152980e201ac30c8fc565e9eb0a1c6e8472de566f7"
+  },
+  {
+    "day": "20260914",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260914/FutureDataDaily.txt",
+    "sha256": "b0c3d83a90ccf1a518f01a4c371cf4c8d4ca8b66d6a42ca5aacc7b965bd3b7ae"
+  },
+  {
+    "day": "20260915",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260915/OptionDataDaily.txt",
+    "sha256": "11c24784234f86b94d0aa7bccd2fd5f57a17449759b71c9a422d31747207dcbb"
+  },
+  {
+    "day": "20260915",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260915/FutureDataDaily.txt",
+    "sha256": "0b496872e55801eb73ae7718e6ee33908dfb90f43c1f561c7c330108cfe2baf0"
+  },
+  {
+    "day": "20260916",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260916/OptionDataDaily.txt",
+    "sha256": "221b3a6902a851d8f9260deb94f1cccdba303e711239e684caa8cf06f3618e6c"
+  },
+  {
+    "day": "20260916",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260916/FutureDataDaily.txt",
+    "sha256": "79c36ec2231832d5a3fca69c850455558f1b03cc2cc928e997497a973571be67"
+  },
+  {
+    "day": "20260917",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260917/OptionDataDaily.txt",
+    "sha256": "957274a54916edbd14b090ec76d5e598806faebbf77555593218496b0ce3f51e"
+  },
+  {
+    "day": "20260917",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260917/FutureDataDaily.txt",
+    "sha256": "25c7a6cf569c8a822d11e6b0d7243dc7f1610a819c103f44fa3dfca820daa569"
+  },
+  {
+    "day": "20260918",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260918/OptionDataDaily.txt",
+    "sha256": "38e5e5d8a95358c6f61d4f66ca14ffe6bd101fd007b647cfe2ea8558e3bae53d"
+  },
+  {
+    "day": "20260918",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260918/FutureDataDaily.txt",
+    "sha256": "595f24d939400c97bc4b64bdd43a1873ab58bf3bfa654143e9460eaf51d4ab60"
+  },
+  {
+    "day": "20260921",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260921/OptionDataDaily.txt",
+    "sha256": "7f79fc44837fd59ce9ca9f24dd89e7bb10e07c49dd0cd08243ce5787bcc43705"
+  },
+  {
+    "day": "20260921",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260921/FutureDataDaily.txt",
+    "sha256": "2ac9af7ad8b61bd9f08c8c9631656722f2b13628ab23d4b045962d274646d242"
+  },
+  {
+    "day": "20260922",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260922/OptionDataDaily.txt",
+    "sha256": "4615a468234a602e596c364328a20f6e8353c1c12863083f22e2f0d3e2821c19"
+  },
+  {
+    "day": "20260922",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260922/FutureDataDaily.txt",
+    "sha256": "e9dd3adc99d6edc98a69a8e7580a4aadd2d55a28b94868ffe7f2ce3c0c50e62d"
+  },
+  {
+    "day": "20260923",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260923/OptionDataDaily.txt",
+    "sha256": "8d168128f62f5df967453a985bc1244fbc8fa34217cfac8b308f46db4313b2dc"
+  },
+  {
+    "day": "20260923",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260923/FutureDataDaily.txt",
+    "sha256": "d4e7b32362d834582fa452a0b941bc2bb379feb7df568a176801e80fad392d71"
+  },
+  {
+    "day": "20260924",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260924/OptionDataDaily.txt",
+    "sha256": "790a1cb41cd8b4dbd25cca84e7336d313ba76be50e4f84a650e1ccc463341083"
+  },
+  {
+    "day": "20260924",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260924/FutureDataDaily.txt",
+    "sha256": "c8a48482a48fca42f1017143ef8b41fefb7abad36da5973c83e8d93227d27e6c"
+  },
+  {
+    "day": "20260928",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260928/OptionDataDaily.txt",
+    "sha256": "5b0cdc351065381316726b6039d91ed014008a613f3e4a7899f04f190f89739d"
+  },
+  {
+    "day": "20260928",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260928/FutureDataDaily.txt",
+    "sha256": "4c71304e349c9b83b1268567e6afab98c140749d02bd7814b45484799d232a60"
+  },
+  {
+    "day": "20260929",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260929/OptionDataDaily.txt",
+    "sha256": "3c74937e4085cf5521802abd3a70e858cd6d5f7c80b1d9d1c3f1e9939e19bce4"
+  },
+  {
+    "day": "20260929",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260929/FutureDataDaily.txt",
+    "sha256": "49c1ccf22bdd75f23f2e5c586e3d37991b51ca5a780b5011b83353ae50a22834"
+  },
+  {
+    "day": "20260930",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20260930/OptionDataDaily.txt",
+    "sha256": "6e2ff7a3e1d3c2e1f39e481aa96304cf867be0defeedd8bf2f6327eb0c19d7be"
+  },
+  {
+    "day": "20260930",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20260930/FutureDataDaily.txt",
+    "sha256": "dd52fc3ae949ea12f2568b56977c2840ee6801c0e0e1d29bee3c5f5e3bd3b7df"
+  },
+  {
+    "day": "20261008",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261008/OptionDataDaily.txt",
+    "sha256": "ccb502e312bde7515ba61b6a2b22b0062deb9ca943ea706fea6c5bbf5453367a"
+  },
+  {
+    "day": "20261008",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261008/FutureDataDaily.txt",
+    "sha256": "8b7d410b5e34e1de10455a5576a0cb3df2b947b721e7adc5189e994cc21d0b90"
+  },
+  {
+    "day": "20261009",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261009/OptionDataDaily.txt",
+    "sha256": "2f5d52438ac8327caa5afb128f883bf7d48e4b457409f1179c209ef2d530eabe"
+  },
+  {
+    "day": "20261009",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261009/FutureDataDaily.txt",
+    "sha256": "c2069535231b18096fd4a5ab139d1c088616336893ed0ba48a82077b64aac04e"
+  },
+  {
+    "day": "20261012",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261012/OptionDataDaily.txt",
+    "sha256": "1354fe02063d26067920103c3277a7a5eab4c679d9ac26193dfc0a1b7149417a"
+  },
+  {
+    "day": "20261012",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261012/FutureDataDaily.txt",
+    "sha256": "fda6df13a2bee9682417a24de85ab322f28a7018a2f48835089a4686d3717386"
+  },
+  {
+    "day": "20261013",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261013/OptionDataDaily.txt",
+    "sha256": "a30082affc77f17cb31bad0210d114335dc658c080fff7f7c1a1d4d49a0c52e3"
+  },
+  {
+    "day": "20261013",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261013/FutureDataDaily.txt",
+    "sha256": "34aa6a602d3725497d44c3666253a7e3da7ff72979224247398f2156ad516262"
+  },
+  {
+    "day": "20261014",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261014/OptionDataDaily.txt",
+    "sha256": "61215b08e5ad6df0a60d78a63461eb28e6d5d8193693a68fb24b70808ad34dde"
+  },
+  {
+    "day": "20261014",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261014/FutureDataDaily.txt",
+    "sha256": "25d5b2bf9797fb8a271e61729dc33b30a29623409c731accde8d721089d5e211"
+  },
+  {
+    "day": "20261015",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261015/OptionDataDaily.txt",
+    "sha256": "1aa5e593635da5037801678ea18ce3fa219351fbd126d2a69e5df8e7e026bbc2"
+  },
+  {
+    "day": "20261015",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261015/FutureDataDaily.txt",
+    "sha256": "70a48b583ebefce78c7f8f55b2a5c37b0a56615033fcad980ebf51ff1b2539d2"
+  },
+  {
+    "day": "20261016",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261016/OptionDataDaily.txt",
+    "sha256": "f023ddffd060d99c83a40c7584cf77c6972d9827509bb353254abbb8662b6e51"
+  },
+  {
+    "day": "20261016",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261016/FutureDataDaily.txt",
+    "sha256": "459b0c0caed8f34dd5fc6e46ddc0af99ae1fd3fee691807b932ba981b39f2a8c"
+  },
+  {
+    "day": "20261019",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261019/OptionDataDaily.txt",
+    "sha256": "356e59dca496bdd41789e3a182a74822832cb125f26b1b04aa2ca30709d96ff9"
+  },
+  {
+    "day": "20261019",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261019/FutureDataDaily.txt",
+    "sha256": "e49a0a7277bb558456360b2b7ac5e44325103b0a906b164d59854ab143ba8ddb"
+  },
+  {
+    "day": "20261020",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261020/OptionDataDaily.txt",
+    "sha256": "5e3b168acba5ccf8c71b43940f47393426e3cba1c73b850d338dbeeab8e6db4b"
+  },
+  {
+    "day": "20261020",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261020/FutureDataDaily.txt",
+    "sha256": "6f978e65b276c1723a077927ed2aea03ce61804d5fbd4a4fe5fe95de74ac5adc"
+  },
+  {
+    "day": "20261021",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261021/OptionDataDaily.txt",
+    "sha256": "e0d13dfa98e4ea51421d0249e50d6bd0d9f636085bdb5e3b1e2346efb3ae71e6"
+  },
+  {
+    "day": "20261021",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261021/FutureDataDaily.txt",
+    "sha256": "1cf9746f9f6656fd31fcb4a32051b9082d5e8f8f05e08f6418a4524a0e5244e4"
+  },
+  {
+    "day": "20261022",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261022/OptionDataDaily.txt",
+    "sha256": "b8b13c6570a3a18623aae8e01a16b899300de0b13ef998d007ac2d7b98190611"
+  },
+  {
+    "day": "20261022",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261022/FutureDataDaily.txt",
+    "sha256": "dcf072d5278a2ddf2560a74cd79ad46218319b9c316cea70cf100d9d30e87f3f"
+  },
+  {
+    "day": "20261023",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261023/OptionDataDaily.txt",
+    "sha256": "1ab52a56973fc7a80dbd508f74fab05ad3cb5178329fd639bf77fbb280c380a6"
+  },
+  {
+    "day": "20261023",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261023/FutureDataDaily.txt",
+    "sha256": "2c0fcc875b1236b1fd0e4aa0603e36886e1a1128e06a7bf2ee13c0b589d045c4"
+  },
+  {
+    "day": "20261026",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261026/OptionDataDaily.txt",
+    "sha256": "8ecfbfdc9bf4f714273559b689ea6631a95354c0050816c0d92e19d632da61ef"
+  },
+  {
+    "day": "20261026",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261026/FutureDataDaily.txt",
+    "sha256": "e63044a1e166fb06cdffed24b0e690ddace6369f3588ad8d20a7c10d69d441d6"
+  },
+  {
+    "day": "20261027",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261027/OptionDataDaily.txt",
+    "sha256": "3aaa48ab6c9a81cdbf041e5b088e6a7755e585c0b8156d96f4d5e21f9a2d7b6e"
+  },
+  {
+    "day": "20261027",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261027/FutureDataDaily.txt",
+    "sha256": "a6803f00e4f59ef997f476ec88249c8f7f7b08cf40ad42b5f442c633414fed98"
+  },
+  {
+    "day": "20261028",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261028/OptionDataDaily.txt",
+    "sha256": "4bda7862c355dec7a6258a41c38a4ece3a4a068e6917142a368e651c201ac6d4"
+  },
+  {
+    "day": "20261028",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261028/FutureDataDaily.txt",
+    "sha256": "a68a91cad944250acac860075a224a7cf6615dd06c9c2f09150621db000d96a9"
+  },
+  {
+    "day": "20261029",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261029/OptionDataDaily.txt",
+    "sha256": "9de95fc260544a8bb6cc9846101d287977f27e12df9599724cf1a19889afd91a"
+  },
+  {
+    "day": "20261029",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261029/FutureDataDaily.txt",
+    "sha256": "6e1390d02d2bb47bf6a0ffa315ef2ccadf247dbc4b671405c827b5b7171352e7"
+  },
+  {
+    "day": "20261030",
+    "kind": "Option",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Option/2026/20261030/OptionDataDaily.txt",
+    "sha256": "9a65fc5581c5bb6b21b249121c6dd6e0efe57d75a6c447f25de00aaeea807672"
+  },
+  {
+    "day": "20261030",
+    "kind": "Future",
+    "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261030/FutureDataDaily.txt",
+    "sha256": "976eeda718afc17aae094d85dfe61f938b3db0c7e3a9999718275b67cbebbe0d"
+  }
+]

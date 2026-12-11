@@ -1,0 +1,47 @@
+# QuantSkills project manifest — skill-strategy-scoring
+metadata:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-strategy-scoring
+  project_type: skill
+  collection: strategy-evaluation
+  license: MIT
+  status: community-project
+  maintainer: pandaAI-homework
+
+name: 策略打分 Agent (Strategy Health Check)
+summary: >-
+  给交易策略做「体检报告」：六维评分卡（收益质量/风险/稳定性/显著性/稳健性/容量成本）
+  加权合成 0-100 分 + A/B/C/D 评级 + 逐条诊断。核心引擎 strategy_score.py 纯函数零依赖。
+
+declaration: SKILL.md
+detailed_skill: 开发产物/SKILL.md
+readme:
+  zh: README.md
+  en: README.en.md
+
+data_source: 用户输入的回测指标（年化/回撤/夏普/胜率/t值/p值/样本量等），或内置演示样例
+dependencies: [pandas, pyarrow]
+
+entrypoints:
+  cli: python 开发产物/scripts/build.py
+  run: 开发产物/scripts/build.py:run
+  validate_input: 开发产物/scripts/build.py:validate_input
+  score: 开发产物/scripts/strategy_score.py:score_strategy
+  report: 开发产物/scripts/strategy_score.py:format_report
+  test: python 开发产物/scripts/test.py
+  validate_build: python 开发产物/scripts/validate_build.py
+
+runtimes:
+  claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
+  codex:       { declaration: SKILL.md, invoke: cli }
+  cursor:      { declaration: SKILL.md, invoke: cli }
+
+known_limitations:
+  - 断点阈值（如年化 20%=70 分）为量化经验值，未做 A 股实证标定
+  - 缺日频净值序列时，回撤/夏普/波动只能估算，需显式标注
+  - 单段回测无法评估样本外，评分只能反映样本内表现
+
+disclaimer: >-
+  Community Project，未经 QuantSkills 官方审核/认证/背书。仅供量化研究与教育示例，
+  不构成投资建议。评分结果不构成实盘建议。

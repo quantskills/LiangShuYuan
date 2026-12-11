@@ -1,0 +1,6 @@
+---
+description: Use disclosure-calendar for A-share disclosure delay and forecast consistency checks.
+alwaysApply: false
+---
+
+Read SKILL.md and api_guide.md, set credentials, call run() or read parquet.

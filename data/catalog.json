@@ -1,0 +1,2449 @@
+{
+  "generatedAt": "2026-12-11T04:23:54Z",
+  "summary": {
+    "cohortsCovered": 4,
+    "totalSkills": 122,
+    "linkedPublicOrgRepos": 74,
+    "archivedInRepoTotal": 48,
+    "archivedFromPrivateOrg": 11,
+    "archivedUnpublished": 37,
+    "excludedNonSkillOrHeavyEvo": 11
+  },
+  "items": [
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "A1",
+      "board": "Skill",
+      "title": "龙虎榜资金追踪",
+      "author": "Duzey",
+      "score": 86,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-a1-lhb-tracking",
+          "url": "https://github.com/quantskills/skill-a1-lhb-tracking",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-a1-lhb-tracking"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "A2",
+      "board": "Skill",
+      "title": "首板低开低吸",
+      "author": "林木茂盛🌳",
+      "score": 70,
+      "grade": null,
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-01/a2-first-limit-up-with-low-open",
+      "orgRepos": [
+        {
+          "name": "alpha-a2-first-limit-up-with-low-open",
+          "url": "https://github.com/quantskills/alpha-a2-first-limit-up-with-low-open",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "A3",
+      "board": "Skill",
+      "title": "连板龙头接力",
+      "author": "了不起的阿斗",
+      "score": 65,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-alpha-a3-streak-leader-relay",
+          "url": "https://github.com/quantskills/skill-alpha-a3-streak-leader-relay",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-alpha-a3-streak-leader-relay"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "A5",
+      "board": "Skill",
+      "title": "涨停炸板回封",
+      "author": "王哲",
+      "score": 80,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-01/a5-limitup-reopen-alpha",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "A6",
+      "board": "Skill",
+      "title": "游资席位协同",
+      "author": "Zenith_dj",
+      "score": 80,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-alpha-a06-hotmoney-reversal",
+          "url": "https://github.com/quantskills/skill-alpha-a06-hotmoney-reversal",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-alpha-a06-hotmoney-reversal"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "A7",
+      "board": "Skill",
+      "title": "概念热度因子",
+      "author": "春和景明",
+      "score": 63,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-01/a7-concept-heat-factor",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "A8",
+      "board": "Skill",
+      "title": "隔夜集合竞价",
+      "author": "ELVES郭建林",
+      "score": 63,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-01/a8-overnight-call-auction",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "B2",
+      "board": "Skill",
+      "title": "复盘SKILL",
+      "author": "房铎",
+      "score": 80,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-trade-review",
+          "url": "https://github.com/quantskills/skill-trade-review",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-trade-review"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "B4",
+      "board": "Skill",
+      "title": "新闻助手（交易方向）",
+      "author": "李其鸿",
+      "score": 61,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-news-sentiment-analyst",
+          "url": "https://github.com/quantskills/skill-news-sentiment-analyst",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-news-sentiment-analyst"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "B6",
+      "board": "Skill",
+      "title": "涨停池动态管理",
+      "author": "了不起的阿斗",
+      "score": 80,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-b6-limitup-pool",
+          "url": "https://github.com/quantskills/skill-b6-limitup-pool",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-b6-limitup-pool"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "B7",
+      "board": "Skill",
+      "title": "龙虎榜监控+席位标签库",
+      "author": "了不起的阿斗",
+      "score": 65,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-b7-lhb-monitor",
+          "url": "https://github.com/quantskills/skill-b7-lhb-monitor",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-b7-lhb-monitor"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "B10",
+      "board": "Skill",
+      "title": "IC测试与因子评估体系",
+      "author": "Zenith_dj",
+      "score": 91,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-build-b10-factor-evaluation",
+          "url": "https://github.com/quantskills/skill-build-b10-factor-evaluation",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-build-b10-factor-evaluation"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "B11",
+      "board": "Skill",
+      "title": "自动止盈止损+仓位管理",
+      "author": "德州扑大火🔥",
+      "score": null,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-b11-auto-stop-loss-take-profit",
+          "url": "https://github.com/quantskills/skill-b11-auto-stop-loss-take-profit",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-b11-auto-stop-loss-take-profit"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "B12",
+      "board": "Skill",
+      "title": "日内仓位动态管理",
+      "author": "德州扑大火🔥",
+      "score": 79,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-b12-intraday-position-manager",
+          "url": "https://github.com/quantskills/skill-b12-intraday-position-manager",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-b12-intraday-position-manager"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F1",
+      "board": "Skill",
+      "title": "前20席位净持仓突变",
+      "author": "直方大利",
+      "score": 70,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-alpha-f1-position-change",
+          "url": "https://github.com/quantskills/skill-alpha-f1-position-change",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f1-position-change"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F2",
+      "board": "Skill",
+      "title": "席位多空分歧",
+      "author": "Stephen_",
+      "score": 89,
+      "grade": null,
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-01/f2-seat-long-short-disagreement",
+      "orgRepos": [
+        {
+          "name": "alpha-f001-seat-long-short-disagreement",
+          "url": "https://github.com/quantskills/alpha-f001-seat-long-short-disagreement",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F4",
+      "board": "Skill",
+      "title": "持仓量-价格背离",
+      "author": "Tibo今天按了吗",
+      "score": 72,
+      "grade": null,
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-01/f4-oi-price-divergence",
+      "orgRepos": [
+        {
+          "name": "alpha-f4-oipd",
+          "url": "https://github.com/quantskills/alpha-f4-oipd",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F5",
+      "board": "Skill",
+      "title": "会员持仓集中度",
+      "author": "熊出来没",
+      "score": 91,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-alpha-f5-member-position-concentration",
+          "url": "https://github.com/quantskills/skill-alpha-f5-member-position-concentration",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f5-member-position-concentration"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F6",
+      "board": "Skill",
+      "title": "家人席位反向因子",
+      "author": "熊出来没",
+      "score": 77,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-alpha-f6-family-position-reverse",
+          "url": "https://github.com/quantskills/skill-alpha-f6-family-position-reverse",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f6-family-position-reverse"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F7",
+      "board": "Skill",
+      "title": "主力席位一致性因子",
+      "author": "🍀Julie🍀",
+      "score": 75,
+      "grade": null,
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-01/f7-broker-pool-consensus",
+      "orgRepos": [
+        {
+          "name": "F7_Lei",
+          "url": "https://github.com/quantskills/F7_Lei",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F8",
+      "board": "Skill",
+      "title": "家人vs主力分歧因子",
+      "author": "熊出来没",
+      "score": 82,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-alpha-f8-family-main-divergence",
+          "url": "https://github.com/quantskills/skill-alpha-f8-family-main-divergence",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f8-family-main-divergence"
+    },
+    {
+      "cohort": "LEGACY-2026-01",
+      "cohortLabel": "量枢院一期（2026年5月）",
+      "phaseDir": "phase-01",
+      "taskNumber": "F11",
+      "board": "Skill",
+      "title": "持仓集中度+席位类型复合因子",
+      "author": "Tibo今天按了吗",
+      "score": 60,
+      "grade": null,
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-01/f11-seat-ensemble",
+      "orgRepos": [
+        {
+          "name": "alpha-f11-seat-ensemble",
+          "url": "https://github.com/quantskills/alpha-f11-seat-ensemble",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-01",
+      "board": "Skill",
+      "title": "财报季 Surprise / 暴雷猎手 Agent",
+      "author": "易斋",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-earnings-surprise-hunter",
+          "url": "https://github.com/quantskills/agent-earnings-surprise-hunter",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-earnings-surprise-hunter"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-02",
+      "board": "Skill",
+      "title": "公司治理综合评分 Agent",
+      "author": "易斋",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-corporate-governance-scanner",
+          "url": "https://github.com/quantskills/agent-corporate-governance-scanner",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-corporate-governance-scanner"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-03",
+      "board": "Skill",
+      "title": "格雷厄姆深度价值 NCAV 筛选",
+      "author": "易斋",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-graham-netnet-screener",
+          "url": "https://github.com/quantskills/skill-graham-netnet-screener",
+          "visibility": "PUBLIC"
+        },
+        {
+          "name": "skill-alpha-ncav-graham",
+          "url": "https://github.com/quantskills/skill-alpha-ncav-graham",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-graham-netnet-screener"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-04",
+      "board": "Skill",
+      "title": "邓普顿逆向全球价值",
+      "author": "易斋",
+      "score": 79,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-templeton-global-contrarian",
+          "url": "https://github.com/quantskills/skill-templeton-global-contrarian",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-templeton-global-contrarian"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-05",
+      "board": "Skill",
+      "title": "A 股定增折价解禁 Alpha",
+      "author": "易斋",
+      "score": 79,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-a-share-placement-discount-alpha",
+          "url": "https://github.com/quantskills/skill-a-share-placement-discount-alpha",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-a-share-placement-discount-alpha"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-06",
+      "board": "Skill",
+      "title": "关联交易审计",
+      "author": "logan",
+      "score": 95,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-related-party-transaction-audit",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-07",
+      "board": "Skill",
+      "title": "股权性质分类地图",
+      "author": "logan",
+      "score": 92,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-equity-nature-mapper",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-08",
+      "board": "Skill",
+      "title": "定期报告披露日历 & 预告一致性",
+      "author": "logan",
+      "score": 95,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-disclosure-calendar",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-09",
+      "board": "Skill",
+      "title": "ETF 净申赎资金流雷达",
+      "author": "林木茂盛🌳",
+      "score": 92,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-etf-flow-radar",
+          "url": "https://github.com/quantskills/skill-etf-flow-radar",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-etf-flow-radar"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-10",
+      "board": "Skill",
+      "title": "Autoencoder 无监督异常检测",
+      "author": "林木茂盛🌳",
+      "score": 92,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-dl-autoencoder-anomaly",
+          "url": "https://github.com/quantskills/skill-dl-autoencoder-anomaly",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-dl-autoencoder-anomaly"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-11",
+      "board": "Skill",
+      "title": "Black-Litterman 组合优化",
+      "author": "林木茂盛🌳",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-portfolio-blacklitterman",
+          "url": "https://github.com/quantskills/skill-portfolio-blacklitterman",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-portfolio-blacklitterman"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-12",
+      "board": "Skill",
+      "title": "举牌行为监控",
+      "author": "了不起的阿斗",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-equity-placard-watchlist",
+          "url": "https://github.com/quantskills/skill-equity-placard-watchlist",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-equity-placard-watchlist"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-13",
+      "board": "Skill",
+      "title": "财报 / 公告 RAG 问答系统 ⚠️",
+      "author": "了不起的阿斗",
+      "score": 93,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-llm-rag-financial-qa",
+          "url": "https://github.com/quantskills/skill-llm-rag-financial-qa",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-llm-rag-financial-qa"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-14",
+      "board": "Skill",
+      "title": "索罗斯反身性识别器",
+      "author": "了不起的阿斗",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-soros-reflexivity-detector",
+          "url": "https://github.com/quantskills/skill-soros-reflexivity-detector",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-soros-reflexivity-detector"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-15",
+      "board": "Skill",
+      "title": "累计担保风险扫描",
+      "author": "甫子君",
+      "score": 88,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-guarantee-risk-scan",
+          "url": "https://github.com/quantskills/skill-guarantee-risk-scan",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-guarantee-risk-scan"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-16",
+      "board": "Skill",
+      "title": "重大合同 Alpha 信号",
+      "author": "甫子君",
+      "score": 80,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-material-contract-alpha",
+          "url": "https://github.com/quantskills/skill-material-contract-alpha",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-material-contract-alpha"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-17",
+      "board": "Skill",
+      "title": "证监会批文进度追踪",
+      "author": "甫子君",
+      "score": 80,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-csrc-approval-pipeline",
+          "url": "https://github.com/quantskills/skill-csrc-approval-pipeline",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-csrc-approval-pipeline"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-18",
+      "board": "Skill",
+      "title": "风险平价组合优化",
+      "author": "直方大利",
+      "score": 100,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-portfolio-risk-parity",
+          "url": "https://github.com/quantskills/skill-portfolio-risk-parity",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-portfolio-risk-parity"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-19",
+      "board": "Skill",
+      "title": "CVaR 尾部风险优化",
+      "author": "直方大利",
+      "score": 94,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-portfolio-cvar-optim",
+          "url": "https://github.com/quantskills/skill-portfolio-cvar-optim",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-portfolio-cvar-optim"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-20",
+      "board": "Skill",
+      "title": "巴菲特护城河 & 长期资本回报筛选",
+      "author": "Zenith_dj",
+      "score": 93,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-buffett-moat-screener",
+          "url": "https://github.com/quantskills/skill-buffett-moat-screener",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-buffett-moat-screener"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-21",
+      "board": "Skill",
+      "title": "克拉曼特殊情况投资",
+      "author": "Zenith_dj",
+      "score": 95,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-klarman-special-situations",
+          "url": "https://github.com/quantskills/skill-klarman-special-situations",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-klarman-special-situations"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-22",
+      "board": "Skill",
+      "title": "全品类基金分类总览",
+      "author": "李其鸿",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-fund-category-overview",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-23",
+      "board": "Skill",
+      "title": "优先股股息 / 评级 / 信用监控",
+      "author": "李其鸿",
+      "score": 95,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-preferred-stock-monitor",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-24",
+      "board": "Skill",
+      "title": "宏观驱动行业轮动 Agent",
+      "author": "Frocir",
+      "score": 92,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-macro-driven-rotation",
+          "url": "https://github.com/quantskills/agent-macro-driven-rotation",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-macro-driven-rotation"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-25",
+      "board": "Skill",
+      "title": "多因子组合健康度守卫 Agent",
+      "author": "Frocir",
+      "score": 93,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-alpha-portfolio-guardian",
+          "url": "https://github.com/quantskills/agent-alpha-portfolio-guardian",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-alpha-portfolio-guardian"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-26",
+      "board": "Skill",
+      "title": "财务报告审计意见扫描",
+      "author": "德州扑大火🔥",
+      "score": 95,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-audit-opinion-scanner",
+          "url": "https://github.com/quantskills/skill-audit-opinion-scanner",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-audit-opinion-scanner"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-27",
+      "board": "Skill",
+      "title": "GNN 股票关系图神经网络",
+      "author": "德州扑大火🔥",
+      "score": 88,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-dl-gnn-stock-graph",
+          "url": "https://github.com/quantskills/skill-dl-gnn-stock-graph",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-dl-gnn-stock-graph"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-28",
+      "board": "Skill",
+      "title": "短期收益率均值回归",
+      "author": "Xyy",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-shortterm-mean-reversal",
+          "url": "https://github.com/quantskills/skill-shortterm-mean-reversal",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-shortterm-mean-reversal"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-29",
+      "board": "Skill",
+      "title": "巴菲特护城河 & 长期资本回报筛选",
+      "author": "Xyy",
+      "score": 93,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-buffett-moat-screener-lavine-version",
+          "url": "https://github.com/quantskills/skill-buffett-moat-screener-lavine-version",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-buffett-moat-screener-lavine-version"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-30",
+      "board": "Skill",
+      "title": "ETF 折溢价套利扫描",
+      "author": "王哲",
+      "score": 91,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-etf-premium-scan",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-31",
+      "board": "Skill",
+      "title": "彼得林奇 PEG 成长股猎手",
+      "author": "王哲",
+      "score": 91,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-lynch-peg-hunter",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-33",
+      "board": "Skill",
+      "title": "RL 组合权重优化",
+      "author": "熊出来没",
+      "score": 85,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-rl-portfolio-allocator",
+          "url": "https://github.com/quantskills/skill-rl-portfolio-allocator",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-rl-portfolio-allocator"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-34",
+      "board": "Skill",
+      "title": "芒格多元思维模型交叉验证",
+      "author": "熊出来没",
+      "score": 92,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-munger-mental-model",
+          "url": "https://github.com/quantskills/skill-munger-mental-model",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-munger-mental-model"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-35",
+      "board": "Skill",
+      "title": "Purged K-Fold + Embargo 时序交叉验证",
+      "author": "Tibo今天按了吗",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-ml-purged-cv",
+          "url": "https://github.com/quantskills/skill-ml-purged-cv",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-ml-purged-cv"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-36",
+      "board": "Skill",
+      "title": "TCN 短线时序卷积网络",
+      "author": "Tibo今天按了吗",
+      "score": 85,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-dl-tcn-shortterm",
+          "url": "https://github.com/quantskills/skill-dl-tcn-shortterm",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-dl-tcn-shortterm"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-37",
+      "board": "Skill",
+      "title": "港美股机构持股集中度",
+      "author": "🍀Julie🍀",
+      "score": 85,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-hk-us-institutional-concentration",
+          "url": "https://github.com/quantskills/skill-hk-us-institutional-concentration",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-hk-us-institutional-concentration"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-38",
+      "board": "Skill",
+      "title": "港美股标准化基本面因子面板",
+      "author": "🍀Julie🍀",
+      "score": 85,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-hk-us-fundamental-factor",
+          "url": "https://github.com/quantskills/skill-hk-us-fundamental-factor",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-hk-us-fundamental-factor"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-39",
+      "board": "Skill",
+      "title": "LLM + 遗传编程混合 alpha 表达式生成",
+      "author": "房铎",
+      "score": 88,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-llm-alpha-generator",
+          "url": "https://github.com/quantskills/skill-llm-alpha-generator",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-llm-alpha-generator"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-40",
+      "board": "Skill",
+      "title": "分钟线 VWAP 偏离交易",
+      "author": "房铎",
+      "score": 74,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-microstructure-vwap-deviation",
+          "url": "https://github.com/quantskills/skill-microstructure-vwap-deviation",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-microstructure-vwap-deviation"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-41",
+      "board": "Skill",
+      "title": "达利欧全天候资产配置",
+      "author": "Duzey",
+      "score": 75,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-dalio-all-weather",
+          "url": "https://github.com/quantskills/skill-dalio-all-weather",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-dalio-all-weather"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-42",
+      "board": "Skill",
+      "title": "西蒙斯风格统计套利配对交易",
+      "author": "Duzey",
+      "score": 75,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-simons-pairs-trading",
+          "url": "https://github.com/quantskills/skill-simons-pairs-trading",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-simons-pairs-trading"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-43",
+      "board": "Skill",
+      "title": "诉讼仲裁风险追踪",
+      "author": "Jahseh",
+      "score": 92,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-litigation-arbitration-tracker",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-44",
+      "board": "Skill",
+      "title": "基金隐含风格透视",
+      "author": "Roland",
+      "score": 90,
+      "grade": null,
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-fund-holding-xray",
+          "url": "https://github.com/quantskills/skill-fund-holding-xray",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-fund-holding-xray"
+    },
+    {
+      "cohort": "LEGACY-2026-02",
+      "cohortLabel": "量枢院二期（2026年7月）",
+      "phaseDir": "phase-02",
+      "taskNumber": "JUL-45",
+      "board": "Skill",
+      "title": "A 股除息前后套利",
+      "author": "Stephen_",
+      "score": 89,
+      "grade": null,
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-02/skill-a-share-dividend-arb",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-001",
+      "board": "QS",
+      "title": "市场均线宽度与冷热状态扫描 SKILL",
+      "author": "熊出来没",
+      "score": 89,
+      "grade": "A",
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-03/skill-market-moving-average-width-scanning",
+      "orgRepos": [
+        {
+          "name": "skill-market-moving-average-width-scanning",
+          "url": "https://github.com/quantskills/skill-market-moving-average-width-scanning",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-market-moving-average-width-scanning"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-002",
+      "board": "QS",
+      "title": "板块群体性口袋支点共振扫描 SKILL",
+      "author": "熊出来没",
+      "score": 93,
+      "grade": "A",
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-03/skill-sector-group-pocket-pivot",
+      "orgRepos": [
+        {
+          "name": "skill-sector-group-pocket-pivot",
+          "url": "https://github.com/quantskills/skill-sector-group-pocket-pivot",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-sector-group-pocket-pivot"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-003",
+      "board": "QS",
+      "title": "CTA低频趋势跟踪策略环境skill",
+      "author": "Stephen_",
+      "score": 86,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/skill-futures-trend-environment",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-004",
+      "board": "QS",
+      "title": "Panda Data × DeepSeek Harness：面向智能体的数据分析插件构建",
+      "author": "林木茂盛🌳",
+      "score": 84,
+      "grade": "A",
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-03/pandaai-dsh-plugins",
+      "orgRepos": [
+        {
+          "name": "pandaai-dsh-plugins",
+          "url": "https://github.com/quantskills/pandaai-dsh-plugins",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/pandaai-dsh-plugins"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-006",
+      "board": "QUBE",
+      "title": "期货波动压缩识别模块",
+      "author": "房铎",
+      "score": 77,
+      "grade": "B",
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-03/future-volatility-compression",
+      "orgRepos": [
+        {
+          "name": "future-volatility-compression",
+          "url": "https://github.com/quantskills/future-volatility-compression",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/future-volatility-compression"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-008",
+      "board": "QS",
+      "title": "因子衰退预警与动态再平衡 SKILL",
+      "author": "Duzey",
+      "score": 80,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-factor-health-monitor",
+          "url": "https://github.com/quantskills/skill-factor-health-monitor",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-factor-health-monitor"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-009",
+      "board": "QS",
+      "title": "多因子组合强化学习权重优化 SKILL",
+      "author": "Duzey",
+      "score": 84,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-factor-rl-weighting",
+          "url": "https://github.com/quantskills/skill-factor-rl-weighting",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-factor-rl-weighting"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-010",
+      "board": "QS",
+      "title": "龙头战法复盘skill",
+      "author": "易斋",
+      "score": 85,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-dragon-head-hunter",
+          "url": "https://github.com/quantskills/skill-dragon-head-hunter",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-dragon-head-hunter"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-011",
+      "board": "QS",
+      "title": "A2A多agent智囊团",
+      "author": "易斋",
+      "score": 86,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-investor-roundtable",
+          "url": "https://github.com/quantskills/agent-investor-roundtable",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-investor-roundtable"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-012",
+      "board": "QS",
+      "title": "大学生情绪skill",
+      "author": "易斋",
+      "score": 79,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-student-index",
+          "url": "https://github.com/quantskills/skill-student-index",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-student-index"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-013",
+      "board": "QS",
+      "title": "龙虎榜席位机构或游资skill",
+      "author": "logan",
+      "score": 89,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/skill-lhb-seat-classifier",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-014",
+      "board": "QUBE",
+      "title": "公司公告利好利空打分agent",
+      "author": "logan",
+      "score": 87,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/skill-announcement-scoring",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-015",
+      "board": "EVO",
+      "title": "策略打分agent",
+      "author": "logan",
+      "score": 89,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/skill-strategy-scoring",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-017",
+      "board": "QS",
+      "title": "跨市场公司事件雷达 Agent —— 统一汇总 A 股定增解禁、业绩披露与港美股分红、财报、会议、IR 公司事件，生成每日事件看板与风险提示",
+      "author": "甫子君",
+      "score": 84,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-cross-market-event-radar",
+          "url": "https://github.com/quantskills/agent-cross-market-event-radar",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-cross-market-event-radar"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-021",
+      "board": "QS",
+      "title": "交易心理与行为金融诊断 SKILL —— 自动拉取交易记录并识别处置效应、过度交易、追涨杀跌等行为偏差的诊断工具",
+      "author": "Duzey",
+      "score": 79,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-trading-behavior-diagnostics",
+          "url": "https://github.com/quantskills/skill-trading-behavior-diagnostics",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-trading-behavior-diagnostics"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-022",
+      "board": "QS",
+      "title": "生产环境 Alpha 因子漂移与健康监控 Agent",
+      "author": "Roland",
+      "score": 93,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/agent-alpha-health-monitor",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-023",
+      "board": "QS",
+      "title": "量化研究计算 DAG 与增量缓存 SKILL",
+      "author": "Roland",
+      "score": 94,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/skill-research-dag-cache",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-024",
+      "board": "EVO",
+      "title": "视频转文字Skill（video-to-text）",
+      "author": "德州扑大火🔥",
+      "score": 88,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-video-2-text",
+          "url": "https://github.com/quantskills/skill-video-2-text",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-video-2-text"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-032",
+      "board": "QUBE",
+      "title": "skill accounting red flag detector",
+      "author": "Xyy",
+      "score": 94,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/skill-accounting-red-flag-detector",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/lavine888/Accounting-Red-Flag-Detector"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-033",
+      "board": "QS",
+      "title": "agent-model-drift-sentinel —— 模型漂移哨兵。给已经上线的因子/策略做体检和死因判定，只回答一个问题：这个模型现在还能不能用？如果不能，是它坏了，还是市场变了？",
+      "author": "了不起的阿斗",
+      "score": 89,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-quant-failure-triage",
+          "url": "https://github.com/quantskills/agent-quant-failure-triage",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-quant-failure-triage"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-035",
+      "board": "QS",
+      "title": "时间序列模型进行模型预测和统计套利",
+      "author": "久思",
+      "score": 84,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-03/skill-timeseries-stat-arb",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "phaseDir": "phase-03",
+      "taskNumber": "TS-LSY03-036",
+      "board": "QS",
+      "title": "市场风格自适应策略切换 Agent",
+      "author": "Zenith_dj",
+      "score": 81,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-market-style-adaptive",
+          "url": "https://github.com/quantskills/agent-market-style-adaptive",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-market-style-adaptive"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019D6818A",
+      "board": "LSY04-Q1",
+      "title": "期货成交成本校准：回测费用与成交回执能否对得上",
+      "author": "易斋",
+      "score": 82,
+      "grade": "A",
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-04/q01-futures-cost-calibration",
+      "orgRepos": [
+        {
+          "name": "futures-cost-calibration-ag-im-rb",
+          "url": "https://github.com/quantskills/futures-cost-calibration-ag-im-rb",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/futures-cost-calibration-ag-im-rb"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS2026101917DAC1",
+      "board": "LSY04-Q2",
+      "title": "换月规则怎样影响CTA的真实收益与风险",
+      "author": "甫子君",
+      "score": 76,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-q2-roll-cta",
+          "url": "https://github.com/quantskills/skill-q2-roll-cta",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-q2-roll-cta"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610195CA54A",
+      "board": "LSY04-Q3",
+      "title": "分钟级日内信号在延迟和成本后还能保留多少价值",
+      "author": "易斋",
+      "score": 81,
+      "grade": "A",
+      "inclusionMode": "archived_from_private_org",
+      "localPath": "skills/phase-04/q03-minute-signal-vwap-study",
+      "orgRepos": [
+        {
+          "name": "minute-signal-vwap-study",
+          "url": "https://github.com/quantskills/minute-signal-vwap-study",
+          "visibility": "PRIVATE"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/minute-signal-vwap-study"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS2026101923EAF4",
+      "board": "LSY04-Q4",
+      "title": "席位信号相对简单CTA是否有额外交易价值",
+      "author": "甫子君",
+      "score": 76,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-q4-seat-alpha",
+          "url": "https://github.com/quantskills/skill-q4-seat-alpha",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-q4-seat-alpha"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019C31BB9",
+      "board": "LSY04-Q5",
+      "title": "交割与制度事件能否形成有用的前置风险规则",
+      "author": "直方大利",
+      "score": 80,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-delivery-regime-risk",
+          "url": "https://github.com/quantskills/skill-delivery-regime-risk",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-delivery-regime-risk"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019EBFAB2",
+      "board": "LSY04-Q6",
+      "title": "CTA组合的风险预算能否改善扣费后的表现",
+      "author": "甫子君",
+      "score": 77,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-q6-risk-budget",
+          "url": "https://github.com/quantskills/skill-q6-risk-budget",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-q6-risk-budget"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019B2758A",
+      "board": "LSY04-Q7",
+      "title": "期货策略放大资金后在哪里失效",
+      "author": "了不起的阿斗",
+      "score": 90,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-futures-capacity-boundary",
+          "url": "https://github.com/quantskills/skill-futures-capacity-boundary",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-futures-capacity-boundary"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019645533",
+      "board": "LSY04-Q8",
+      "title": "漂移预警触发降权或重训到底有没有净收益",
+      "author": "Zenith_dj",
+      "score": 89,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-factor-drift-closure",
+          "url": "https://github.com/quantskills/skill-factor-drift-closure",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-factor-drift-closure"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019BD0F1B",
+      "board": "LSY04-Q9",
+      "title": "AI交易员在异常数据和重复请求下是否守住交易约束",
+      "author": "德州扑大火🔥",
+      "score": 77,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-constraint-stress-test",
+          "url": "https://github.com/quantskills/skill-constraint-stress-test",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-constraint-stress-test"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610193FE946",
+      "board": "LSY04-Q10",
+      "title": "JEV盯盘条件与历史回放的语义能否一致",
+      "author": "德州扑大火🔥",
+      "score": 73,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-jev-history-replay",
+          "url": "https://github.com/quantskills/skill-jev-history-replay",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-jev-history-replay"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610197F8F92",
+      "board": "LSY04-Q11",
+      "title": "隐含波动率信息是否改善期货仓位管理",
+      "author": "熊出来没",
+      "score": 84,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q11-pta-iv-position-sizing",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019F993EB",
+      "board": "LSY04-Q12",
+      "title": "跨市场传导在时间对齐后还能否形成可执行信号",
+      "author": "Duzey",
+      "score": 75,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-cross-market-executable-signal",
+          "url": "https://github.com/quantskills/skill-cross-market-executable-signal",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-cross-market-executable-signal"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019C46834",
+      "board": "LSY04-Q13",
+      "title": "产业链价差的基本面约束是否比纯统计配对更可靠",
+      "author": "Stephen_",
+      "score": 82,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q13-industry-chain-spread-arb",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610191B6BFC",
+      "board": "LSY04-Q14",
+      "title": "期货情绪与资金代理相对价格趋势有多少增量",
+      "author": "Xyy",
+      "score": 85,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q14-oi-trend-ablation",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/lavine888/oi-trend-ablation"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS2026101980F7AC",
+      "board": "LSY04-Q15",
+      "title": "期货研究结论的统一基准与排名翻转检查",
+      "author": "房铎",
+      "score": 80,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q15-ranking-flip-framework",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019620602",
+      "board": "LSY04-Q16",
+      "title": "执行调度在不同市场状态下何时比立即成交更合算",
+      "author": "裴景峰",
+      "score": 86,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q16-futures-execution-regimes",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/zccajpe/futures-execution-regimes"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261022853347",
+      "board": "LSY04-Q18",
+      "title": "国债期货CTD、IRR与净基差研究",
+      "author": "Frocir",
+      "score": 77,
+      "grade": "B",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-cfe-ctd-irr",
+          "url": "https://github.com/quantskills/agent-cfe-ctd-irr",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-cfe-ctd-irr"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610206AB6B8",
+      "board": "LSY04-Q23",
+      "title": "夜盘、日盘与跳空收益分解",
+      "author": "林木茂盛🌳",
+      "score": 88,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q23-futures-session-split",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/lxj808624/skill-futures-session-split"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261020FE64D6",
+      "board": "LSY04-Q26",
+      "title": "天气或航运数据是否带来独立交易信息",
+      "author": "林木茂盛🌳",
+      "score": 86,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q26-weather-agri-chain",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/lxj808624/skill-weather-agri-chain"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261020E168D1",
+      "board": "LSY04-Q27",
+      "title": "因果趋势去噪能否减少CTA假突破",
+      "author": "熊出来没",
+      "score": 80,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q27-causal-trend-denoising-cta",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610205763A5",
+      "board": "LSY04-Q29",
+      "title": "回撤约束下的分数Kelly仓位",
+      "author": "李其鸿",
+      "score": 81,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q29-kelly-position-sizing",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261027844037",
+      "board": "LSY04-Q30",
+      "title": "商品板块内相对强弱轮动",
+      "author": "房铎",
+      "score": 71,
+      "grade": "B",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/q30-commodity-sector-rotation",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261020DA2A09",
+      "board": "LSY04-Q31",
+      "title": "把主观交易观点转成可检验规则",
+      "author": "德州扑大火🔥",
+      "score": 80,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-opinion-to-ruler",
+          "url": "https://github.com/quantskills/skill-opinion-to-ruler",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-opinion-to-ruler"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019A03274",
+      "board": "LSY04-E3",
+      "title": "CTA参数共享、品种分组与新市场泛化",
+      "author": "Duzey",
+      "score": 87,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-cta-parameter-generalization",
+          "url": "https://github.com/quantskills/skill-cta-parameter-generalization",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-cta-parameter-generalization"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610198B20CD",
+      "board": "LSY04-E5",
+      "title": "策略放行协议能否拦住真实错误并少误伤",
+      "author": "logan",
+      "score": 75,
+      "grade": "B",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/e05-skill-strategy-gate",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261019D68A62",
+      "board": "LSY04-E6",
+      "title": "策略降权、退役与再激活规则是否优于持续持有",
+      "author": "Zenith_dj",
+      "score": 81,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-strategy-lifecycle",
+          "url": "https://github.com/quantskills/skill-strategy-lifecycle",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-strategy-lifecycle"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261020CF8D88",
+      "board": "LSY04-E12",
+      "title": "AI策略同质化检测与多样性约束",
+      "author": "林木茂盛🌳",
+      "score": 80,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/e12-skill-strategy-diversity",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/lxj808624/skill-strategy-diversity"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261020847B3A",
+      "board": "LSY04-E13",
+      "title": "红队Agent主动寻找策略失效反例",
+      "author": "了不起的阿斗",
+      "score": 88,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "agent-strategy-red-team",
+          "url": "https://github.com/quantskills/agent-strategy-red-team",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/agent-strategy-red-team"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610209727CB",
+      "board": "LSY04-E14",
+      "title": "失败研究记忆能否减少重复试错",
+      "author": "logan",
+      "score": 75,
+      "grade": "B",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/e14-skill-failure-memory",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS2026102003F8DD",
+      "board": "LSY04-E17",
+      "title": "AI研究追加计算是否物有所值",
+      "author": "logan",
+      "score": 74,
+      "grade": "B",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/e17-ai-research-compute-scaling",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610202DD6E0",
+      "board": "LSY04-E18",
+      "title": "提示词和工作流迭代的稳定性与回归测试",
+      "author": "Duzey",
+      "score": 82,
+      "grade": "A",
+      "inclusionMode": "linked_org_public",
+      "localPath": null,
+      "orgRepos": [
+        {
+          "name": "skill-prompt-workflow-regression",
+          "url": "https://github.com/quantskills/skill-prompt-workflow-regression",
+          "visibility": "PUBLIC"
+        }
+      ],
+      "upstreamUrl": "https://github.com/quantskills/skill-prompt-workflow-regression"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610208D7213",
+      "board": "LSY04-E20",
+      "title": "从决策日志定位AI交易流程的盈亏来源",
+      "author": null,
+      "score": 87,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/e20-evo-pnl-attribution-skill",
+      "orgRepos": [],
+      "upstreamUrl": null
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS202610304DC56F01",
+      "board": "QuantSkills",
+      "title": "国债期货曲线分析-基于CTD与转换因子的DV01中性构仓及曲线形态识别",
+      "author": "裴景峰",
+      "score": 86,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/qs-rates-curve-on-demand",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/zccajpe/rates-curve-on-demand"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "phaseDir": "phase-04",
+      "taskNumber": "TS20261030DAFB3AFD",
+      "board": "QuantSkills",
+      "title": "从多头的股指期货的基差管理的优化路径建立指数增强的配置效果",
+      "author": "裴景峰",
+      "score": 85,
+      "grade": "A",
+      "inclusionMode": "archived_in_repo",
+      "localPath": "skills/phase-04/qs-index-futures-basis-research",
+      "orgRepos": [],
+      "upstreamUrl": "https://github.com/zccajpe/index-futures-basis-research"
+    }
+  ],
+  "excluded": [
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "taskNumber": "TS-LSY03-005",
+      "board": "QUBE",
+      "title": "分时图横盘突破",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "taskNumber": "TS-LSY03-026",
+      "board": "EVO",
+      "title": "A股港股AH折价溢价策略",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-03",
+      "cohortLabel": "量枢院三期（2026年8月）",
+      "taskNumber": "TS-LSY03-034",
+      "board": "QUBE",
+      "title": "多周期K线形态识别与相似历史走势匹配工具",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS202610191DA3B4",
+      "board": "LSY04-E1",
+      "title": "同等预算下哪种AI研究分工更有效",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS202610192710A5",
+      "board": "LSY04-E4",
+      "title": "事件冲击从可见时间到商品交易结果的证据链",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS202610193BA4D4",
+      "board": "LSY04-E10",
+      "title": "组合保证金与尾部风险控制能否避免资金链断裂",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS202610195C28DE",
+      "board": "LSY04-E2",
+      "title": "AI策略搜索的迭代预算与样本外退化",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS202610196A60A4",
+      "board": "LSY04-E9",
+      "title": "已有AI策略的成本与执行延迟失效边界",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS20261019AAFEA6",
+      "board": "LSY04-E8",
+      "title": "策略经济解释能否经得起反例与机制检验",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS20261019FBD3F0",
+      "board": "LSY04-E7",
+      "title": "策略间动态资金分配何时优于静态配置",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    },
+    {
+      "cohort": "LSY-04",
+      "cohortLabel": "量枢院四期（2026年11月）",
+      "taskNumber": "TS202610206A88FE",
+      "board": "LSY04-E11",
+      "title": "植入已知信号，测试AI研究发现率与误报率",
+      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+    }
+  ]
+}

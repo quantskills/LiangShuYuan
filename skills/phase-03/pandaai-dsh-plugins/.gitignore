@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+lib/
+dist/
+coverage/
+.DS_Store
+*.log
+*.tgz
+
+# Machine-local live-test settings. These files must never contain account
+# passwords, cookies, access tokens, or refresh tokens.
+local/*.local.json
+
+# panda_data SDK normally discovers the repository root and writes this file.
+# Live verification disables that write, and this rule is defense in depth.
+user.json

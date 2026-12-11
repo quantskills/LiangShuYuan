@@ -1,0 +1,7 @@
+﻿phase,strategy,sessions,inventory_classified
+development,inventory_stats_lag_0d,730,432
+validation,inventory_stats_lag_0d,485,485
+holdout,inventory_stats_lag_0d,727,727
+development,inventory_stats_lag_7d,730,427
+validation,inventory_stats_lag_7d,485,485
+holdout,inventory_stats_lag_7d,727,727

@@ -1,0 +1,5 @@
+PTA 2025｜回测。请在本 QuantStudio 会话用 Bash 实际执行下面命令，保留工具退出码和输出。脚本复用 R56 和 R57 冻结逻辑，读取已下载官方期权/期货日表和上一条取数任务保存的 PandaData 原始日盘字段。
+
+cd /Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/pta/pta-trend-filter-iv-hv-2025-20261111 && python3 run_backtest.py > out/run.log 2>&1 && cat out/run.log
+
+成功时报告 PTA_BACKTEST_OK 行、覆盖率以及 6 组的净收益、最大回撤、换手和成本敏感性。若失败，读取 out/run.log 并报告实际异常，不修改冻结策略。

@@ -1,0 +1,149 @@
+{
+  "task_id": "TS2026102003F8DD",
+  "review_model": "DeepSeek Flash",
+  "evidence_checklist": [
+    {
+      "item": "冻结模型与工作流",
+      "evidence": "DeepSeek-V4-Pro / 固定工作流（线性管线，不做策略搜索）",
+      "verifiable": true
+    },
+    {
+      "item": "冻结评价集哈希",
+      "evidence": "见 config/frozen_baseline.json evalset_hashes",
+      "verifiable": true
+    },
+    {
+      "item": "分档预算B0-B4",
+      "evidence": [
+        "B0:1轮",
+        "B1:2轮",
+        "B2:3轮",
+        "B3:4轮",
+        "B4:5轮"
+      ],
+      "verifiable": true
+    },
+    {
+      "item": "真实调用留痕",
+      "evidence": "runs/evo_real/manifest.json + 逐题JSONL + 逐轮trace",
+      "verifiable": true
+    },
+    {
+      "item": "成本口径",
+      "evidence": "真实token(网关usage)",
+      "verifiable": true
+    },
+    {
+      "item": "边际增益与稳健化",
+      "evidence": "n_repeats=1(真实单次=1组)",
+      "verifiable": true
+    },
+    {
+      "item": "dev/holdout 验证",
+      "evidence": "停止档在holdout上复现（边际增益持续低于theta）",
+      "verifiable": true
+    },
+    {
+      "item": "停止档位与阈值",
+      "evidence": "stop=B0, theta=0.02",
+      "verifiable": true
+    },
+    {
+      "item": "成本节省量化",
+      "evidence": "88.8%",
+      "verifiable": true
+    },
+    {
+      "item": "准确率代价量化",
+      "evidence": "0.0",
+      "verifiable": true
+    },
+    {
+      "item": "价值V档位",
+      "evidence": "1.0",
+      "verifiable": true
+    },
+    {
+      "item": "交易执行边界声明",
+      "evidence": "当前未接入期货模拟赛下单接口，交易执行核验不在本次交付范围内。本回放仅比较研究决策信号质量（判分正确率）与成本，不等同于交易收益核验。",
+      "verifiable": true
+    },
+    {
+      "item": "费用折算(真实token×参考单价)",
+      "evidence": "逐题prompt/completion拆分精确折算,非账单; 输入 ¥0.002/1k、输出 ¥0.008/1k（DeepSeek 档公开参考价，非网关账单；网关仅返回 usage ",
+      "verifiable": true
+    },
+    {
+      "item": "代理轨边际递减+R1/R2双停止",
+      "evidence": "边际收益递减=是；R1(边际归零)触发档=3，R2(边际不划算)触发档=4，最优停止档=3 【代理轨·非真实】",
+      "verifiable": true
+    },
+    {
+      "item": "案例验证与能力边界",
+      "evidence": "真实轨 5 轮精修的数值答案逐轮完全一致，追加计算 0 次改变结论。这是「强模型(DeepSeek-V4-Pro)+判据明确的结构化任务，B0 即满分、追加计算无收益」的直接证据，",
+      "verifiable": true
+    }
+  ],
+  "suggested_scores": {
+    "completion_30": 30,
+    "method_35": 35,
+    "platform_25": 25,
+    "doc_10": 10,
+    "Q_total": null
+  },
+  "Q_note": "Q_total由负责人确认；pilot模式platform=0；真实模式method靠dev/holdout+真实token，非多重复。",
+  "V_suggested": 1.0,
+  "final_formula": "积分 = round(Q × D × V)（自评口径，Q/D/V 权重与最终分值以官方评审为准，本项目不擅自定义官方公式）",
+  "curve_snapshot": [
+    {
+      "budget": "B0",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 8538.96,
+      "total_tokens": 8538.96,
+      "reasoning_tokens": 5472.06,
+      "avg_marginal_gain_per100": null
+    },
+    {
+      "budget": "B1",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 15211.02,
+      "total_tokens": 15211.02,
+      "reasoning_tokens": 8594.97,
+      "avg_marginal_gain_per100": 0.0
+    },
+    {
+      "budget": "B2",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 33690.02,
+      "total_tokens": 33690.02,
+      "reasoning_tokens": 23524.97,
+      "avg_marginal_gain_per100": 0.0
+    },
+    {
+      "budget": "B3",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 48148.96,
+      "total_tokens": 48148.96,
+      "reasoning_tokens": 34435.0,
+      "avg_marginal_gain_per100": 0.0
+    },
+    {
+      "budget": "B4",
+      "avg_accuracy": 1.0,
+      "total_valid": 25,
+      "total_errors": 0,
+      "total_cost": 75918.01,
+      "total_tokens": 75918.01,
+      "reasoning_tokens": 58654.99,
+      "avg_marginal_gain_per100": 0.0
+    }
+  ]
+}

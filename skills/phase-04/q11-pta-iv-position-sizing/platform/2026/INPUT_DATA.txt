@@ -1,0 +1,13 @@
+PTA 2026 样本外｜PandaData 取数。请在这个 QuantStudio 会话调用 PandaData get_future_daily，对下面 11 个 symbol 各独立调用一次，start_date/end_date 如下，fields 使用 "date,symbol,close,day_session_open,limit_up,limit_down"。如字段投影报错，可按相同区间取全字段。保留每个原始工具回执，避免把合约合并到一个结果而被截断。请只执行取数并报告逐合约行数和缺失情况，回测命令将另发。
+
+TA2603.CZC 20260105 20260203
+TA2604.CZC 20260127 20260304
+TA2605.CZC 20260225 20260407
+TA2606.CZC 20260330 20260508
+TA2607.CZC 20260428 20260604
+TA2608.CZC 20260528 20260706
+TA2609.CZC 20260629 20260805
+TA2610.CZC 20260729 20260904
+TA2611.CZC 20260828 20261012
+TA2612.CZC 20260928 20261030
+TA2701.CZC 20261028 20261030

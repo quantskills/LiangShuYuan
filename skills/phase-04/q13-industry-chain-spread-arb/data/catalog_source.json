@@ -1,0 +1,7 @@
+{
+  "source": "D:\\桌面\\pandaai量枢院\\任务四：跨品种套利的实证验证\\data_store\\futures_history\\prepared_20261118\\canonical\\contract_detail.parquet",
+  "rows": 90,
+  "upstream_sha256": "0b78eac4159a32f971d5d64dd6cf7d9dcae77efa8a81cb315285516273f1fa47",
+  "snapshot_sha256": "f0e0de9ae7ba7d6a4fcaf42f04735554d26ba47f19df98e467b81cd6a7eb9241",
+  "description": "PandaData contract directory from frozen sibling research snapshot"
+}

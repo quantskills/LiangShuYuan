@@ -1,0 +1,32 @@
+---
+description: skill-failure-memory — 失败研究记忆（记录失败假设/条件/证据，对照有无记忆的重复率/耗费/新发现，测试误拒有价值变体）
+globs: ["**/*.py", "**/*.md"]
+version: 1.0.0
+alwaysApply: false
+---
+
+# skill-failure-memory
+
+回答「失败研究记忆能否减少重复试错」的可复跑 skill。
+
+## 何时使用
+
+- 需要评估「记录失败是否减少重复试错」
+- 需要构建可检索的失败记忆库（假设 + 条件 + 证据）
+- 需要对照「有记忆 vs 无记忆」的研究效率
+- 需要测试记忆系统是否误杀有价值的条件性变体
+
+## 调用方式
+
+```bash
+cd 开发产物
+python scripts/build.py            # 跑对照实验，生成 parquet + 摘要 + 看板
+python scripts/test.py             # 32 项离线测试
+python scripts/validate_build.py   # 校验
+```
+
+## 关键规则
+
+1. **记录失败必须含「条件」**：`FailureRecord` 必须带 `condition`，否则无法做条件感知检索，会退化成全局拉黑、误杀变体
+2. **数据版本不可变**：改假设空间构造规则必须递增 `DATA_VERSION`
+3. **结论不外推**：合成假设空间上的结论，不直接外推到真实因子库

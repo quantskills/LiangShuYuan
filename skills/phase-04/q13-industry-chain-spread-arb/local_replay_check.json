@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "compared_outputs": 18,
+  "frozen_manifest_sha256": "31b6fd60b42a8738c934250c6823c1b9828d9c468c1dc2345022f503070e0f29",
+  "verified_at": "2026-11-18T19:01:17.9173723+08:00",
+  "note": "New directory with only frozen files and snapshots. Run metadata excluded from checksum comparison."
+}

@@ -1,0 +1,5 @@
+PTA 2026 样本外｜执行冻结规则。请在这个 QuantStudio 会话使用 Bash 原样执行以下命令，保留工具退出状态和输出。期货沿用原策略及 2024 冻结阈值，期权复验 FOMC 买方持有和分批退出，验证区间 20260101–20261101。脚本独立核对历史郑商所与 PandaData 回执并生成日账本。请勿改动策略、阈值或原始数据。
+
+cd /Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-oos-2026-20261112 && (PYTHONDONTWRITEBYTECODE=1 python3 receipts.py /Users/dmiwu/.dsh-quantstudio/sessions/--Users-dmiwu-Documents-QuantSkills--/session-7e909cbb-f0a0-44fc-b2be-e3a3621fb44e/session.jsonl.zstd && PYTHONDONTWRITEBYTECODE=1 python3 run_oos.py && python3 verify.py) > out/run.log 2>&1; rc=$?; cat out/run.log; exit $rc
+
+请保留 PTA_2026_OOS_OK 和 PTA_2026_AUDIT_OK 或原始异常。

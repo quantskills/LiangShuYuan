@@ -1,0 +1,17 @@
+Python 3.14.4 | output /private/tmp/pta-iv-50mb-qs.F6Rbf3/replayed
+2025 FIXED | net -2.4760% | MDD 4.4087% | lots 330 | turnover 789.0700%
+2025 HV | net -3.6630% | MDD 5.6497% | lots 460 | turnover 1096.2550%
+2025 IV | net -1.9120% | MDD 4.7232% | lots 465 | turnover 1106.3610%
+2025 IV_HV | net -2.8512% | MDD 5.1666% | lots 436 | turnover 1037.0600%
+2025 HV_2LOT | net -3.7480% | MDD 5.6465% | lots 430 | turnover 1024.5400%
+2025 IV_2LOT | net -1.7986% | MDD 4.5549% | lots 418 | turnover 994.0490%
+2026 FIXED | net +7.9940% | MDD 5.6237% | lots 230 | turnover 694.9600%
+2026 HV | net +4.6228% | MDD 2.6826% | lots 136 | turnover 403.8760%
+2026 IV | net +3.6612% | MDD 2.5517% | lots 154 | turnover 456.2680%
+2026 IV_HV | net +4.4618% | MDD 2.3471% | lots 136 | turnover 405.5810%
+2026 HV_2LOT | net +4.2454% | MDD 2.5567% | lots 113 | turnover 334.2360%
+2026 IV_2LOT | net +2.6708% | MDD 2.6307% | lots 131 | turnover 389.3130%
+T-3 | IV aligned 178 / 198 | IV net +3.9442% | HV+IV net +4.5798%
+T-5 | IV aligned 158 / 198 | IV net +5.0968% | HV+IV net +5.2850%
+PTA_PORTABLE_REPLAY_OK | 2646 daily rows | 48 frozen cost scenarios | T-3/T-5 diagnostics
+PTA_50MB_QUANTSTUDIO_REPLAY_OK

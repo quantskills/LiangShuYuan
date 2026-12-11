@@ -1,0 +1,2254 @@
+{
+  "alerts": {
+    "mean_drift": [
+      {
+        "affected_count": 1,
+        "alert_level": "warning",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "distribution_shift",
+        "consecutive_count": 1,
+        "current_value": {
+          "mean": 3.0,
+          "z_score": 3.794733192202055
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+        "duration_seconds": 0.0,
+        "escalated": false,
+        "escalation_count": 0,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "mean": 0.0,
+          "std": 0.7905694150420949
+        },
+        "incident_consecutive_count": 1,
+        "incident_key": "feba524805da0f9af7516e0d2cf58ebedc432e8aa1382c4c2997ef82caa224bd",
+        "incident_occurrence_count": 1,
+        "last_seen_at": "2026-09-04T16:01:00Z",
+        "observation_count": 1,
+        "observation_id": "mean_drift",
+        "observation_ids": [
+          "mean_drift"
+        ],
+        "observation_key": "465f351da44b8ee9ed1798b54eff15eb5f1d81f7e86d67df2c19cf0088a1c0a1",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 1,
+        "record_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+        "sample_rows": [],
+        "scope": "mean",
+        "status": "open",
+        "suggestion": "检查数据口径、标准化和因子版本",
+        "trigger_reason": "factor mean z-score 3.7947 exceeds threshold 3.0000",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "warning",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 1,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.05,
+          "value": 2.075
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+        "duration_seconds": 0.0,
+        "escalated": false,
+        "escalation_count": 0,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.05,
+          "threshold": 2.3717082451262845,
+          "value": -0.925
+        },
+        "incident_consecutive_count": 1,
+        "incident_key": "a9452fe433dfb05f8595a21adf246168b79f87637d1eb36f29673a4492a93990",
+        "incident_occurrence_count": 1,
+        "last_seen_at": "2026-09-04T16:01:00Z",
+        "observation_count": 1,
+        "observation_id": "mean_drift",
+        "observation_ids": [
+          "mean_drift"
+        ],
+        "observation_key": "b85fe1e3b8584e1dad7717bc74f119c9c86b57b0d42f319e74e04e1daf410cc6",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 1,
+        "record_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+        "sample_rows": [],
+        "scope": "quantile:0.05",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.05 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "warning",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 1,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.25,
+          "value": 2.375
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+        "duration_seconds": 0.0,
+        "escalated": false,
+        "escalation_count": 0,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.25,
+          "threshold": 2.3717082451262845,
+          "value": -0.625
+        },
+        "incident_consecutive_count": 1,
+        "incident_key": "895c72e290b230c08b4601be7fd97c0aa2dd019134d0df238213d1b5cb6ff3d6",
+        "incident_occurrence_count": 1,
+        "last_seen_at": "2026-09-04T16:01:00Z",
+        "observation_count": 1,
+        "observation_id": "mean_drift",
+        "observation_ids": [
+          "mean_drift"
+        ],
+        "observation_key": "64a21e61fe47ead2f89417b093243a75e07969eaabebd84f54689f18d41dc629",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 1,
+        "record_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+        "sample_rows": [],
+        "scope": "quantile:0.25",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.25 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "warning",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 1,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.5,
+          "value": 3.0
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+        "duration_seconds": 0.0,
+        "escalated": false,
+        "escalation_count": 0,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.5,
+          "threshold": 2.3717082451262845,
+          "value": 0.0
+        },
+        "incident_consecutive_count": 1,
+        "incident_key": "875779c657bacb63fc593bb79f3bea5fdc8e6f963747d6062053db4999b47ddf",
+        "incident_occurrence_count": 1,
+        "last_seen_at": "2026-09-04T16:01:00Z",
+        "observation_count": 1,
+        "observation_id": "mean_drift",
+        "observation_ids": [
+          "mean_drift"
+        ],
+        "observation_key": "ac6d2c0a51cc962715efe5431ce9321788bc13bf32dca33bf911ca8c0561f9ec",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 1,
+        "record_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+        "sample_rows": [],
+        "scope": "quantile:0.5",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.5 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "warning",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 1,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.75,
+          "value": 3.625
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+        "duration_seconds": 0.0,
+        "escalated": false,
+        "escalation_count": 0,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.75,
+          "threshold": 2.3717082451262845,
+          "value": 0.625
+        },
+        "incident_consecutive_count": 1,
+        "incident_key": "7a76ffb104c6ddff221f2520311e1fd9465300bd05fc681bde0322643bc4ee8b",
+        "incident_occurrence_count": 1,
+        "last_seen_at": "2026-09-04T16:01:00Z",
+        "observation_count": 1,
+        "observation_id": "mean_drift",
+        "observation_ids": [
+          "mean_drift"
+        ],
+        "observation_key": "a9034c4177b0b9c9f7144876514f04f2d9c41877a312ebb2f2130f10d9b32768",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 1,
+        "record_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+        "sample_rows": [],
+        "scope": "quantile:0.75",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.75 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "warning",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 1,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.95,
+          "value": 3.925
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+        "duration_seconds": 0.0,
+        "escalated": false,
+        "escalation_count": 0,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.95,
+          "threshold": 2.3717082451262845,
+          "value": 0.9249999999999998
+        },
+        "incident_consecutive_count": 1,
+        "incident_key": "e95e332cb63614a115ea979cb2ab8ca727dbdf287fb1a302a2159549514abc81",
+        "incident_occurrence_count": 1,
+        "last_seen_at": "2026-09-04T16:01:00Z",
+        "observation_count": 1,
+        "observation_id": "mean_drift",
+        "observation_ids": [
+          "mean_drift"
+        ],
+        "observation_key": "e4983c20d4295067beba23223434d3338c7b7009ab9556de98f6dd832cd672b9",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 1,
+        "record_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+        "sample_rows": [],
+        "scope": "quantile:0.95",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.95 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      }
+    ],
+    "persistent_escalation": [
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "distribution_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "mean": 3.0,
+          "z_score": 3.794733192202055
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+        "duration_seconds": 60.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "mean": 0.0,
+          "std": 0.7905694150420949
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "feba524805da0f9af7516e0d2cf58ebedc432e8aa1382c4c2997ef82caa224bd",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "6803719e6801be78037e4289ea287dd17627f77cf28d5ed6ba2cd605ba744c8a",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+        "sample_rows": [],
+        "scope": "mean",
+        "status": "open",
+        "suggestion": "检查数据口径、标准化和因子版本",
+        "trigger_reason": "factor mean z-score 3.7947 exceeds threshold 3.0000",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.05,
+          "value": 2.075
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+        "duration_seconds": 60.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.05,
+          "threshold": 2.3717082451262845,
+          "value": -0.925
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "a9452fe433dfb05f8595a21adf246168b79f87637d1eb36f29673a4492a93990",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "0976cff033de09bbebb800a1bba1b2b687320142d25bcd344624996a09998ede",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+        "sample_rows": [],
+        "scope": "quantile:0.05",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.05 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.25,
+          "value": 2.375
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+        "duration_seconds": 60.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.25,
+          "threshold": 2.3717082451262845,
+          "value": -0.625
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "895c72e290b230c08b4601be7fd97c0aa2dd019134d0df238213d1b5cb6ff3d6",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "8fec4243545a54705a557df9ad2a00b1fc36702cc2e638b3d296b15759dfa80a",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+        "sample_rows": [],
+        "scope": "quantile:0.25",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.25 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.5,
+          "value": 3.0
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+        "duration_seconds": 60.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.5,
+          "threshold": 2.3717082451262845,
+          "value": 0.0
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "875779c657bacb63fc593bb79f3bea5fdc8e6f963747d6062053db4999b47ddf",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "8a07b8d86a861973d675149d248fbdc7f90f418d3db2c8112f463dbb4ce5b2f5",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+        "sample_rows": [],
+        "scope": "quantile:0.5",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.5 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.75,
+          "value": 3.625
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+        "duration_seconds": 60.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.75,
+          "threshold": 2.3717082451262845,
+          "value": 0.625
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "7a76ffb104c6ddff221f2520311e1fd9465300bd05fc681bde0322643bc4ee8b",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "6a7362ca123da562eb73c3662a38103faaacdbb76d25e67553e371fb4b580f9f",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+        "sample_rows": [],
+        "scope": "quantile:0.75",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.75 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.95,
+          "value": 3.925
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+        "duration_seconds": 60.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.95,
+          "threshold": 2.3717082451262845,
+          "value": 0.9249999999999998
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "e95e332cb63614a115ea979cb2ab8ca727dbdf287fb1a302a2159549514abc81",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "84e216d8684191412d03b8d4b0b16622ce21002ab7eae828234490679c4d0ebd",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+        "sample_rows": [],
+        "scope": "quantile:0.95",
+        "status": "open",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.95 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      }
+    ],
+    "recovery": [
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "distribution_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "mean": 3.0,
+          "z_score": 3.794733192202055
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+        "duration_seconds": 120.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "mean": 0.0,
+          "std": 0.7905694150420949
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "feba524805da0f9af7516e0d2cf58ebedc432e8aa1382c4c2997ef82caa224bd",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "6803719e6801be78037e4289ea287dd17627f77cf28d5ed6ba2cd605ba744c8a",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+        "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+        "resolved_at": "2026-09-04T16:03:00Z",
+        "sample_rows": [],
+        "scope": "mean",
+        "status": "recovered",
+        "suggestion": "检查数据口径、标准化和因子版本",
+        "trigger_reason": "factor mean z-score 3.7947 exceeds threshold 3.0000",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.05,
+          "value": 2.075
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+        "duration_seconds": 120.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.05,
+          "threshold": 2.3717082451262845,
+          "value": -0.925
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "a9452fe433dfb05f8595a21adf246168b79f87637d1eb36f29673a4492a93990",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "0976cff033de09bbebb800a1bba1b2b687320142d25bcd344624996a09998ede",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+        "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+        "resolved_at": "2026-09-04T16:03:00Z",
+        "sample_rows": [],
+        "scope": "quantile:0.05",
+        "status": "recovered",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.05 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.25,
+          "value": 2.375
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+        "duration_seconds": 120.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.25,
+          "threshold": 2.3717082451262845,
+          "value": -0.625
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "895c72e290b230c08b4601be7fd97c0aa2dd019134d0df238213d1b5cb6ff3d6",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "8fec4243545a54705a557df9ad2a00b1fc36702cc2e638b3d296b15759dfa80a",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+        "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+        "resolved_at": "2026-09-04T16:03:00Z",
+        "sample_rows": [],
+        "scope": "quantile:0.25",
+        "status": "recovered",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.25 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.5,
+          "value": 3.0
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+        "duration_seconds": 120.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.5,
+          "threshold": 2.3717082451262845,
+          "value": 0.0
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "875779c657bacb63fc593bb79f3bea5fdc8e6f963747d6062053db4999b47ddf",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "8a07b8d86a861973d675149d248fbdc7f90f418d3db2c8112f463dbb4ce5b2f5",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+        "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+        "resolved_at": "2026-09-04T16:03:00Z",
+        "sample_rows": [],
+        "scope": "quantile:0.5",
+        "status": "recovered",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.5 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.75,
+          "value": 3.625
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+        "duration_seconds": 120.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.75,
+          "threshold": 2.3717082451262845,
+          "value": 0.625
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "7a76ffb104c6ddff221f2520311e1fd9465300bd05fc681bde0322643bc4ee8b",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "6a7362ca123da562eb73c3662a38103faaacdbb76d25e67553e371fb4b580f9f",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+        "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+        "resolved_at": "2026-09-04T16:03:00Z",
+        "sample_rows": [],
+        "scope": "quantile:0.75",
+        "status": "recovered",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.75 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      },
+      {
+        "affected_count": 1,
+        "alert_level": "critical",
+        "alpha_name": "acceptance_alpha",
+        "anomaly_type": "quantile_shift",
+        "consecutive_count": 2,
+        "current_value": {
+          "drift": 3.0,
+          "probability": 0.95,
+          "value": 3.925
+        },
+        "data_date": "2026-09-04",
+        "dedupe_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+        "duration_seconds": 120.0,
+        "escalated": true,
+        "escalated_at": "2026-09-04T16:02:00Z",
+        "escalation_count": 1,
+        "first_seen_at": "2026-09-04T16:01:00Z",
+        "historical_baseline": {
+          "probability": 0.95,
+          "threshold": 2.3717082451262845,
+          "value": 0.9249999999999998
+        },
+        "incident_consecutive_count": 2,
+        "incident_key": "e95e332cb63614a115ea979cb2ab8ca727dbdf287fb1a302a2159549514abc81",
+        "incident_occurrence_count": 2,
+        "last_seen_at": "2026-09-04T16:02:00Z",
+        "observation_count": 2,
+        "observation_id": "persistent_escalation",
+        "observation_ids": [
+          "mean_drift",
+          "persistent_escalation"
+        ],
+        "observation_key": "84e216d8684191412d03b8d4b0b16622ce21002ab7eae828234490679c4d0ebd",
+        "observation_scope": {
+          "alpha_name": "acceptance_alpha",
+          "data_date": "2026-09-04",
+          "version": "v1"
+        },
+        "occurrence_count": 2,
+        "record_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+        "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+        "resolved_at": "2026-09-04T16:03:00Z",
+        "sample_rows": [],
+        "scope": "quantile:0.95",
+        "status": "recovered",
+        "suggestion": "检查因子截面分布和数据口径",
+        "trigger_reason": "factor quantile 0.95 drift 3.0000 exceeds threshold 2.3717",
+        "version": "v1"
+      }
+    ]
+  },
+  "alpha_name": "acceptance_alpha",
+  "alpha_version": "v1",
+  "assertions": {
+    "audit_preserved": true,
+    "baseline_is_4_assets_x_3_days": true,
+    "final_database_deduplicated": true,
+    "final_incidents_closed": true,
+    "mean_drift_unhealthy": true,
+    "normal_healthy": true,
+    "persistent_escalated_critical": true,
+    "recovery_emitted": true,
+    "same_database_upserted": true,
+    "stage_count_is_6": true,
+    "synthetic_input_saved": true
+  },
+  "audit": "audit.jsonl",
+  "baseline": {
+    "asset_count": 4,
+    "dates": [
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-03"
+    ],
+    "day_count": 3
+  },
+  "build_id": "alpha_health_monitor",
+  "build_id_note": "本地 build_id=alpha_health_monitor，不是有效的正式生产编号。",
+  "data_version": "alpha-health-build.v1",
+  "escalation_recovery_proof": {
+    "escalated_consecutive_count": 2,
+    "escalated_level": "critical",
+    "initial_consecutive_count": 1,
+    "initial_level": "warning",
+    "recovered": true,
+    "recovery_count": 6,
+    "same_dedupe_key": true
+  },
+  "parquet": {
+    "columns": [
+      "build_id",
+      "build_name",
+      "result_type",
+      "result_value",
+      "data_version",
+      "update_time",
+      "alpha_name",
+      "alpha_version",
+      "trade_date",
+      "target_id",
+      "risk_flag",
+      "result_json"
+    ],
+    "database": "production\\数据库.parquet",
+    "roundtrip": true
+  },
+  "query_count": 5,
+  "stage_count": 6,
+  "stages": [
+    {
+      "alert_count": 0,
+      "database_row_count": 0,
+      "evidence": {
+        "alert_level": null,
+        "baseline": null,
+        "consecutive_count": 0,
+        "current": null,
+        "kind": "baseline",
+        "reason": "登记历史基线"
+      },
+      "health_status": "registered",
+      "label": "baseline 基线",
+      "name": "baseline",
+      "query_count": 0,
+      "recovery_count": 0,
+      "screen": 1
+    },
+    {
+      "alert_count": 0,
+      "alerts": [],
+      "database_row_count": 1,
+      "evidence": {
+        "alert_level": null,
+        "baseline": null,
+        "consecutive_count": 0,
+        "current": null,
+        "kind": "none",
+        "reason": "无告警"
+      },
+      "health_status": "healthy",
+      "json": "stages\\normal\\report.json",
+      "label": "正常",
+      "name": "normal",
+      "parquet": "production\\数据库.parquet",
+      "query_count": 1,
+      "recoveries": [],
+      "recovery_count": 0,
+      "screen": 2
+    },
+    {
+      "alert_count": 6,
+      "alerts": [
+        {
+          "affected_count": 1,
+          "alert_level": "warning",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "distribution_shift",
+          "consecutive_count": 1,
+          "current_value": {
+            "mean": 3.0,
+            "z_score": 3.794733192202055
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "duration_seconds": 0.0,
+          "escalated": false,
+          "escalation_count": 0,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "mean": 0.0,
+            "std": 0.7905694150420949
+          },
+          "incident_consecutive_count": 1,
+          "incident_key": "feba524805da0f9af7516e0d2cf58ebedc432e8aa1382c4c2997ef82caa224bd",
+          "incident_occurrence_count": 1,
+          "last_seen_at": "2026-09-04T16:01:00Z",
+          "observation_count": 1,
+          "observation_id": "mean_drift",
+          "observation_ids": [
+            "mean_drift"
+          ],
+          "observation_key": "465f351da44b8ee9ed1798b54eff15eb5f1d81f7e86d67df2c19cf0088a1c0a1",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 1,
+          "record_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "sample_rows": [],
+          "scope": "mean",
+          "status": "open",
+          "suggestion": "检查数据口径、标准化和因子版本",
+          "trigger_reason": "factor mean z-score 3.7947 exceeds threshold 3.0000",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "warning",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 1,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.05,
+            "value": 2.075
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "duration_seconds": 0.0,
+          "escalated": false,
+          "escalation_count": 0,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.05,
+            "threshold": 2.3717082451262845,
+            "value": -0.925
+          },
+          "incident_consecutive_count": 1,
+          "incident_key": "a9452fe433dfb05f8595a21adf246168b79f87637d1eb36f29673a4492a93990",
+          "incident_occurrence_count": 1,
+          "last_seen_at": "2026-09-04T16:01:00Z",
+          "observation_count": 1,
+          "observation_id": "mean_drift",
+          "observation_ids": [
+            "mean_drift"
+          ],
+          "observation_key": "b85fe1e3b8584e1dad7717bc74f119c9c86b57b0d42f319e74e04e1daf410cc6",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 1,
+          "record_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "sample_rows": [],
+          "scope": "quantile:0.05",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.05 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "warning",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 1,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.25,
+            "value": 2.375
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "duration_seconds": 0.0,
+          "escalated": false,
+          "escalation_count": 0,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.25,
+            "threshold": 2.3717082451262845,
+            "value": -0.625
+          },
+          "incident_consecutive_count": 1,
+          "incident_key": "895c72e290b230c08b4601be7fd97c0aa2dd019134d0df238213d1b5cb6ff3d6",
+          "incident_occurrence_count": 1,
+          "last_seen_at": "2026-09-04T16:01:00Z",
+          "observation_count": 1,
+          "observation_id": "mean_drift",
+          "observation_ids": [
+            "mean_drift"
+          ],
+          "observation_key": "64a21e61fe47ead2f89417b093243a75e07969eaabebd84f54689f18d41dc629",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 1,
+          "record_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "sample_rows": [],
+          "scope": "quantile:0.25",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.25 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "warning",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 1,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.5,
+            "value": 3.0
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "duration_seconds": 0.0,
+          "escalated": false,
+          "escalation_count": 0,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.5,
+            "threshold": 2.3717082451262845,
+            "value": 0.0
+          },
+          "incident_consecutive_count": 1,
+          "incident_key": "875779c657bacb63fc593bb79f3bea5fdc8e6f963747d6062053db4999b47ddf",
+          "incident_occurrence_count": 1,
+          "last_seen_at": "2026-09-04T16:01:00Z",
+          "observation_count": 1,
+          "observation_id": "mean_drift",
+          "observation_ids": [
+            "mean_drift"
+          ],
+          "observation_key": "ac6d2c0a51cc962715efe5431ce9321788bc13bf32dca33bf911ca8c0561f9ec",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 1,
+          "record_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "sample_rows": [],
+          "scope": "quantile:0.5",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.5 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "warning",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 1,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.75,
+            "value": 3.625
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "duration_seconds": 0.0,
+          "escalated": false,
+          "escalation_count": 0,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.75,
+            "threshold": 2.3717082451262845,
+            "value": 0.625
+          },
+          "incident_consecutive_count": 1,
+          "incident_key": "7a76ffb104c6ddff221f2520311e1fd9465300bd05fc681bde0322643bc4ee8b",
+          "incident_occurrence_count": 1,
+          "last_seen_at": "2026-09-04T16:01:00Z",
+          "observation_count": 1,
+          "observation_id": "mean_drift",
+          "observation_ids": [
+            "mean_drift"
+          ],
+          "observation_key": "a9034c4177b0b9c9f7144876514f04f2d9c41877a312ebb2f2130f10d9b32768",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 1,
+          "record_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "sample_rows": [],
+          "scope": "quantile:0.75",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.75 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "warning",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 1,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.95,
+            "value": 3.925
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "duration_seconds": 0.0,
+          "escalated": false,
+          "escalation_count": 0,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.95,
+            "threshold": 2.3717082451262845,
+            "value": 0.9249999999999998
+          },
+          "incident_consecutive_count": 1,
+          "incident_key": "e95e332cb63614a115ea979cb2ab8ca727dbdf287fb1a302a2159549514abc81",
+          "incident_occurrence_count": 1,
+          "last_seen_at": "2026-09-04T16:01:00Z",
+          "observation_count": 1,
+          "observation_id": "mean_drift",
+          "observation_ids": [
+            "mean_drift"
+          ],
+          "observation_key": "e4983c20d4295067beba23223434d3338c7b7009ab9556de98f6dd832cd672b9",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 1,
+          "record_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "sample_rows": [],
+          "scope": "quantile:0.95",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.95 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        }
+      ],
+      "database_row_count": 1,
+      "evidence": {
+        "alert_level": "warning",
+        "anomaly_type": "distribution_shift",
+        "baseline": {
+          "mean": 0.0,
+          "std": 0.7905694150420949
+        },
+        "consecutive_count": 1,
+        "current": {
+          "mean": 3.0,
+          "z_score": 3.794733192202055
+        },
+        "kind": "alert",
+        "reason": "factor mean z-score 3.7947 exceeds threshold 3.0000"
+      },
+      "health_status": "unhealthy",
+      "json": "stages\\mean_drift\\report.json",
+      "label": "均值漂移",
+      "name": "mean_drift",
+      "parquet": "production\\数据库.parquet",
+      "query_count": 2,
+      "recoveries": [],
+      "recovery_count": 0,
+      "screen": 3
+    },
+    {
+      "alert_count": 6,
+      "alerts": [
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "distribution_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "mean": 3.0,
+            "z_score": 3.794733192202055
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "duration_seconds": 60.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "mean": 0.0,
+            "std": 0.7905694150420949
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "feba524805da0f9af7516e0d2cf58ebedc432e8aa1382c4c2997ef82caa224bd",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "6803719e6801be78037e4289ea287dd17627f77cf28d5ed6ba2cd605ba744c8a",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "sample_rows": [],
+          "scope": "mean",
+          "status": "open",
+          "suggestion": "检查数据口径、标准化和因子版本",
+          "trigger_reason": "factor mean z-score 3.7947 exceeds threshold 3.0000",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.05,
+            "value": 2.075
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "duration_seconds": 60.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.05,
+            "threshold": 2.3717082451262845,
+            "value": -0.925
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "a9452fe433dfb05f8595a21adf246168b79f87637d1eb36f29673a4492a93990",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "0976cff033de09bbebb800a1bba1b2b687320142d25bcd344624996a09998ede",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "sample_rows": [],
+          "scope": "quantile:0.05",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.05 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.25,
+            "value": 2.375
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "duration_seconds": 60.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.25,
+            "threshold": 2.3717082451262845,
+            "value": -0.625
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "895c72e290b230c08b4601be7fd97c0aa2dd019134d0df238213d1b5cb6ff3d6",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "8fec4243545a54705a557df9ad2a00b1fc36702cc2e638b3d296b15759dfa80a",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "sample_rows": [],
+          "scope": "quantile:0.25",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.25 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.5,
+            "value": 3.0
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "duration_seconds": 60.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.5,
+            "threshold": 2.3717082451262845,
+            "value": 0.0
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "875779c657bacb63fc593bb79f3bea5fdc8e6f963747d6062053db4999b47ddf",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "8a07b8d86a861973d675149d248fbdc7f90f418d3db2c8112f463dbb4ce5b2f5",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "sample_rows": [],
+          "scope": "quantile:0.5",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.5 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.75,
+            "value": 3.625
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "duration_seconds": 60.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.75,
+            "threshold": 2.3717082451262845,
+            "value": 0.625
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "7a76ffb104c6ddff221f2520311e1fd9465300bd05fc681bde0322643bc4ee8b",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "6a7362ca123da562eb73c3662a38103faaacdbb76d25e67553e371fb4b580f9f",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "sample_rows": [],
+          "scope": "quantile:0.75",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.75 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.95,
+            "value": 3.925
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "duration_seconds": 60.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.95,
+            "threshold": 2.3717082451262845,
+            "value": 0.9249999999999998
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "e95e332cb63614a115ea979cb2ab8ca727dbdf287fb1a302a2159549514abc81",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "84e216d8684191412d03b8d4b0b16622ce21002ab7eae828234490679c4d0ebd",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "sample_rows": [],
+          "scope": "quantile:0.95",
+          "status": "open",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.95 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        }
+      ],
+      "database_row_count": 1,
+      "evidence": {
+        "alert_level": "critical",
+        "anomaly_type": "distribution_shift",
+        "baseline": {
+          "mean": 0.0,
+          "std": 0.7905694150420949
+        },
+        "consecutive_count": 2,
+        "current": {
+          "mean": 3.0,
+          "z_score": 3.794733192202055
+        },
+        "kind": "alert",
+        "reason": "factor mean z-score 3.7947 exceeds threshold 3.0000"
+      },
+      "health_status": "unhealthy",
+      "json": "stages\\persistent_escalation\\report.json",
+      "label": "持续异常升级",
+      "name": "persistent_escalation",
+      "parquet": "production\\数据库.parquet",
+      "query_count": 3,
+      "recoveries": [],
+      "recovery_count": 0,
+      "screen": 4
+    },
+    {
+      "alert_count": 0,
+      "alerts": [],
+      "database_row_count": 1,
+      "evidence": {
+        "alert_level": "critical",
+        "anomaly_type": "distribution_shift",
+        "baseline": {
+          "mean": 0.0,
+          "std": 0.7905694150420949
+        },
+        "consecutive_count": 2,
+        "current": {
+          "mean": 3.0,
+          "z_score": 3.794733192202055
+        },
+        "kind": "recovery",
+        "reason": "factor mean z-score 3.7947 exceeds threshold 3.0000"
+      },
+      "health_status": "healthy",
+      "json": "stages\\recovery\\report.json",
+      "label": "恢复",
+      "name": "recovery",
+      "parquet": "production\\数据库.parquet",
+      "query_count": 4,
+      "recoveries": [
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "distribution_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "mean": 3.0,
+            "z_score": 3.794733192202055
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "mean": 0.0,
+            "std": 0.7905694150420949
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "feba524805da0f9af7516e0d2cf58ebedc432e8aa1382c4c2997ef82caa224bd",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "6803719e6801be78037e4289ea287dd17627f77cf28d5ed6ba2cd605ba744c8a",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "mean",
+          "status": "recovered",
+          "suggestion": "检查数据口径、标准化和因子版本",
+          "trigger_reason": "factor mean z-score 3.7947 exceeds threshold 3.0000",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.05,
+            "value": 2.075
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.05,
+            "threshold": 2.3717082451262845,
+            "value": -0.925
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "a9452fe433dfb05f8595a21adf246168b79f87637d1eb36f29673a4492a93990",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "0976cff033de09bbebb800a1bba1b2b687320142d25bcd344624996a09998ede",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.05",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.05 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.25,
+            "value": 2.375
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.25,
+            "threshold": 2.3717082451262845,
+            "value": -0.625
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "895c72e290b230c08b4601be7fd97c0aa2dd019134d0df238213d1b5cb6ff3d6",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "8fec4243545a54705a557df9ad2a00b1fc36702cc2e638b3d296b15759dfa80a",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.25",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.25 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.5,
+            "value": 3.0
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.5,
+            "threshold": 2.3717082451262845,
+            "value": 0.0
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "875779c657bacb63fc593bb79f3bea5fdc8e6f963747d6062053db4999b47ddf",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "8a07b8d86a861973d675149d248fbdc7f90f418d3db2c8112f463dbb4ce5b2f5",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.5",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.5 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.75,
+            "value": 3.625
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.75,
+            "threshold": 2.3717082451262845,
+            "value": 0.625
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "7a76ffb104c6ddff221f2520311e1fd9465300bd05fc681bde0322643bc4ee8b",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "6a7362ca123da562eb73c3662a38103faaacdbb76d25e67553e371fb4b580f9f",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.75",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.75 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.95,
+            "value": 3.925
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.95,
+            "threshold": 2.3717082451262845,
+            "value": 0.9249999999999998
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "e95e332cb63614a115ea979cb2ab8ca727dbdf287fb1a302a2159549514abc81",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "84e216d8684191412d03b8d4b0b16622ce21002ab7eae828234490679c4d0ebd",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.95",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.95 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        }
+      ],
+      "recovery_count": 6,
+      "screen": 5
+    },
+    {
+      "alert_count": 0,
+      "alerts": [],
+      "database_row_count": 1,
+      "evidence": {
+        "alert_level": "critical",
+        "anomaly_type": "distribution_shift",
+        "baseline": {
+          "mean": 0.0,
+          "std": 0.7905694150420949
+        },
+        "consecutive_count": 2,
+        "current": {
+          "mean": 3.0,
+          "z_score": 3.794733192202055
+        },
+        "kind": "recovery",
+        "reason": "factor mean z-score 3.7947 exceeds threshold 3.0000"
+      },
+      "health_status": "healthy",
+      "label": "BUILD upsert + 只读查询",
+      "name": "build_summary",
+      "parquet": "production\\数据库.parquet",
+      "query_count": 5,
+      "recoveries": [
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "distribution_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "mean": 3.0,
+            "z_score": 3.794733192202055
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "mean": 0.0,
+            "std": 0.7905694150420949
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "feba524805da0f9af7516e0d2cf58ebedc432e8aa1382c4c2997ef82caa224bd",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "6803719e6801be78037e4289ea287dd17627f77cf28d5ed6ba2cd605ba744c8a",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "b0aba0fe457e1d88e49fbfa3a27d1cb486fe55da8cc6e5d88432a5f888186790",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "mean",
+          "status": "recovered",
+          "suggestion": "检查数据口径、标准化和因子版本",
+          "trigger_reason": "factor mean z-score 3.7947 exceeds threshold 3.0000",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.05,
+            "value": 2.075
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.05,
+            "threshold": 2.3717082451262845,
+            "value": -0.925
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "a9452fe433dfb05f8595a21adf246168b79f87637d1eb36f29673a4492a93990",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "0976cff033de09bbebb800a1bba1b2b687320142d25bcd344624996a09998ede",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "dce6669a25fc4ba6e37c33f422412f4ae93fdce1dec550069e18f7ee45cd49c1",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.05",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.05 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.25,
+            "value": 2.375
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.25,
+            "threshold": 2.3717082451262845,
+            "value": -0.625
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "895c72e290b230c08b4601be7fd97c0aa2dd019134d0df238213d1b5cb6ff3d6",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "8fec4243545a54705a557df9ad2a00b1fc36702cc2e638b3d296b15759dfa80a",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "0c640649fadc88f5469e6138ec07bf3b1a698f143a7804acc53c88059bcb51a5",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.25",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.25 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.5,
+            "value": 3.0
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.5,
+            "threshold": 2.3717082451262845,
+            "value": 0.0
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "875779c657bacb63fc593bb79f3bea5fdc8e6f963747d6062053db4999b47ddf",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "8a07b8d86a861973d675149d248fbdc7f90f418d3db2c8112f463dbb4ce5b2f5",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "a91b2a24922467a6bc684c6c0ab539039d59bba52547fda7abfd07545345d3ac",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.5",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.5 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.75,
+            "value": 3.625
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.75,
+            "threshold": 2.3717082451262845,
+            "value": 0.625
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "7a76ffb104c6ddff221f2520311e1fd9465300bd05fc681bde0322643bc4ee8b",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "6a7362ca123da562eb73c3662a38103faaacdbb76d25e67553e371fb4b580f9f",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "6562016556c48c61a5e240f12f84d6b1c70ccd5c44e56bf4ca9f722940d3ceac",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.75",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.75 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        },
+        {
+          "affected_count": 1,
+          "alert_level": "critical",
+          "alpha_name": "acceptance_alpha",
+          "anomaly_type": "quantile_shift",
+          "consecutive_count": 2,
+          "current_value": {
+            "drift": 3.0,
+            "probability": 0.95,
+            "value": 3.925
+          },
+          "data_date": "2026-09-04",
+          "dedupe_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "duration_seconds": 120.0,
+          "escalated": true,
+          "escalated_at": "2026-09-04T16:02:00Z",
+          "escalation_count": 1,
+          "first_seen_at": "2026-09-04T16:01:00Z",
+          "historical_baseline": {
+            "probability": 0.95,
+            "threshold": 2.3717082451262845,
+            "value": 0.9249999999999998
+          },
+          "incident_consecutive_count": 2,
+          "incident_key": "e95e332cb63614a115ea979cb2ab8ca727dbdf287fb1a302a2159549514abc81",
+          "incident_occurrence_count": 2,
+          "last_seen_at": "2026-09-04T16:02:00Z",
+          "observation_count": 2,
+          "observation_id": "persistent_escalation",
+          "observation_ids": [
+            "mean_drift",
+            "persistent_escalation"
+          ],
+          "observation_key": "84e216d8684191412d03b8d4b0b16622ce21002ab7eae828234490679c4d0ebd",
+          "observation_scope": {
+            "alpha_name": "acceptance_alpha",
+            "data_date": "2026-09-04",
+            "version": "v1"
+          },
+          "occurrence_count": 2,
+          "record_key": "bcbd9175998905e957da15313613d03a1d635c6921f178b3b5754793c334c372",
+          "recovery_reason": "anomaly was not observed for the checked alpha/version/date",
+          "resolved_at": "2026-09-04T16:03:00Z",
+          "sample_rows": [],
+          "scope": "quantile:0.95",
+          "status": "recovered",
+          "suggestion": "检查因子截面分布和数据口径",
+          "trigger_reason": "factor quantile 0.95 drift 3.0000 exceeds threshold 2.3717",
+          "version": "v1"
+        }
+      ],
+      "recovery_count": 6,
+      "screen": 6
+    }
+  ],
+  "state": {
+    "final_health_status": "healthy",
+    "open_incident_count": 0,
+    "record_count": 6
+  },
+  "status": "passed",
+  "synthetic_input": "synthetic_input.json",
+  "upsert_proof": {
+    "distinct_key_count": 1,
+    "final_row_count": 1,
+    "same_database": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "input_sha256": "b0fc402899c8f6b863e0f07a10c38836a83f861956e832a3c6fc1acc666de0f0",
+  "declared_change": {
+    "parameter": "rsi_out",
+    "old_value": 45.0,
+    "new_value": 46.0
+  },
+  "replacement_line": "    params = dict(rsi_per=14, rsi_upper=65.0, rsi_lower=35.0, rsi_out=46.0,",
+  "hypothesis_template": "{old_value} → {new_value}。提高多头离场与空头离场所共用的中轴阈值，使多头在相对更强的位置兑现离场、空头离场条件更晚满足而持有更久，从而削减集中在单一反向大额亏损上的回吐，并减少在高位反复进出产生的成交与成本。"
+}

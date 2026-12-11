@@ -1,0 +1,11 @@
+﻿phase,margin_class,trades,target_exits,net_cny,mean_trade_cny,median_hold_sessions
+development,low,4,0,-8028.0,-2007.0,14.0
+development,high,14,2,-39417.0,-2815.5,11.0
+development,middle,6,0,-28405.0,-4734.166666666667,14.0
+validation,high,6,1,20467.0,3411.1666666666665,4.0
+validation,middle,7,1,-21523.0,-3074.714285714286,8.0
+validation,low,4,0,69277.0,17319.25,10.5
+validation,unavailable,1,0,-10819.0,-10819.0,17.0
+holdout,middle,11,4,26714.0,2428.5454545454545,12.0
+holdout,high,11,1,-43162.0,-3923.818181818182,9.0
+holdout,low,5,3,27163.0,5432.6,15.0

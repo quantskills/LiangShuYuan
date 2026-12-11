@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "research_status": "entity_unresolved",
+  "research_question": "Were any verified legal events found for Unknown Example Plc?",
+  "language": "en",
+  "as_of_date": "2026-06-30",
+  "period": {"start_date": "2025-07-01", "end_date": "2026-06-30"},
+  "entity": {
+    "legal_name": "Unknown Example Plc",
+    "tickers": [],
+    "jurisdiction": "Unknown",
+    "aliases": [],
+    "subsidiaries_in_scope": [],
+    "resolution_confidence": "low",
+    "source_ids": []
+  },
+  "coverage": {
+    "jurisdictions": ["United States", "China", "Hong Kong"],
+    "searched_source_ids": ["source-search-log"],
+    "search_log": [
+      {"route": "Synthetic issuer identity directory", "jurisdiction": "United States", "url": "https://example.invalid/issuer-directory", "checked_at": "2026-06-30", "status": "searched-no-match", "query_summary": "Unknown Example Plc and supplied aliases", "notes": "No unique listed issuer match."},
+      {"route": "Synthetic exchange symbol directory", "jurisdiction": "United States", "url": "https://example.invalid/symbol-directory", "checked_at": "2026-06-30", "status": "searched-no-match", "query_summary": "Ticker and legal name lookup", "notes": "No unique listed issuer match."}
+    ],
+    "limitations": ["The entity could not be tied to a verified listed issuer."],
+    "completeness_statement": "No verified event was found in the listed sources and period; this does not prove that no event exists."
+  },
+  "sources": [
+    {
+      "id": "source-search-log",
+      "tier": 1,
+      "source_type": "other",
+      "title": "Synthetic search coverage record",
+      "publisher": "PandaAI Test Fixture",
+      "url": "https://example.invalid/search-log",
+      "published_date": null,
+      "accessed_at": "2026-06-30",
+      "independence": "official-summary",
+      "verified": true
+    }
+  ],
+  "cases": [],
+  "unverified_claims": [],
+  "entity_summary": {
+    "case_count": 0,
+    "severity_counts": {"LOW": 0, "MEDIUM": 0, "HIGH": 0, "INSUFFICIENT_DATA": 0},
+    "highest_case_score": null,
+    "synthesis": "No verified event was found within the documented search coverage and period."
+  },
+  "disclaimer": "An empty result is coverage-bounded and is not proof that the entity has no legal matters."
+}

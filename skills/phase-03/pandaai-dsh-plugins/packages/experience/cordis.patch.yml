@@ -1,0 +1,3 @@
+- insert:
+    - id: pandaai-experience
+      name: '@panda-ai/dsh-experience'

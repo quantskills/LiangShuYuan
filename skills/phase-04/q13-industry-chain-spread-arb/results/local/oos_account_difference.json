@@ -1,0 +1,11 @@
+{
+  "sessions": 727,
+  "block_sessions": 20,
+  "draws": 5000,
+  "delta_cny": 48574.0,
+  "interval_cny": [
+    -5048.1624999999985,
+    110505.48749999997
+  ],
+  "delta_per_initial_equity_pct": 9.7148
+}

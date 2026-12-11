@@ -1,0 +1,34 @@
+{
+  "real_track": {
+    "method": "逐轮抽取数值答案，比较 B4 档 5 轮精修是否改变数值结论",
+    "task_checks": [
+      {
+        "file": "T1_B4_trace.json",
+        "rounds": 5,
+        "numeric_answer_stable_across_rounds": true,
+        "distinct_numeric_versions": 1
+      },
+      {
+        "file": "T2_B4_trace.json",
+        "rounds": 5,
+        "numeric_answer_stable_across_rounds": true,
+        "distinct_numeric_versions": 1
+      },
+      {
+        "file": "T3_B4_trace.json",
+        "rounds": 5,
+        "numeric_answer_stable_across_rounds": true,
+        "distinct_numeric_versions": 1
+      }
+    ],
+    "all_rounds_numerically_identical": true,
+    "finding": "真实轨 5 轮精修的数值答案逐轮完全一致，追加计算 0 次改变结论。这是「强模型(DeepSeek-V4-Pro)+判据明确的结构化任务，B0 即满分、追加计算无收益」的直接证据，属可靠负结果，不外推到弱模型或开放式任务。",
+    "is_real": true
+  },
+  "boundary": {
+    "core": "追加计算（best-of-n / 多轮精修）只能消除采样噪声，救不了模型对某类信号的系统性误判；当任务判据明确且模型足够强时，B0 即达上限，追加计算的边际收益为 0。",
+    "real_track_boundary": "本次真实轨模型强、任务结构化，B0 全对 → 追加计算无用武之地（可靠负结果）。",
+    "proxy_track_boundary": "代理轨困难档 p≈0.55 才呈现边际递减，说明『任务越难/模型越弱，最优预算越靠后』。",
+    "honest_note": "不虚构『追加计算改对真实错题』的案例；本评价集内强模型无误判可改，故如实记录 0 次改变。"
+  }
+}

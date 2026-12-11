@@ -1,0 +1,57 @@
+name: 规则建议
+description: 提议一条新的会计红旗规则，或修订现有规则口径
+title: "[规则] "
+labels: ["rule"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        新规则必须是**硬条件**，而不是评分项或加权分。请说明它在决策日如何重建。
+  - type: input
+    id: name
+    attributes:
+      label: 规则名称
+      description: 一句话说明它筛掉什么
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: 为什么它是红旗信号
+      description: 它对应哪一类财报质量问题？为什么普通波动不算？
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: 依赖字段与口径
+      description: 需要哪些 PandaData 字段？如何在 `as_of` 之前重建？缺失时返回什么？
+    validations:
+      required: true
+  - type: textarea
+    id: threshold
+    attributes:
+      label: 阈值与依据
+      description: 阈值是多少？依据是什么？该阈值将写入 config/rules.yaml。
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: 边界与反例
+      description: 哪些情况不应该被判红旗？金融业、亏损、重组等特殊情形如何处理？
+    validations:
+      required: true
+  - type: checkboxes
+    id: invariants
+    attributes:
+      label: 信条确认
+      options:
+        - label: 该规则可以做到时点正确（只使用决策日前已公告的年报）
+          required: true
+        - label: 缺失证据返回 null / insufficient_data，而不是填 0
+          required: true
+        - label: 阈值只写入 config/rules.yaml，不进入代码
+          required: true
+        - label: 我愿意补充对应的边界测试
+          required: false

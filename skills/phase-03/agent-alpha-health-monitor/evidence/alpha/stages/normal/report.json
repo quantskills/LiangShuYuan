@@ -1,0 +1,576 @@
+{
+  "alert_state": {
+    "incidents": {},
+    "records": {},
+    "schema_version": 2,
+    "updated_at": "2026-09-04T16:00:00Z"
+  },
+  "alerts": [],
+  "alpha_name": "acceptance_alpha",
+  "audit_log": [
+    {
+      "alpha_name": "acceptance_alpha",
+      "checked_at": "2026-09-04T16:00:00Z",
+      "config_fingerprint": "8765e83b5edb3baeb7a821e4200a19175838ad083c14e6da991bc616c5f8266e",
+      "event": "monitor_started",
+      "expected_data_date": "2026-09-04",
+      "input_row_count": 4,
+      "observation_id": "normal",
+      "version": "v1"
+    },
+    {
+      "active_alert_count": 0,
+      "aggregate_checks_skipped": false,
+      "candidate_alert_count": 0,
+      "checked_at": "2026-09-04T16:00:00Z",
+      "checks": [
+        "input_validation",
+        "timeliness",
+        "completeness",
+        "type",
+        "null",
+        "schema",
+        "duplicate",
+        "coverage",
+        "signal",
+        "distribution_mean",
+        "distribution_std",
+        "distribution_quantile",
+        "version"
+      ],
+      "event": "checks_completed",
+      "recovery_count": 0
+    }
+  ],
+  "batch_identity": {
+    "alpha_name": "acceptance_alpha",
+    "data_date": "2026-09-04",
+    "observed_alpha_names": [
+      "acceptance_alpha"
+    ],
+    "observed_data_dates": [
+      "2026-09-04"
+    ],
+    "observed_versions": [
+      "v1"
+    ],
+    "version": "v1"
+  },
+  "batch_status": "accepted_for_checks",
+  "checked_at": "2026-09-04T16:00:00Z",
+  "health_status": "healthy",
+  "metrics": {
+    "active_signal_count": 2,
+    "active_signal_coverage": 0.5,
+    "active_signals": [
+      "buy",
+      "sell"
+    ],
+    "age_days": 0,
+    "aggregate_checks_skipped": false,
+    "coverage": 1.0,
+    "covered_asset_count": 4,
+    "data_dates": [
+      "2026-09-04"
+    ],
+    "due_at": null,
+    "duplicate_key_count": 0,
+    "expected_asset_count": 4,
+    "expected_data_date": "2026-09-04",
+    "expected_schema_fields": [
+      "alpha_name",
+      "asset_id",
+      "data_date",
+      "factor_value",
+      "produced_at",
+      "signal",
+      "source_kind",
+      "version"
+    ],
+    "factor_mean": 0.0,
+    "factor_quantiles": {
+      "0.05": -0.925,
+      "0.25": -0.625,
+      "0.5": 0.0,
+      "0.75": 0.625,
+      "0.95": 0.9249999999999998
+    },
+    "factor_std": 0.7905694150420949,
+    "invalid_row_count": 0,
+    "latest_data_date": "2026-09-04",
+    "observation_id": "normal",
+    "overdue_seconds": null,
+    "raw_row_count": 4,
+    "row_count": 4,
+    "schema_fields": [
+      "alpha_name",
+      "asset_id",
+      "data_date",
+      "factor_value",
+      "produced_at",
+      "signal",
+      "source_kind",
+      "version"
+    ],
+    "signal_count": 4,
+    "signal_counts": {
+      "buy": 1,
+      "hold": 2,
+      "sell": 1
+    },
+    "signal_coverage": 0.5,
+    "signal_row_count": 4,
+    "unique_asset_count": 4,
+    "valid_row_count": 4,
+    "validation_issue_count": 0
+  },
+  "recoveries": [],
+  "schema_version": "2.0",
+  "trend_report": {
+    "active_alert_types": [],
+    "baseline": {
+      "active_signal_count": 2,
+      "active_signal_count_mean": 2,
+      "active_signal_count_median": 2,
+      "active_signals": [
+        "buy",
+        "sell"
+      ],
+      "alpha_name": "acceptance_alpha",
+      "daily": [
+        {
+          "active_signal_count": 2,
+          "data_date": "2026-09-01",
+          "quantiles": {
+            "0.05": -0.925,
+            "0.25": -0.625,
+            "0.5": 0.0,
+            "0.75": 0.625,
+            "0.95": 0.9249999999999998
+          },
+          "row_count": 4,
+          "unique_asset_count": 4
+        },
+        {
+          "active_signal_count": 2,
+          "data_date": "2026-09-02",
+          "quantiles": {
+            "0.05": -0.925,
+            "0.25": -0.625,
+            "0.5": 0.0,
+            "0.75": 0.625,
+            "0.95": 0.9249999999999998
+          },
+          "row_count": 4,
+          "unique_asset_count": 4
+        },
+        {
+          "active_signal_count": 2,
+          "data_date": "2026-09-03",
+          "quantiles": {
+            "0.05": -0.925,
+            "0.25": -0.625,
+            "0.5": 0.0,
+            "0.75": 0.625,
+            "0.95": 0.9249999999999998
+          },
+          "row_count": 4,
+          "unique_asset_count": 4
+        }
+      ],
+      "history_batch_count": 3,
+      "history_date_count": 3,
+      "history_dates": [
+        "2026-09-01",
+        "2026-09-02",
+        "2026-09-03"
+      ],
+      "history_total_rows": 12,
+      "max": 1.0,
+      "mean": 0.0,
+      "min": -1.0,
+      "pooled_quantiles": {
+        "0.05": -1.0,
+        "0.25": -0.625,
+        "0.5": 0.0,
+        "0.75": 0.625,
+        "0.95": 1.0
+      },
+      "quantiles": {
+        "0.05": -0.925,
+        "0.25": -0.625,
+        "0.5": 0.0,
+        "0.75": 0.625,
+        "0.95": 0.9249999999999998
+      },
+      "registered_at": "2026-09-12T11:30:55.422024Z",
+      "registered_version": "baseline-7c6aeca34d0f",
+      "registration_version": "baseline-7c6aeca34d0f",
+      "row_count": 4,
+      "row_count_mean": 4,
+      "row_count_median": 4,
+      "schema": {
+        "fields": [
+          "alpha_name",
+          "asset_id",
+          "data_date",
+          "factor_value",
+          "produced_at",
+          "signal",
+          "source_kind",
+          "version"
+        ],
+        "observed_types": {
+          "alpha_name": [
+            "str"
+          ],
+          "asset_id": [
+            "str"
+          ],
+          "data_date": [
+            "str"
+          ],
+          "factor_value": [
+            "float"
+          ],
+          "produced_at": [
+            "str"
+          ],
+          "signal": [
+            "str"
+          ],
+          "source_kind": [
+            "str"
+          ],
+          "version": [
+            "str"
+          ]
+        },
+        "optional_fields": [
+          "produced_at",
+          "source_kind"
+        ],
+        "required_fields": [
+          "alpha_name",
+          "asset_id",
+          "data_date",
+          "factor_value",
+          "signal",
+          "version"
+        ]
+      },
+      "schema_version": "1.0",
+      "signal_count": 4,
+      "signal_count_mean": 4,
+      "signal_count_median": 4,
+      "signal_counts": {
+        "buy": 3,
+        "hold": 6,
+        "sell": 3
+      },
+      "std": 0.7905694150420949,
+      "unique_asset_count": 4,
+      "unique_asset_count_mean": 4,
+      "unique_asset_count_median": 4,
+      "universe_size": 4,
+      "version": "v1"
+    },
+    "baseline_source": "registry",
+    "coverage": 1.0,
+    "current_mean": 0.0,
+    "current_quantiles": {
+      "0.05": -0.925,
+      "0.25": -0.625,
+      "0.5": 0.0,
+      "0.75": 0.625,
+      "0.95": 0.9249999999999998
+    },
+    "current_std": 0.7905694150420949,
+    "health_history": null,
+    "latest_data_date": "2026-09-04",
+    "registered_baseline": {
+      "alpha_name": "acceptance_alpha",
+      "baseline": {
+        "active_signal_count": 2,
+        "active_signal_count_mean": 2,
+        "active_signal_count_median": 2,
+        "active_signals": [
+          "buy",
+          "sell"
+        ],
+        "daily": [
+          {
+            "active_signal_count": 2,
+            "data_date": "2026-09-01",
+            "quantiles": {
+              "0.05": -0.925,
+              "0.25": -0.625,
+              "0.5": 0.0,
+              "0.75": 0.625,
+              "0.95": 0.9249999999999998
+            },
+            "row_count": 4,
+            "unique_asset_count": 4
+          },
+          {
+            "active_signal_count": 2,
+            "data_date": "2026-09-02",
+            "quantiles": {
+              "0.05": -0.925,
+              "0.25": -0.625,
+              "0.5": 0.0,
+              "0.75": 0.625,
+              "0.95": 0.9249999999999998
+            },
+            "row_count": 4,
+            "unique_asset_count": 4
+          },
+          {
+            "active_signal_count": 2,
+            "data_date": "2026-09-03",
+            "quantiles": {
+              "0.05": -0.925,
+              "0.25": -0.625,
+              "0.5": 0.0,
+              "0.75": 0.625,
+              "0.95": 0.9249999999999998
+            },
+            "row_count": 4,
+            "unique_asset_count": 4
+          }
+        ],
+        "history_batch_count": 3,
+        "history_date_count": 3,
+        "history_dates": [
+          "2026-09-01",
+          "2026-09-02",
+          "2026-09-03"
+        ],
+        "history_total_rows": 12,
+        "max": 1.0,
+        "mean": 0.0,
+        "min": -1.0,
+        "pooled_quantiles": {
+          "0.05": -1.0,
+          "0.25": -0.625,
+          "0.5": 0.0,
+          "0.75": 0.625,
+          "0.95": 1.0
+        },
+        "quantiles": {
+          "0.05": -0.925,
+          "0.25": -0.625,
+          "0.5": 0.0,
+          "0.75": 0.625,
+          "0.95": 0.9249999999999998
+        },
+        "row_count": 4,
+        "row_count_mean": 4,
+        "row_count_median": 4,
+        "signal_count": 4,
+        "signal_count_mean": 4,
+        "signal_count_median": 4,
+        "signal_counts": {
+          "buy": 3,
+          "hold": 6,
+          "sell": 3
+        },
+        "std": 0.7905694150420949,
+        "unique_asset_count": 4,
+        "unique_asset_count_mean": 4,
+        "unique_asset_count_median": 4,
+        "universe_size": 4
+      },
+      "data_range": {
+        "batch_count": 3,
+        "batches": [
+          {
+            "batch_index": 0,
+            "dates": [
+              "2026-09-01"
+            ],
+            "end": "2026-09-01",
+            "row_count": 4,
+            "start": "2026-09-01"
+          },
+          {
+            "batch_index": 1,
+            "dates": [
+              "2026-09-02"
+            ],
+            "end": "2026-09-02",
+            "row_count": 4,
+            "start": "2026-09-02"
+          },
+          {
+            "batch_index": 2,
+            "dates": [
+              "2026-09-03"
+            ],
+            "end": "2026-09-03",
+            "row_count": 4,
+            "start": "2026-09-03"
+          }
+        ],
+        "dates": [
+          "2026-09-01",
+          "2026-09-02",
+          "2026-09-03"
+        ],
+        "end": "2026-09-03",
+        "row_count": 12,
+        "start": "2026-09-01"
+      },
+      "metadata": {},
+      "registered_at": "2026-09-12T11:30:55.422024Z",
+      "registered_version": "baseline-7c6aeca34d0f",
+      "registration_version": "baseline-7c6aeca34d0f",
+      "schema": {
+        "fields": [
+          "alpha_name",
+          "asset_id",
+          "data_date",
+          "factor_value",
+          "produced_at",
+          "signal",
+          "source_kind",
+          "version"
+        ],
+        "observed_types": {
+          "alpha_name": [
+            "str"
+          ],
+          "asset_id": [
+            "str"
+          ],
+          "data_date": [
+            "str"
+          ],
+          "factor_value": [
+            "float"
+          ],
+          "produced_at": [
+            "str"
+          ],
+          "signal": [
+            "str"
+          ],
+          "source_kind": [
+            "str"
+          ],
+          "version": [
+            "str"
+          ]
+        },
+        "optional_fields": [
+          "produced_at",
+          "source_kind"
+        ],
+        "required_fields": [
+          "alpha_name",
+          "asset_id",
+          "data_date",
+          "factor_value",
+          "signal",
+          "version"
+        ]
+      },
+      "schema_version": "1.0",
+      "source": "caller-provided production result history",
+      "statistics": {
+        "active_signal_count": 2,
+        "active_signal_count_mean": 2,
+        "active_signal_count_median": 2,
+        "active_signals": [
+          "buy",
+          "sell"
+        ],
+        "daily": [
+          {
+            "active_signal_count": 2,
+            "data_date": "2026-09-01",
+            "quantiles": {
+              "0.05": -0.925,
+              "0.25": -0.625,
+              "0.5": 0.0,
+              "0.75": 0.625,
+              "0.95": 0.9249999999999998
+            },
+            "row_count": 4,
+            "unique_asset_count": 4
+          },
+          {
+            "active_signal_count": 2,
+            "data_date": "2026-09-02",
+            "quantiles": {
+              "0.05": -0.925,
+              "0.25": -0.625,
+              "0.5": 0.0,
+              "0.75": 0.625,
+              "0.95": 0.9249999999999998
+            },
+            "row_count": 4,
+            "unique_asset_count": 4
+          },
+          {
+            "active_signal_count": 2,
+            "data_date": "2026-09-03",
+            "quantiles": {
+              "0.05": -0.925,
+              "0.25": -0.625,
+              "0.5": 0.0,
+              "0.75": 0.625,
+              "0.95": 0.9249999999999998
+            },
+            "row_count": 4,
+            "unique_asset_count": 4
+          }
+        ],
+        "history_batch_count": 3,
+        "history_date_count": 3,
+        "history_dates": [
+          "2026-09-01",
+          "2026-09-02",
+          "2026-09-03"
+        ],
+        "history_total_rows": 12,
+        "max": 1.0,
+        "mean": 0.0,
+        "min": -1.0,
+        "pooled_quantiles": {
+          "0.05": -1.0,
+          "0.25": -0.625,
+          "0.5": 0.0,
+          "0.75": 0.625,
+          "0.95": 1.0
+        },
+        "quantiles": {
+          "0.05": -0.925,
+          "0.25": -0.625,
+          "0.5": 0.0,
+          "0.75": 0.625,
+          "0.95": 0.9249999999999998
+        },
+        "row_count": 4,
+        "row_count_mean": 4,
+        "row_count_median": 4,
+        "signal_count": 4,
+        "signal_count_mean": 4,
+        "signal_count_median": 4,
+        "signal_counts": {
+          "buy": 3,
+          "hold": 6,
+          "sell": 3
+        },
+        "std": 0.7905694150420949,
+        "unique_asset_count": 4,
+        "unique_asset_count_mean": 4,
+        "unique_asset_count_median": 4,
+        "universe_size": 4
+      },
+      "version": "v1"
+    },
+    "signal_coverage": 0.5
+  },
+  "version": "v1"
+}

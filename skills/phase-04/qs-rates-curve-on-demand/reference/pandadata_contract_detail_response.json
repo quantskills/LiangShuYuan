@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "method": "get_future_detail",
+  "sample_note": "2026-11-04 real saved example of a PandaData get_future_detail response. Public contract fields and the source timestamp only; gateway envelope and request id removed. This is NOT a guarantee of current or future months: refresh the spec and pass it with --contract-specs.",
+  "source_time": "2026-11-04T16:10:59.201000+08:00",
+  "timestamp": 1793779859201,
+  "params": {
+    "symbol": [
+      "TS2612.CFE",
+      "TF2612.CFE",
+      "T2612.CFE",
+      "TL2612.CFE",
+      "TS2611.CFE",
+      "TF2611.CFE",
+      "T2611.CFE",
+      "TL2611.CFE"
+    ],
+    "fields": [
+      "symbol",
+      "name",
+      "underlying_symbol",
+      "contract_multiplier",
+      "round_lot",
+      "maturity_date",
+      "start_delivery_date",
+      "end_delivery_date",
+      "listed_date",
+      "de_listed_date",
+      "is_trading",
+      "margin_rate",
+      "trading_code"
+    ]
+  },
+  "result": [
+    {
+      "contract_multiplier": 10000,
+      "de_listed_date": "2026-12-11",
+      "end_delivery_date": "2026-12-16",
+      "is_trading": 1,
+      "listed_date": "2026-03-16",
+      "margin_rate": 0.02,
+      "maturity_date": "2026-12-11",
+      "name": "长期国债2612",
+      "round_lot": 1,
+      "start_delivery_date": "2026-12-14",
+      "symbol": "T2612.CFE",
+      "trading_code": "T2612",
+      "underlying_symbol": "T"
+    },
+    {
+      "contract_multiplier": 10000,
+      "de_listed_date": "2026-12-11",
+      "end_delivery_date": "2026-12-16",
+      "is_trading": 1,
+      "listed_date": "2026-03-16",
+      "margin_rate": 0.012,
+      "maturity_date": "2026-12-11",
+      "name": "国债2612",
+      "round_lot": 1,
+      "start_delivery_date": "2026-12-14",
+      "symbol": "TF2612.CFE",
+      "trading_code": "TF2612",
+      "underlying_symbol": "TF"
+    },
+    {
+      "contract_multiplier": 10000,
+      "de_listed_date": "2026-12-11",
+      "end_delivery_date": "2026-12-16",
+      "is_trading": 1,
+      "listed_date": "2026-03-16",
+      "margin_rate": 0.034999999999999996,
+      "maturity_date": "2026-12-11",
+      "name": "30年期国债期货2612",
+      "round_lot": 1,
+      "start_delivery_date": "2026-12-14",
+      "symbol": "TL2612.CFE",
+      "trading_code": "TL2612",
+      "underlying_symbol": "TL"
+    },
+    {
+      "contract_multiplier": 20000,
+      "de_listed_date": "2026-12-11",
+      "end_delivery_date": "2026-12-16",
+      "is_trading": 1,
+      "listed_date": "2026-03-16",
+      "margin_rate": 0.005,
+      "maturity_date": "2026-12-11",
+      "name": "2年期国债期货2612",
+      "round_lot": 1,
+      "start_delivery_date": "2026-12-14",
+      "symbol": "TS2612.CFE",
+      "trading_code": "TS2612",
+      "underlying_symbol": "TS"
+    }
+  ]
+}

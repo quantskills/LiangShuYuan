@@ -1,0 +1,17 @@
+﻿phase,strategy,year,settled_trades,net_cny,cost_cny
+development,inventory_stats_lag_0d,2018,0,0.0,0.0
+development,inventory_stats_lag_0d,2019,1,6027.0,273.0
+development,inventory_stats_lag_0d,2020,1,-13366.0,296.0
+validation,inventory_stats_lag_0d,2021,6,-34540.0,1960.0
+validation,inventory_stats_lag_0d,2022,4,-8687.0,1207.0
+holdout,inventory_stats_lag_0d,2023,6,7002.0,1638.0
+holdout,inventory_stats_lag_0d,2024,5,-5127.0,1697.0
+holdout,inventory_stats_lag_0d,2025,6,24977.0,1743.0
+development,inventory_stats_lag_7d,2018,0,0.0,0.0
+development,inventory_stats_lag_7d,2019,2,-11669.0,569.0
+development,inventory_stats_lag_7d,2020,2,-11965.0,615.0
+validation,inventory_stats_lag_7d,2021,9,28215.0,2825.0
+validation,inventory_stats_lag_7d,2022,4,-8687.0,1207.0
+holdout,inventory_stats_lag_7d,2023,6,25239.0,1661.0
+holdout,inventory_stats_lag_7d,2024,4,9992.0,1378.0
+holdout,inventory_stats_lag_7d,2025,5,19226.0,1424.0

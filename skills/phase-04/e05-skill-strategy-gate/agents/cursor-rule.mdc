@@ -1,0 +1,6 @@
+---
+description: Use strategy-gate for pre-deployment strategy health checks (3-state gate on 6 defect types).
+alwaysApply: false
+---
+
+Read SKILL.md and references/api_guide.md, call gate() or run build.py, or read the production parquet.

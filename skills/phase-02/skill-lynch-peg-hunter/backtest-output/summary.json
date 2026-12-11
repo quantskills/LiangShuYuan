@@ -1,0 +1,38 @@
+{
+  "config": {
+    "start_date": "20240101",
+    "end_date": "20260716",
+    "market": "cn",
+    "exchange": "SH",
+    "top_n": 20,
+    "price_adjustment": "pre",
+    "price_field": "close",
+    "chunk_size": 800,
+    "max_universe": null,
+    "indicator": "",
+    "include_st": true,
+    "min_price": 0.01,
+    "output_dir": "backtest-output",
+    "refresh_cache": false,
+    "recommendation_mode": "a_share_neutral",
+    "fast_score": true,
+    "data_version": "lynch-peg-backtest-v1"
+  },
+  "metrics": {
+    "period_count": 31,
+    "total_return": 0.5651345772630088,
+    "annualized_return": 0.18935178879681702,
+    "annualized_volatility": 0.23239037158726883,
+    "sharpe_rf0": 0.8148004906722667,
+    "max_drawdown": -0.15522169674854802,
+    "win_rate": 0.6129032258064516,
+    "average_monthly_return": 0.01654844869913479,
+    "benchmark_total_return": 0.37427504444390314,
+    "excess_total_return": 0.19085953281910562
+  },
+  "warnings": [
+    "A股PE由get_factor.market_cap / get_fina_reports推导TTM净利润构造",
+    "A股文档无买卖建议一致预期接口；回测使用0覆盖的中性推荐占位，排序主要来自PEG、成长和财务质量"
+  ],
+  "generated_at": "2026-07-18T19:57:26"
+}

@@ -1,0 +1,5 @@
+# 运行时依赖（只有这四个，scipy 已移除）
+numpy>=1.24,<3
+pandas>=2.0,<4
+PyYAML>=6.0
+jsonschema>=4.0

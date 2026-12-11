@@ -1,0 +1,20 @@
+{
+  "name": "lhb-seat-classifier",
+  "version": "1.0.0",
+  "description": "龙虎榜席位性质识别(机构vs著名游资) + 策略回测 BUILD",
+  "author": "pandaAI-homework",
+  "tags": ["quant", "build", "dragon-tiger", "seat", "hotmoney", "strategy", "pandadata"],
+  "category": "build-signal-analysis",
+  "spec": {
+    "build_id": "LHBS",
+    "build_name": "lhb-seat-classifier",
+    "build_type": "result-type",
+    "data_source": "PandaData"
+  },
+  "scripts": {
+    "build": "开发产物/scripts/build.py",
+    "test": "开发产物/scripts/test.py",
+    "validate": "开发产物/scripts/validate_build.py",
+    "production": "开发产物/scripts/run_production.py"
+  }
+}

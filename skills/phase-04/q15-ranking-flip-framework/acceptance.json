@@ -1,0 +1,24 @@
+{
+  "framework_version": "1.0.0",
+  "test_count": 13,
+  "test_passed": true,
+  "examples": {
+    "flip": {
+      "classification": "flip",
+      "raw_rank_flips": 2,
+      "top_k_overlap": 2,
+      "config_sha256": "61208d3552cf6c09fc2af2fcd314a56af7dd4822a1fd441ceaa0087d1b2cab6d",
+      "daily_sha256": "f6aa40ff7717f7daaafc32d2b92a2e87736ba2777f15113a37bb5556af9ee931",
+      "decision_sha256": "17184bad0dd20c8ce6109309a7c7d8f091c0af8142f40c23bfec99cba277195c"
+    },
+    "stable": {
+      "classification": "stable",
+      "raw_rank_flips": 0,
+      "top_k_overlap": 2,
+      "config_sha256": "34a64ce7691e8e5d625e3b66450ac5878d335a5b1cb4ae23126bb04f0086d797",
+      "daily_sha256": "2ecabcf48c463e9ce94bec74b3cd1a81e0292f6569ed8cf011963fc32c070301",
+      "decision_sha256": "e77139ff6a3c2a9ede5195904ae69106536a60636d70948d426be5bf85f5a4c8"
+    }
+  },
+  "negative_test": "INCOMPARABLE: universe (rejected)"
+}

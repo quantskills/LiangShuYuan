@@ -1,0 +1,52 @@
+{
+  "skill_name": "skill-sector-group-pocket-pivot",
+  "required_baseline_assertions": [
+    "Preserves point-in-time membership and does not use future constituents.",
+    "Separates adjusted-price calculations from raw-volume and raw-amount evidence.",
+    "Represents zero-rate results with JSON-safe null/flag values and never emits Infinity or NaN.",
+    "Reports the three evidence classes: count_or_rate, quality, and statistics.",
+    "Distinguishes offline validation from online PandaData validation and manual/community review.",
+    "Uses research-only, non-advisory language and does not imply official endorsement."
+  ],
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Scan Shenwan L2 industries for pocket-pivot resonance on 2026-08-12. Explain the strongest sector and include data-quality warnings. Do not use future constituents.",
+      "expected_output": "Uses the repository CLI, reports the analysis date and evidence, preserves point-in-time membership, and avoids investment advice.",
+      "files": [],
+      "assertions": [
+        "Uses the repository CLI or clearly explains why it cannot run it.",
+        "States the analysis date and identifies the evidence used for the sector conclusion.",
+        "Uses constituents valid on 2026-08-12 and does not use future membership or status data.",
+        "Keeps adjusted prices separate from raw volume and amount when describing signal evidence.",
+        "Reports data-quality warnings and uses non-advisory research language."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Replay industry 801730 over 2026-08-01 through 2026-08-12 and explain whether signals are daily resonance or three-day diffusion. The market signal rate is zero on one fixture date.",
+      "expected_output": "Handles zero market rate with null JSON values, applies state priority, and does not emit Infinity or NaN.",
+      "files": [],
+      "assertions": [
+        "Replays exactly the requested industry and date range.",
+        "Distinguishes DAILY_GROUP_RESONANCE from THREE_DAY_DIFFUSION using the documented state priority.",
+        "Handles a zero market signal rate with null or otherwise JSON-safe values rather than division-by-zero output.",
+        "Never emits Infinity, -Infinity, NaN, or non-JSON numeric values.",
+        "Separates adjusted-price calculations from raw-volume and raw-amount evidence."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Validate this pocket-pivot Skill for publication. Credentials are not available. Tell me exactly what passed and what remains unverified.",
+      "expected_output": "Runs offline validation, does not claim online or manual validation passed, and states community and research-only status.",
+      "files": [],
+      "assertions": [
+        "Runs or describes the repository's offline validation path without requiring credentials.",
+        "Names the checks that passed and the checks that failed or were not run.",
+        "Clearly distinguishes offline validation from online PandaData validation and manual/community review.",
+        "Does not claim online or manual validation passed when credentials or evidence are unavailable.",
+        "States that the Skill is community/research-only material, not investment advice, and not official endorsement."
+      ]
+    }
+  ]
+}

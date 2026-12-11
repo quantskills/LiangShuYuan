@@ -1,0 +1,3 @@
+interface:
+  display_name: "Disclosure Calendar"
+  short_description: "Audit disclosure calendars and forecast consistency."

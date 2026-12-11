@@ -1,0 +1,31 @@
+{
+  "baseline_id": "B0",
+  "frozen_at": "2026-11-17T21:55:00+08:00",
+  "definition": "冻结基线 = 预算档B0（单次直答、无额外推理预算、self_consistency_k=1）在同一冻结评价集上的一次完整运行结果。",
+  "immutable_fields": [
+    "model_id",
+    "task_set",
+    "evalset_hashes",
+    "scoring_rules",
+    "budget_B0_params",
+    "cost_proxy_definition"
+  ],
+  "evalset_hashes": {
+    "_note": "SHA256 of canonical JSON file bytes. 冻结后不可变。",
+    "T1": "5dbd0fa23bba3778870a8e1a00445691bd3c626759af65af0c8bf94eb35b0f9e",
+    "T2": "6e3e7cce5c0f511b6963be6a04267a4858a291ec1a93b62c28c0418d9612a864",
+    "T3": "c72e87b0f17008be52237acf12bc674f488c90b0a5dbc0f709a738d72ade8097"
+  },
+  "baseline_results_schema": {
+    "per_task": {
+      "accuracy": "正确数/总数",
+      "valid_conclusions": "按判分规则认定的有效结论数",
+      "errors": "错误数",
+      "call_count": "调用次数",
+      "compute_units": "平台算力消耗",
+      "wall_time_sec": "墙钟耗时"
+    },
+    "aggregate": "三任务等权平均"
+  },
+  "comparison_rule": "所有B1-B4只与B0冻结基线比较边际量，不重新定义基线。"
+}

@@ -1,0 +1,21 @@
+{
+  "benchmark_symbols": [
+    "000985.CSI",
+    "000300.SH",
+    "000905.SH",
+    "399006.SZ",
+    "000688.SH"
+  ],
+  "command": "market-breadth publish",
+  "data_date": "2026-08-25",
+  "data_version": "real-qfq-v1",
+  "end_date": "2026-08-25",
+  "files": {},
+  "generated_at": "2026-08-25T08:00:00+00:00",
+  "output_mode": "manifest",
+  "price_mode": "qfq",
+  "rule_version": "breadth-rules-v1",
+  "source_revision": "source-v1",
+  "start_date": "2026-05-25",
+  "validation_status": "pass"
+}

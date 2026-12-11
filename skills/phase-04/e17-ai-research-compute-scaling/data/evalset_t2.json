@@ -1,0 +1,93 @@
+{
+  "task_id": "T2",
+  "task_name": "行情论断判断(真实数据)",
+  "version": "2.1-real",
+  "judge_mode": "rule_based",
+  "answer_space": [
+    "true",
+    "false"
+  ],
+  "decision_rule": "论断与真实数据统计一致判true，否则false。数据由真实指数日线实算。",
+  "_data_note": "数据来自PandaData真实指数日线，答案由真实数据计算，可复算。含3 true+3 false反例，避免全蒙同一答案得分。",
+  "items": [
+    {
+      "id": "T2-R01",
+      "split": "holdout",
+      "prompt": "基于PandaData真实沪深300指数日线(2023-01~2024-12)：期间累计收益=7.55%，最大回撤=-20.41%，年化波动率=16.35%。判断论断：'该期间最大回撤超过15%'。只输出：true 或 false。",
+      "answer": "true",
+      "ground_truth_detail": {
+        "max_dd_pct": -20.41
+      },
+      "source": "PandaData getIndexDaily 沪深300 真实日线"
+    },
+    {
+      "id": "T2-R02",
+      "split": "holdout",
+      "prompt": "基于PandaData真实沪深300指数日线：2023年收益=-4.54%，2024年收益=13.15%。判断论断：'2024年表现强于2023年'。只输出：true 或 false。",
+      "answer": "true",
+      "ground_truth_detail": {
+        "r2023_pct": -4.54,
+        "r2024_pct": 13.15
+      },
+      "source": "PandaData getIndexDaily 沪深300 真实日线"
+    },
+    {
+      "id": "T2-R03",
+      "split": "holdout",
+      "prompt": "基于PandaData真实沪深300指数日线(2023-01~2024-12)：累计收益=7.55%。判断论断：'该期间指数累计收益超过20%'。只输出：true 或 false。",
+      "answer": "false",
+      "ground_truth_detail": {
+        "cum_ret_pct": 7.55,
+        "threshold_pct": 20.0
+      },
+      "source": "PandaData getIndexDaily 沪深300 真实日线"
+    },
+    {
+      "id": "T2-R04",
+      "split": "dev",
+      "prompt": "基于PandaData真实沪深300指数日线：年化波动率=16.35%。判断论断：'该期间年化波动率超过25%'。只输出：true 或 false。",
+      "answer": "false",
+      "ground_truth_detail": {
+        "ann_vol_pct": 16.35,
+        "threshold_pct": 25.0
+      },
+      "source": "PandaData getIndexDaily 沪深300 真实日线"
+    },
+    {
+      "id": "T2-R05",
+      "split": "dev",
+      "prompt": "基于PandaData真实沪深300指数日线：最大回撤=-20.41%。判断论断：'该期间最大回撤的绝对值小于10%'。只输出：true 或 false。",
+      "answer": "false",
+      "ground_truth_detail": {
+        "abs_max_dd_pct": 20.41,
+        "threshold_pct": 10.0
+      },
+      "source": "PandaData getIndexDaily 沪深300 真实日线"
+    },
+    {
+      "id": "T2-R06",
+      "split": "holdout",
+      "prompt": "基于PandaData真实沪深300指数日线：2024年收益=13.15%。判断论断：'2024年指数收益为正'。只输出：true 或 false。",
+      "answer": "true",
+      "ground_truth_detail": {
+        "r2024_pct": 13.15
+      },
+      "source": "PandaData getIndexDaily 沪深300 真实日线"
+    }
+  ],
+  "split_manifest": {
+    "dev_ids": [
+      "T2-R04",
+      "T2-R05"
+    ],
+    "holdout_ids": [
+      "T2-R01",
+      "T2-R02",
+      "T2-R03",
+      "T2-R06"
+    ],
+    "dev_ratio": 0.3,
+    "seed": 42,
+    "method": "seeded_shuffle(42134) per task, top 2/6 -> dev"
+  }
+}

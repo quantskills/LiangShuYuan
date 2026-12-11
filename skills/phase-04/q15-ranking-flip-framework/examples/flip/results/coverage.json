@@ -1,0 +1,20 @@
+{
+  "policy": "strict_equal",
+  "common_periods": 6,
+  "union_periods": 6,
+  "overlap_ratio": 1.0,
+  "dropped_dates_by_slice": {
+    "A|old": [],
+    "A|new": [],
+    "A|execution_only": [],
+    "A|cost_only": [],
+    "B|old": [],
+    "B|new": [],
+    "B|execution_only": [],
+    "B|cost_only": [],
+    "C|old": [],
+    "C|new": [],
+    "C|execution_only": [],
+    "C|cost_only": []
+  }
+}

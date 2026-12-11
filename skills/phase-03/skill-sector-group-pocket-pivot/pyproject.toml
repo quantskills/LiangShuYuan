@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sector-group-pocket-pivot"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "jsonschema>=4.23",
+  "numpy>=1.26",
+  "panda-data>=0.0.14",
+  "pandas>=2.2",
+  "pyarrow>=16",
+  "pyyaml>=6.0",
+  "scipy>=1.13",
+]
+
+[project.optional-dependencies]
+dev = ["hypothesis>=6.110", "mypy>=1.11", "pytest>=8.3", "ruff>=0.6", "pandas-stubs>=2.2"]
+
+[project.scripts]
+sector-pocket-pivot = "sector_group_pocket_pivot.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sector-group-pocket-pivot/src/sector_group_pocket_pivot"]
+
+[tool.pytest.ini_options]
+testpaths = ["sector-group-pocket-pivot/tests"]
+markers = ["online: requires PandaData credentials and explicit opt-in"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+packages = ["sector_group_pocket_pivot"]
+mypy_path = "sector-group-pocket-pivot/src"

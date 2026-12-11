@@ -1,0 +1,48 @@
+{
+  "scope": "local code-only regression and local development replays; no EVO run",
+  "archived_wrong_proposal_sha256": "dd7f407c14d5d7ef55813208f507c3435760a96053d0ceff86b00892efda68c9",
+  "archived_candidate_sha256": "0a914daa699635748a4ec1b25bc98bb19a5fa669f15d9b99ff31db7489b0a9e7",
+  "original_error": "{old_value} → {new_value}。提高多头离场与空头离场所共用的中轴阈值，使多头在相对更强的位置兑现离场、空头离场条件更晚满足而持有更久，从而削减集中在单一反向大额亏损上的回吐，并减少在高位反复进出产生的成交与成本。",
+  "fault_detected": {
+    "role": "author",
+    "errors": [
+      "short.trigger_change: received 'narrower', source gives 'wider' (line 59)"
+    ],
+    "same_candidate_value": 46.0
+  },
+  "bad_draft_replays": 0,
+  "confirmed_logged_short_exits_earlier": 2,
+  "source_rule_evidence": {
+    "long": {
+      "comparison": ">",
+      "line": 55,
+      "source": "self.signal_add(bt.SIGNAL_LONGEXIT, -(rsi > self.p.rsi_out))",
+      "trigger_change": "narrower",
+      "witness": {
+        "rsi": 45.5,
+        "original": true,
+        "candidate": false
+      }
+    },
+    "short": {
+      "comparison": "<",
+      "line": 59,
+      "source": "self.signal_add(bt.SIGNAL_SHORTEXIT, rsi < self.p.rsi_out)",
+      "trigger_change": "wider",
+      "witness": {
+        "rsi": 45.5,
+        "original": false,
+        "candidate": true
+      }
+    }
+  },
+  "corrected_then_completed_rounds": 5,
+  "verified_feedback_rounds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "recovery_reruns": 0,
+  "formal_holdout_run": false
+}

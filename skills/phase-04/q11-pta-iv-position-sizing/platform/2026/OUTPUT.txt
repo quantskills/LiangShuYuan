@@ -1,0 +1,21 @@
+Raw receipts 23 | requested rows 255 of 255
+Missing rows []
+Started UTC: 2026-11-12T14:10:07.938860+00:00
+Data {'requested_window': ['20260101', '20261101'], 'trading_window': ['20260105', '20261030'], 'test_days': 198, 'iv_calibration': 1.0001230079832348, 'train_limits': {'count': 226, 'iv_low': 0.1377, 'iv_high': 0.16735, 'rv_high': 0.19168357547179637, 'variance_gap': 0.004695848595919467, 'term': 0.02}, 'official_files': 396, 'reconciled_expiries': {'TA2602.CZC': '20260113', 'TA2603.CZC': '20260211', 'TA2604.CZC': '20260311', 'TA2605.CZC': '20260413', 'TA2609.CZC': '20260812', 'TA2606.CZC': '20260513', 'TA2607.CZC': '20260611', 'TA2608.CZC': '20260713', 'TA2610.CZC': '20260911', 'TA2611.CZC': '20261013'}, 'panda_bars': 259, 'execution_bars': 204, 'blocked_dates': ['20260309', '20260312'], 'coverage': {'frozen_iv': 188, 'iv': 187, 'term': 144, 'vrp': 187, 'term_gate': 50, 'vrp_gate': 0}}
+futures FIXED net % (0/1/2/4): [8.224, 7.994, 7.764, 7.304] MDD 5.62368 lots 230 turnover 694.96
+futures HV net % (0/1/2/4): [4.7588, 4.6228, 4.4868, 4.2148] MDD 2.68265 lots 136 turnover 403.876
+futures IV net % (0/1/2/4): [3.8152, 3.6612, 3.5072, 3.1992] MDD 2.55175 lots 154 turnover 456.268
+futures IV_HV net % (0/1/2/4): [4.5978, 4.4618, 4.3258, 4.0538] MDD 2.34714 lots 136 turnover 405.581
+futures HV_2LOT net % (0/1/2/4): [4.3584, 4.2454, 4.1324, 3.9064] MDD 2.55668 lots 113 turnover 334.236
+futures IV_2LOT net % (0/1/2/4): [2.8018, 2.6708, 2.5398, 2.2778] MDD 2.63071 lots 131 turnover 389.313
+futures TERM net % (0/1/2/4): [3.2364, 3.0934, 2.9504, 2.6644] MDD 2.141 lots 143 turnover 425.614
+futures VRP net % (0/1/2/4): [2.8018, 2.6708, 2.5398, 2.2778] MDD 2.63071 lots 131 turnover 389.313
+futures TERM_VRP net % (0/1/2/4): [3.2364, 3.0934, 2.9504, 2.6644] MDD 2.141 lots 143 turnover 425.614
+options FOMC_LONG_HOLD net % (0/1/2/4): [3.219, 3.144, 3.069, 2.919] MDD 2.87231 lots 260 turnover 35.01
+options FOMC_LONG_STAGE net % (0/1/2/4): [3.43275, 3.36025, 3.28775, 3.14275] MDD 2.63564 lots 270 turnover 37.04875
+PTA_2026_OOS_OK | 198 dates | 9 futures arms | 2 FOMC arms | 2025 FOMC replay matched
+FOMC paired staged-minus-hold net: {'2026-01-28': 3837.5, '2026-03-18': -275.0, '2026-04-29': -2850.0, '2026-06-17': -2162.5, '2026-07-29': 3225.0, '2026-09-16': 0.0, '2026-10-28': 387.5}
+FOMC paired windows without exercise: 6 {'FOMC_LONG_HOLD': 19620.0, 'FOMC_LONG_STAGE': 23945.0}
+Exercise and futures exit: [{'arm': 'FOMC_LONG_HOLD', 'window': '2026-06-17', 'date': '20260713', 'kind': 'option_expiry', 'contract': 'TA2608.CZC', 'strike': '6600', 'quantity': '-10', 'price': '5774.0', 'previous_mark': '42825.0', 'value': '41300.0'}, {'arm': 'FOMC_LONG_HOLD', 'window': '2026-06-17', 'date': '20260714', 'kind': 'futures_exit', 'contract': 'TA2608.CZC', 'strike': '6600', 'quantity': '-10', 'price': '5870.0', 'previous_mark': '5774.0', 'value': '-4800.0'}, {'arm': 'FOMC_LONG_STAGE', 'window': '2026-06-17', 'date': '20260713', 'kind': 'option_expiry', 'contract': 'TA2608.CZC', 'strike': '6600', 'quantity': '-5', 'price': '5774.0', 'previous_mark': '21412.5', 'value': '20650.0'}, {'arm': 'FOMC_LONG_STAGE', 'window': '2026-06-17', 'date': '20260714', 'kind': 'futures_exit', 'contract': 'TA2608.CZC', 'strike': '6600', 'quantity': '-5', 'price': '5870.0', 'previous_mark': '5774.0', 'value': '-2400.0'}]
+FOMC same-strike IV up pre: 4 of 7 ; down post: 3 of 7
+PTA_2026_AUDIT_OK | 198 dates | 44 cost outcomes | 7 FOMC dates | 32 arm-date fills

@@ -1,0 +1,144 @@
+# ============================================================================
+# 真实数据研究配置
+#
+# 本工具**只接受真实数据**：没有 demo 模式，不会生成任何替代数据。
+# 下面带 null 的字段是故意留空的，填完之前校验会失败（这是预期行为）。
+#
+# 填完这些才能跑：
+#   1. market.exchange + 5 个 source（价格/标记价/资金费/费率档位/保证金档位）
+#   2. market.data_provenance（数据从哪来、何时取的）
+#   3. strategy.frozen_signals_path + signal_file_sha256
+#   4. account.* 按你的账户与交易所实际档位
+#   5. costs.* 按你的实际费率（单边、按名义额）
+#   6. experiment.* 三个窗口，严格递增不重叠
+#
+# 填完先自检数据：  python3 scripts/audit_data.py --config assets/config.research.yaml
+# 自检 PASS 再跑：   python3 scripts/run.py     --config assets/config.research.yaml
+# ============================================================================
+research:
+  title: "Fixed-signal distributionally robust Kelly sizing"
+  skill: "kelly-position-sizing"
+  mode: "real"                 # 只允许 real
+  seed: 2026
+  timezone: "UTC"
+  allow_test_fixture: false    # 仅测试夹具显式置 true；真实研究保持 false
+
+market:
+  exchange: null               # 必填，如 "binance-futures"
+  symbol: null                 # 必填，如 "BTCUSDT"
+  contract_type: "linear_perpetual"   # linear_perpetual | linear_futures | futures（仅线性）
+  price_source: null           # 必填：成交/盘口行情来源
+  mark_price_source: null      # 必填：标记价来源（强平判定依赖它）
+  funding_source: null         # 必填：资金费率与结算时刻
+  fee_schedule_source: null    # 必填：手续费档位
+  margin_tiers_source: null    # 必填：初始/维持保证金分档
+  exchange_filters_source: null
+  data_provenance:             # 必填：数据可追溯
+    vendor: null               # 如 "exchange-rest-api" / "vendor-name"
+    retrieved_at_utc: null     # 如 "2026-11-04T12:00:00Z"
+    instrument_id: null        # 如 "BTCUSDT-PERP"
+
+strategy:
+  frozen_signals_path: null    # 必填：相对项目根目录
+  strategy_version: null       # 必填
+  signal_file_sha256: null     # 必填：sha256sum 你的信号文件
+  exit_rules_path: null
+  overlapping_positions: null  # true 时必须声明聚合分配策略
+
+account:
+  initial_equity: null
+  currency: "USDT"
+  max_notional_leverage: null
+  max_initial_margin_fraction: null
+  margin_buffer_fraction: null
+  margin_mode: "cross"         # cross | isolated
+                               # h 相对账户权益定义时用 cross（账户级强平）
+  account_notional_cap: null   # 并发持仓聚合上限
+  mark_stress_pct: null
+
+costs:
+  fee_per_leg: null            # notional 填比例，contract 填账户币种/手/边
+  fee_basis: "notional"       # notional | contract
+  slippage_basis: "actual_fill"   # actual_fill 时 c_slip 必须为 0
+  funding_sign: "long_pays_positive"
+  funding_included_in_x: true
+  slippage_bps: null
+
+gate:
+  use_exchange_leverage_cap: true
+  use_initial_margin_cap: true
+  use_mark_price_stress: true
+  use_min_notional: true
+  allocation: "pro_rata"       # pro_rata | priority
+  external_risk_budget:
+    enabled: false             # 置 true 会把五法截成同一杠杆，见 math-model §D
+    per_trade_budget: null
+    stop_distance_default: null
+    cost_buffer_default: null
+    buffer_default: null
+
+models:
+  - "fixed_risk"
+  - "vol_target"
+  - "kelly"
+  - "fractional_kelly"
+  - "kl_robust_kelly"
+
+model_params:
+  volatility_target_annual: null
+  vol_return_basis: "time_weighted"
+  kelly_distribution: "binned"  # binned（K/FK/DRK 同分布，默认）| raw（仅诊断）
+  kelly_model_cap: null
+  ruin_cap:
+    kappa: null                # 必填，0<kappa<=1，如 0.5
+    x_stress: null             # 必填，必须<0，如 -0.15
+  fraction_kelly_candidates: [0.1, 0.25, 0.5, 0.75, 1.0]
+  fraction_kelly_selected: null
+  robust_kl_radius_candidates: [0.001, 0.002, 0.005, 0.01, 0.02]
+  robust_kl_radius_selected: null
+  robust_shrinkage_candidates: [0.25, 0.5, 0.75, 1.0]
+  robust_shrinkage_selected: null
+  kl_binning:
+    bins: 5
+    edges: []
+    smoothing: "add_alpha"
+    alpha: 1.0
+  min_train_trades: 30
+
+comparison:
+  exposure_matching:
+    enabled: true              # 等风险匹配，默认强制
+    reference_model: "kl_robust_kelly"
+    matched_models: ["fixed_risk", "vol_target", "kelly", "fractional_kelly"]
+    risk_measure: "sigma"
+    fit_on: "validation"
+  report_h_ratio_vs_k: true
+  report_gate_binding_rate: true
+  report_untouched_subset: true
+
+experiment:
+  training_window:
+    start: null
+    end: null
+  validation_window:
+    start: null
+    end: null
+  final_test_interval:
+    start: null
+    end: null
+  rolling_scheme: "frozen_training_snapshot"
+  embargo_hours: 24
+  purge_embargo_rule: "signal in training window and label_available_at + embargo <= training_end"
+  refit_every_trades: 1
+  select_hyperparams: true     # 验证期按候选选择 δ/γ；关闭则用 selected 值
+  stress_scenarios: []
+  bootstrap_blocks: 5
+  bootstrap_repetitions: 2000
+  parameter_bootstrap_repetitions: 40
+  confidence_level: 0.95
+
+outputs:
+  directory: "outputs/run"
+  require_data_audit: true
+  require_delta_sensitivity_curve: true
+  allow_live_orders: false

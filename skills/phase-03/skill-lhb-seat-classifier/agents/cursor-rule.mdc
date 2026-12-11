@@ -1,0 +1,6 @@
+---
+description: Use lhb-seat-classifier to identify dragon-tiger list seat nature (institution vs famous hot-money) and backtest seat-nature → future returns.
+alwaysApply: false
+---
+
+Read SKILL.md and references/api_guide.md, set credentials via env vars only, call run() or read parquet. Full-market cross-month pulls must be split by month.

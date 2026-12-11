@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "research_status": "no_verified_events",
+  "research_question": "Were any verified legal events found for Known Empty Example plc?",
+  "language": "en",
+  "as_of_date": "2026-06-30",
+  "period": {"start_date": "2025-07-01", "end_date": "2026-06-30"},
+  "entity": {
+    "legal_name": "Known Empty Example plc",
+    "tickers": [{"symbol": "KNE", "exchange": "Synthetic Exchange"}],
+    "jurisdiction": "United States",
+    "aliases": [],
+    "subsidiaries_in_scope": [],
+    "resolution_confidence": "high",
+    "source_ids": ["source-exchange-record"]
+  },
+  "coverage": {
+    "jurisdictions": ["United States"],
+    "searched_source_ids": ["source-exchange-record"],
+    "search_log": [
+      {"route": "Synthetic exchange identity record", "jurisdiction": "United States", "url": "https://example.invalid/known-empty-record", "checked_at": "2026-06-30", "status": "searched-match", "query_summary": "Issuer legal name and ticker", "notes": "Entity identity confirmed for an offline fixture."},
+      {"route": "Synthetic official legal-event database", "jurisdiction": "United States", "url": "https://example.invalid/legal-search", "checked_at": "2026-06-30", "status": "searched-no-match", "query_summary": "Issuer name, aliases and ticker for the stated period", "notes": "No verified event found in this synthetic route."}
+    ],
+    "limitations": ["This is a synthetic offline fixture; paid and login-only dockets were not accessed."],
+    "completeness_statement": "No verified event was found in the stated sources and period; this does not prove that no event exists."
+  },
+  "sources": [
+    {
+      "id": "source-exchange-record",
+      "tier": 1,
+      "source_type": "exchange-filing",
+      "title": "Synthetic listed-issuer identity and search record",
+      "publisher": "PandaAI Test Fixture Exchange",
+      "url": "https://example.invalid/known-empty-record",
+      "published_date": null,
+      "accessed_at": "2026-06-30",
+      "independence": "official-primary",
+      "verified": true
+    }
+  ],
+  "cases": [],
+  "unverified_claims": [],
+  "entity_summary": {
+    "case_count": 0,
+    "severity_counts": {"LOW": 0, "MEDIUM": 0, "HIGH": 0, "INSUFFICIENT_DATA": 0},
+    "highest_case_score": null,
+    "synthesis": "The entity is resolved, but no verified event was found within the documented period and search coverage."
+  },
+  "disclaimer": "Synthetic offline fixture. An empty result is coverage-bounded and is not proof that the entity has no legal matters."
+}

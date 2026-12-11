@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"/>
+<title>披露日历与预告一致性看板</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;background:#0b1220;color:#e8eefc;margin:24px}
+.card{background:#121a2b;border:1px solid #243152;border-radius:12px;padding:16px;margin:12px 0}
+.muted{color:#9fb0d0} table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border-bottom:1px solid #243152;padding:8px;text-align:left} th{color:#9fb0d0}
+.stat{display:flex;gap:12px;flex-wrap:wrap} .pill{background:#1a243b;border:1px solid #2b3b63;border-radius:999px;padding:8px 12px}
+.note{font-size:12px;color:#f59e0b;margin-top:8px}
+</style></head><body>
+<h1>披露日历 & 预告一致性</h1>
+<p class="muted">记录数 8090 · 股票数 5163 · 版本 disclosure-calendar-v2</p>
+<div class="card"><h2>披露状态</h2>
+<div class="stat"><div class="pill">准时披露：7190</div><div class="pill">延期披露：523</div><div class="pill">改期披露：362</div><div class="pill">日期缺失/未知：15</div></div>
+<p class="muted">内部码：{"on_time": 7190, "delayed": 523, "rescheduled": 362, "unknown": 15}</p>
+</div>
+<div class="card"><h2>预告一致性</h2>
+<div class="stat"><div class="pill">无预告且无快报：7677</div><div class="pill">仅有业绩预告：301</div><div class="pill">仅有业绩快报：109</div><div class="pill">实际落在预告区间：2</div><div class="pill">经营计划偏离：1</div></div>
+<p class="muted">内部码：{"no_forecast_no_performance": 7677, "forecast_only": 301, "performance_only": 109, "within_range": 2, "plan_deviation": 1}</p>
+<p class="note">口径：经营计划类预告标 plan_deviation/plan_within，不得与 earnings outside_range 混用。</p>
+</div>
+<div class="card"><h2>综合结论</h2>
+<div class="stat"><div class="pill">正常：7204</div><div class="pill">需关注：523</div><div class="pill">观察：363</div></div>
+</div>
+<div class="card"><h2>需关注样本（延期 / 预告偏离）</h2>
+<table><thead><tr><th>代码</th><th>简称</th><th>报告期</th><th>披露状态</th><th>预告类型</th><th>一致性</th><th>综合</th></tr></thead>
+<tbody><tr><td>688658.SH</td><td>悦康药业</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>002629.SZ</td><td>仁智股份</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688045.SH</td><td>必易微</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600165.SH</td><td>*ST宁科</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>300353.SZ</td><td>东土科技</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600084.SH</td><td>中信尼雅</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>000815.SZ</td><td>美利云</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688373.SH</td><td>盟科药业</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>300268.SZ</td><td>ST佳沃</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688655.SH</td><td>迅捷兴</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600725.SH</td><td>云维股份</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688584.SH</td><td>上海合晶</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>300506.SZ</td><td>*ST名家</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>302132.SZ</td><td>中航成飞</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>001914.SZ</td><td>招商积余</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>002179.SZ</td><td>中航光电</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>002355.SZ</td><td>兴民智通</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>002600.SZ</td><td>领益智造</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600038.SH</td><td>中直股份</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600316.SH</td><td>洪都航空</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600356.SH</td><td>恒丰纸业</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600372.SH</td><td>中航机载</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>600765.SH</td><td>中航重机</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688297.SH</td><td>中无人机</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688586.SH</td><td>江航装备</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688657.SH</td><td>浩辰软件</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>000609.SZ</td><td>*ST中迪</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688682.SH</td><td>霍莱沃</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>688252.SH</td><td>天德钰</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr><tr><td>000608.SZ</td><td>阳光股份</td><td>20241231</td><td>延期披露</td><td>—</td><td>无预告且无快报</td><td>需关注</td></tr></tbody></table>
+</div>
+<div class="card"><h2>经营计划偏离观察（watch，非 attention）</h2>
+<table><thead><tr><th>代码</th><th>简称</th><th>报告期</th><th>披露状态</th><th>预告类型</th><th>一致性</th><th>综合</th></tr></thead>
+<tbody><tr><td>000596.SZ</td><td>古井贡酒</td><td>20241231</td><td>准时披露</td><td>经营计划</td><td>经营计划偏离</td><td>观察</td></tr></tbody></table>
+</div>
+</body></html>

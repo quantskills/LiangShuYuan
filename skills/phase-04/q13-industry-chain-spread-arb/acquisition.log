@@ -1,0 +1,19 @@
+D:\Anaconda3\envs\quantworld\python.exe
+get_future_daily → quotes_2017.parquet: 2187 records
+get_future_daily → quotes_2018.parquet: 2187 records
+get_future_daily → quotes_2019.parquet: 2196 records
+get_future_daily → quotes_2020.parquet: 2187 records
+get_future_daily → quotes_2021.parquet: 2187 records
+get_future_daily → quotes_2022.parquet: 2178 records
+get_future_daily → quotes_2023.parquet: 2178 records
+get_future_daily → quotes_2024.parquet: 2178 records
+get_future_daily → quotes_2025.parquet: 2187 records
+get_future_inventory → inventory_20170101_20201231.parquet: 313 records
+get_future_warehouse_receipt → warehouse_20170101_20201231.parquet: 1866 records
+get_future_spot_profit → spot_profit_20170101_20201231.parquet: 0 records
+get_future_inventory → inventory_20210101_20221231.parquet: 204 records
+get_future_warehouse_receipt → warehouse_20210101_20221231.parquet: 959 records
+get_future_spot_profit → spot_profit_20210101_20221231.parquet: 0 records
+get_future_inventory → inventory_20230101_20251231.parquet: 303 records
+get_future_warehouse_receipt → warehouse_20230101_20251231.parquet: 1433 records
+get_future_spot_profit → spot_profit_20230101_20251231.parquet: 0 records

@@ -1,0 +1,49 @@
+# QuantSkills project manifest — skill-failure-memory
+metadata:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-failure-memory
+  project_type: skill
+  collection: research-efficiency
+  license: MIT
+  status: community-project
+  maintainer: pandaAI-homework
+
+name: 失败研究记忆 (Failure Research Memory)
+summary: >-
+  记录失败假设、条件与证据，建立可检索的失败记忆库；在固定任务/预算下对照「有记忆 vs
+  无记忆」的重复率、耗费与新有效发现，并测试误拒有价值变体。核心引擎 memory.py 纯函数
+  零外部数据依赖，固定随机种子 100% 可复现，用条件感知检索避免把局部失败永久泛化。
+
+declaration: SKILL.md
+detailed_skill: 开发产物/SKILL.md
+readme:
+  zh: README.md
+  en: README.en.md
+
+data_source: 内置版本化假设空间（合成但可复现，seed=42，100 条策略/因子假设，含条件性失败变体），或用户自带的版本化研究记录
+dependencies: [pandas, pyarrow]
+
+entrypoints:
+  cli: python 开发产物/scripts/build.py
+  run: 开发产物/scripts/build.py:run
+  engine: 开发产物/scripts/memory.py:run_experiment
+  rejection_test: 开发产物/scripts/memory.py:test_variant_rejection
+  validate_space: 开发产物/scripts/datasource.py:validate_space
+  test: python 开发产物/scripts/test.py
+  validate_build: python 开发产物/scripts/validate_build.py
+
+runtimes:
+  claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
+  codex:       { declaration: SKILL.md, invoke: cli }
+  cursor:      { declaration: SKILL.md, invoke: cli }
+
+known_limitations:
+  - 对照实验基于合成假设空间（100 条，seed=42），结论为「记忆机制在可复现抽象任务上的收益」，非真实因子库实证
+  - 对照实验已对「趋势市/震荡市/熊市/全市场」四条件做定量扫描（重复率均降 0、发现增量均正）；未引入更多 regime 类型（如牛熊切换、流动性分化）
+  - 「耗费」以「尝试次数」为代理，未折算真实算力/token/时间成本
+  - 误拒测试仅覆盖「震荡市失败→趋势市有效」单一方向，未穷举所有 regime 组合
+
+disclaimer: >-
+  Community Project，未经 QuantSkills 官方审核/认证/背书。仅供量化研究方法与教育示例，
+  不构成投资建议。实验结论为合成假设空间上的机制验证，非对真实市场/因子的收益承诺。

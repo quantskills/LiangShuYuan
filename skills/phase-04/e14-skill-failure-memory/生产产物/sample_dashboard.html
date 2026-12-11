@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>失败研究记忆 · 对照实验看板</title>
+<style>
+  body { font-family: -apple-system, "Microsoft YaHei", sans-serif; background:#f5f6fa; color:#222; margin:0; padding:32px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:#666; font-size:13px; margin-bottom:24px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .card { background:#fff; border-radius:12px; padding:20px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .card.warn { border-left:4px solid #e74c3c; }
+  .card.ok { border-left:4px solid #27ae60; }
+  .k { color:#888; font-size:13px; }
+  .v { font-size:34px; font-weight:700; margin:6px 0; }
+  .s { color:#999; font-size:12px; }
+  table { border-collapse:collapse; width:100%%; margin-top:24px; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  th,td { padding:10px 14px; text-align:left; font-size:13px; border-bottom:1px solid #eee; }
+  th { background:#fafafa; color:#555; }
+  .foot { margin-top:24px; color:#999; font-size:12px; }
+</style>
+</head>
+<body>
+  <h1>失败研究记忆 · 对照实验看板</h1>
+  <div class="sub">条件=趋势市 ｜ 预算=40 次 ｜ 假设空间=100 条 ｜ 50 轮取平均 ｜ 数据版本 failure-memory-v1</div>
+  <div class="grid">
+    <div class="card warn">
+      <div class="k">无记忆·重复率</div>
+      <div class="v">15.2%</div>
+      <div class="s">50 轮平均</div>
+    </div>
+    <div class="card ok">
+      <div class="k">有记忆·重复率</div>
+      <div class="v">0.0%</div>
+      <div class="s">降为 0，踩坑清零</div>
+    </div>
+    <div class="card">
+      <div class="k">重复率降幅</div>
+      <div class="v">100.0%</div>
+      <div class="s">绝对降 15.2%</div>
+    </div>
+    <div class="card ok">
+      <div class="k">新有效发现·有记忆</div>
+      <div class="v">7.74</div>
+      <div class="s">无记忆仅 6.0</div>
+    </div>
+    <div class="card">
+      <div class="k">发现增量</div>
+      <div class="v">+1.74</div>
+      <div class="s">同等预算，多找出的有效假设</div>
+    </div>
+    <div class="card warn">
+      <div class="k">误拒有价值变体</div>
+      <div class="v">误拒</div>
+      <div class="s">条件感知记忆不误杀</div>
+    </div>
+    </div>
+  
+  <h2 style="font-size:16px;margin:24px 0 8px;">多条件稳健性（同一空间/预算，换市场条件重跑）</h2>
+  <table>
+    <thead><tr><th>市场条件</th><th>无记忆重复率</th><th>有记忆重复率</th><th>无记忆发现</th><th>有记忆发现</th><th>发现增量</th></tr></thead>
+    <tbody><tr><td>趋势市</td><td>15.25%</td><td>0.00%</td><td>6.0</td><td>7.74</td><td>+1.74</td></tr><tr><td>震荡市</td><td>15.20%</td><td>0.00%</td><td>6.82</td><td>8.3</td><td>+1.48</td></tr><tr><td>熊市</td><td>14.50%</td><td>0.00%</td><td>6.8</td><td>8.26</td><td>+1.46</td></tr><tr><td>全市场</td><td>15.10%</td><td>0.00%</td><td>6.82</td><td>8.38</td><td>+1.56</td></tr></tbody>
+  </table>
+
+  <h2 style="font-size:16px;margin:24px 0 8px;">逐轮明细（前 20 行）</h2>
+  <table>
+    <thead><tr><th>condition</th><th>round</th><th>memory</th><th>duplicate_rate</th><th>discoveries</th><th>rejected_valid_variants</th></tr></thead>
+    <tbody><tr><td>趋势市</td><td>0</td><td>无记忆</td><td>20.0%</td><td>6</td><td>0</td></tr><tr><td>趋势市</td><td>0</td><td>有记忆</td><td>0.0%</td><td>6</td><td>0</td></tr><tr><td>趋势市</td><td>1</td><td>无记忆</td><td>15.0%</td><td>8</td><td>0</td></tr><tr><td>趋势市</td><td>1</td><td>有记忆</td><td>0.0%</td><td>6</td><td>0</td></tr><tr><td>趋势市</td><td>2</td><td>无记忆</td><td>12.5%</td><td>10</td><td>0</td></tr><tr><td>趋势市</td><td>2</td><td>有记忆</td><td>0.0%</td><td>7</td><td>0</td></tr><tr><td>趋势市</td><td>3</td><td>无记忆</td><td>22.5%</td><td>6</td><td>0</td></tr><tr><td>趋势市</td><td>3</td><td>有记忆</td><td>0.0%</td><td>10</td><td>0</td></tr><tr><td>趋势市</td><td>4</td><td>无记忆</td><td>22.5%</td><td>5</td><td>0</td></tr><tr><td>趋势市</td><td>4</td><td>有记忆</td><td>0.0%</td><td>6</td><td>0</td></tr><tr><td>趋势市</td><td>5</td><td>无记忆</td><td>20.0%</td><td>9</td><td>0</td></tr><tr><td>趋势市</td><td>5</td><td>有记忆</td><td>0.0%</td><td>8</td><td>0</td></tr><tr><td>趋势市</td><td>6</td><td>无记忆</td><td>22.5%</td><td>5</td><td>0</td></tr><tr><td>趋势市</td><td>6</td><td>有记忆</td><td>0.0%</td><td>4</td><td>0</td></tr><tr><td>趋势市</td><td>7</td><td>无记忆</td><td>17.5%</td><td>7</td><td>0</td></tr><tr><td>趋势市</td><td>7</td><td>有记忆</td><td>0.0%</td><td>7</td><td>0</td></tr><tr><td>趋势市</td><td>8</td><td>无记忆</td><td>15.0%</td><td>7</td><td>0</td></tr><tr><td>趋势市</td><td>8</td><td>有记忆</td><td>0.0%</td><td>8</td><td>0</td></tr><tr><td>趋势市</td><td>9</td><td>无记忆</td><td>15.0%</td><td>4</td><td>0</td></tr><tr><td>趋势市</td><td>9</td><td>有记忆</td><td>0.0%</td><td>7</td><td>0</td></tr></tbody>
+  </table>
+  <div class="foot">结论：有记忆显著减少重复试错、同等预算下发现更多有效假设。误拒测试——条件感知记忆正确保留 H001；全局拉黑误拒 H001 —— 证明记录失败条件（而非一刀切拉黑）是避免误杀有价值变体的关键。</div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+交付完成：stage_count=6；baseline=registered，normal=healthy，mean_drift=unhealthy，persistent_escalation=unhealthy，recovery=healthy，build_summary=healthy
+告警证明：warning/1→critical/2→恢复6条
+同库BUILD：最终1行，query_count=5，断言全部通过
+状态文件：C:\Temp\roland-alpha-split-14h3heq3\result\delivery.json

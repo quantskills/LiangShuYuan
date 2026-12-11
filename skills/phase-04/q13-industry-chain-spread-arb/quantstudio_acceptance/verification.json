@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "session_id": "session-84252574-eb25-45df-8f41-8f5e9a1bae20",
+  "command_id": "cmd-463b07a2-1",
+  "exit_code": 0,
+  "frozen_input_files": 30,
+  "manifest_sha256": "31b6fd60b42a8738c934250c6823c1b9828d9c468c1dc2345022f503070e0f29",
+  "session_log_sha256": "944d4c602508a5df4282cee68a1e4dd63acce261fb3960422f394b73e13fcb32",
+  "output_count": 18,
+  "output_matches": 18,
+  "run_json_fields": [
+    {
+      "field": "study",
+      "match": true
+    },
+    {
+      "field": "interpreter",
+      "match": true
+    },
+    {
+      "field": "versions",
+      "match": true
+    },
+    {
+      "field": "holdout",
+      "match": true
+    },
+    {
+      "field": "audit",
+      "match": true
+    },
+    {
+      "field": "input_manifest_sha256",
+      "match": true
+    }
+  ],
+  "platform_started_at": "2026-11-18T19:10:34+08:00",
+  "platform_completed_at": "2026-11-18T19:10:42+08:00",
+  "compared_at": "2026-11-18T19:10:58.3365616+08:00"
+}

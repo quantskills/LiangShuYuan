@@ -1,0 +1,11 @@
+name: skill-failure-memory
+description: 失败研究记忆 — 记录失败假设/条件/证据，对照有无记忆的重复率/耗费/新发现，测试误拒有价值变体
+tools:
+  - python
+  - pandas
+  - pyarrow
+entrypoint: 开发产物/scripts/build.py
+commands:
+  run: python 开发产物/scripts/build.py
+  test: python 开发产物/scripts/test.py
+  validate: python 开发产物/scripts/validate_build.py

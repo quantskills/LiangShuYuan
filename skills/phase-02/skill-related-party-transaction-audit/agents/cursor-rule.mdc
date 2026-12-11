@@ -1,0 +1,6 @@
+---
+description: Use related-party-transaction-audit for A-share related-party contract risk scanning.
+alwaysApply: false
+---
+
+Read SKILL.md and api_guide.md. Set credentials. Call run() or read parquet. Do not invent interfaces.

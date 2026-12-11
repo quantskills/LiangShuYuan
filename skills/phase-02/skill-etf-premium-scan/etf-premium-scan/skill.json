@@ -1,0 +1,23 @@
+{
+  "name": "etf-premium-scan",
+  "version": "1.0.0",
+  "description": "ETF 折溢价与可套利性横截面扫描开发 skill：覆盖申赎清单、成分券、自算 IOPV、现金替代/停牌风险、冲击成本和历史 z-score 阈值。",
+  "asset_type": "fund_etf",
+  "tags": ["quant", "etf", "premium-discount", "development"],
+  "data_source": "PandaAI data (panda_data)",
+  "scripts": {
+    "probe_schema": "scripts/probe_schema.py",
+    "scan": "scripts/scan.py",
+    "validate": "scripts/validate.py",
+    "validate_light_package": "scripts/validate_light_package.py",
+    "backtest": "scripts/backtest.py",
+    "export_production": "scripts/export_production.py",
+    "harden_scan_output": "scripts/harden_scan_output.py",
+    "run_recent": "scripts/run_recent.py"
+  },
+  "references": [
+    "references/data_guide.md",
+    "references/formulas.md"
+  ],
+  "production_skill": "etf-premium-scan-production"
+}

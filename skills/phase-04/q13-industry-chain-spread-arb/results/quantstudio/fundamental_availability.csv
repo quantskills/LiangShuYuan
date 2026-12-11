@@ -1,0 +1,16 @@
+﻿file,product,rows,first,last,fields
+inventory_20170101_20201231.parquet,M,117,2018-09-03,2020-12-28,"underlying_symbol,date,inventory_qty"
+inventory_20170101_20201231.parquet,Y,196,2017-01-04,2020-12-28,"underlying_symbol,date,inventory_qty"
+inventory_20210101_20221231.parquet,M,103,2021-01-04,2022-12-30,"underlying_symbol,date,inventory_qty"
+inventory_20210101_20221231.parquet,Y,101,2021-01-04,2022-12-30,"underlying_symbol,date,inventory_qty"
+inventory_20230101_20251231.parquet,M,151,2023-01-06,2025-12-26,"underlying_symbol,date,inventory_qty"
+inventory_20230101_20251231.parquet,Y,152,2023-01-06,2025-12-26,"underlying_symbol,date,inventory_qty"
+spot_profit_20170101_20201231.parquet,,0,,,
+spot_profit_20210101_20221231.parquet,,0,,,
+spot_profit_20230101_20251231.parquet,,0,,,
+warehouse_20170101_20201231.parquet,M,919,2017-01-03,2020-12-31,"underlying_symbol,date,wr_change,wr_lot_change,wr_lot_quantity,wr_quantity"
+warehouse_20170101_20201231.parquet,Y,947,2017-01-03,2020-12-31,"underlying_symbol,date,wr_change,wr_lot_change,wr_lot_quantity,wr_quantity"
+warehouse_20210101_20221231.parquet,M,481,2021-01-04,2022-12-30,"underlying_symbol,date,wr_change,wr_lot_change,wr_lot_quantity,wr_quantity"
+warehouse_20210101_20221231.parquet,Y,478,2021-01-04,2022-12-30,"underlying_symbol,date,wr_change,wr_lot_change,wr_lot_quantity,wr_quantity"
+warehouse_20230101_20251231.parquet,M,721,2023-01-03,2025-12-31,"underlying_symbol,date,wr_change,wr_lot_change,wr_lot_quantity,wr_quantity"
+warehouse_20230101_20251231.parquet,Y,712,2023-01-03,2025-12-31,"underlying_symbol,date,wr_change,wr_lot_change,wr_lot_quantity,wr_quantity"

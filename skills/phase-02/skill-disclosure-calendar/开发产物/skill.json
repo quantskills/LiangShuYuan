@@ -1,0 +1,18 @@
+{
+  "name": "disclosure-calendar",
+  "version": "1.0.0",
+  "description": "A-share disclosure calendar and forecast consistency audit BUILD",
+  "author": "pandaAI-homework",
+  "tags": ["quant", "build", "disclosure", "forecast", "pandadata"],
+  "category": "build-monitoring",
+  "spec": {
+    "build_id": "DISC",
+    "build_name": "disclosure-calendar",
+    "build_type": "result-type",
+    "data_source": "PandaData"
+  },
+  "scripts": {
+    "build": "开发产物/scripts/build.py",
+    "test": "开发产物/scripts/test.py"
+  }
+}

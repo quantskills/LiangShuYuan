@@ -1,0 +1,20 @@
+{
+  "name": "announcement-scoring",
+  "version": "1.1.0",
+  "description": "A-share announcement bullish/bearish scoring BUILD (rule + LLM)",
+  "author": "pandaAI-homework",
+  "tags": ["quant", "announcement", "sentiment", "scoring", "llm", "build"],
+  "category": "build-signal-generation",
+  "spec": {
+    "build_id": "ANN",
+    "build_name": "announcement-scoring",
+    "build_type": "signal-type",
+    "data_source": "东方财富公告API + DeepSeek-V4-pro"
+  },
+  "scripts": {
+    "build": "开发产物/scripts/build.py",
+    "rule_score": "开发产物/scripts/rule_score.py",
+    "test": "开发产物/scripts/test.py",
+    "validate": "开发产物/scripts/validate_build.py"
+  }
+}

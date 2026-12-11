@@ -1,0 +1,32 @@
+{
+  "version": "ym-v1.0",
+  "timezone": "Asia/Shanghai",
+  "input_start": "2017-01-01",
+  "input_end": "2025-12-31",
+  "phases": {
+    "development": ["2018-01-01", "2020-12-31"],
+    "validation": ["2021-01-01", "2022-12-31"],
+    "holdout": ["2023-01-01", "2025-12-31"]
+  },
+  "delivery_months": [1, 5, 9],
+  "roll_days_before_delivery_month": 30,
+  "min_signal_volume_lots": 1000,
+  "ratio_window_sessions": 60,
+  "entry_abs_z": 2.0,
+  "target_signed_z": -0.5,
+  "stop_signed_z": -4.0,
+  "max_holding_sessions": 20,
+  "margin_reference_sessions": 60,
+  "margin_quantiles": [0.2, 0.8],
+  "meal_yield": 0.8,
+  "oil_yield": 0.183,
+  "initial_equity_cny": 500000,
+  "oil_lots": 3,
+  "primary_ticks_per_fill": 1,
+  "cost_scenarios_ticks_per_fill": [0, 1, 2, 3],
+  "stress_fee_multiplier": 2,
+  "legs": {
+    "Y": {"tonnes_per_lot": 10, "tick_cny_per_tonne": 2, "fee_cny_per_lot_per_side": 2.5},
+    "M": {"tonnes_per_lot": 10, "tick_cny_per_tonne": 1, "fee_cny_per_lot_per_side": 1.5}
+  }
+}

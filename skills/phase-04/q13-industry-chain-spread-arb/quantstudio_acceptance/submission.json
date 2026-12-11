@@ -1,0 +1,45 @@
+{
+  "platform": "QuantStudio",
+  "entry": "http://127.0.0.1:3097/api/session/prompt",
+  "create": {
+    "cwd": "D:\\桌面\\pandaai量枢院\\任务四_豆油豆粕产业链套利"
+  },
+  "session": {
+    "sessionId": "session-84252574-eb25-45df-8f41-8f5e9a1bae20",
+    "agentPreset": "standard"
+  },
+  "prompt_request": {
+    "clientTimeZone": "Asia/Shanghai",
+    "requestId": "2cbb3e79-1ab6-48c4-95fb-81e28bd7b3c7",
+    "sessionId": "session-84252574-eb25-45df-8f41-8f5e9a1bae20",
+    "mode": "queue",
+    "content": [
+      {
+        "text": "这是 QuantStudio 本地平台验收。用户已授权在当前项目工作区运行一次冻结回放。请用平台的 PowerShell 执行工具在当前工作目录实际执行下面这一条命令，等待进程退出，再报告退出码及程序 stdout 中的 YM_RESEARCH_COMPLETE 和 JSON 行。请保持冻结代码、数据及原 results/local，使用程序自己的 results/quantstudio 输出。本任务仅需本地执行，直接使用现有工作区，无需取数、上传、提交、委托、其他命令或创建额外文件。请勿用文字模拟工具执行。\n\n& 'D:\\Anaconda3\\envs\\quantworld\\python.exe' -B -X utf8 -u .\\run_research.py --mode quantstudio",
+        "type": "text"
+      }
+    ]
+  },
+  "command": "& 'D:\\Anaconda3\\envs\\quantworld\\python.exe' -B -X utf8 -u .\\run_research.py --mode quantstudio",
+  "requested_at": "2026-11-18T19:05:55.2313305+08:00",
+  "frozen_manifest_sha256": "31b6fd60b42a8738c934250c6823c1b9828d9c468c1dc2345022f503070e0f29",
+  "ack": {
+    "accepted": true
+  },
+  "native": {
+    "entry": "http://127.0.0.1:3097/api/commands/execute",
+    "args": {
+      "images": [],
+      "agentId": "session-84252574-eb25-45df-8f41-8f5e9a1bae20",
+      "line": "/ym-frozen-acceptance"
+    },
+    "requested_at": "2026-11-18T19:10:31.0330224+08:00",
+    "response": {
+      "commandId": "cmd-463b07a2-1",
+      "result": {
+        "kind": "success",
+        "text": "Working directory: D:\\桌面\\pandaai量枢院\\任务四_豆油豆粕产业链套利\nCommand: & 'D:\\Anaconda3\\envs\\quantworld\\python.exe' -B -X utf8 -u .\\run_research.py --mode quantstudio\nPlatform pwsh result: {\"isError\":false,\"content\":[{\"type\":\"text\",\"text\":\"Interpreter D:\\\\Anaconda3\\\\envs\\\\quantworld\\\\python.exe\\r\\nYM_RESEARCH_COMPLETE quantstudio | D:\\\\桌面\\\\pandaai量枢院\\\\任务四_豆油豆粕产业链套利\\\\results\\\\quantstudio\\r\\n{\\\"manifest_sha256\\\": \\\"31b6fd60b42a8738c934250c6823c1b9828d9c468c1dc2345022f503070e0f29\\\", \\\"metrics_sha256\\\": \\\"a8e28d487080a61965dfe07cc0530a4390945bf4b051f79cc1087557579f5236\\\", \\\"holdout_net_cny\\\": {\\\"B0\\\": 10715.0, \\\"B1\\\": 59289.0, \\\"output_control\\\": -457.0}, \\\"fills_checked\\\": 556}\\r\\n\"}],\"value\":{\"kind\":\"foreground\",\"exitCode\":0,\"signal\":null,\"timedOut\":false,\"aborted\":false,\"timeoutMs\":120000,\"stdout\":{\"text\":\"Interpreter D:\\\\Anaconda3\\\\envs\\\\quantworld\\\\python.exe\\r\\nYM_RESEARCH_COMPLETE quantstudio | D:\\\\桌面\\\\pandaai量枢院\\\\任务四_豆油豆粕产业链套利\\\\results\\\\quantstudio\\r\\n{\\\"manifest_sha256\\\": \\\"31b6fd60b42a8738c934250c6823c1b9828d9c468c1dc2345022f503070e0f29\\\", \\\"metrics_sha256\\\": \\\"a8e28d487080a61965dfe07cc0530a4390945bf4b051f79cc1087557579f5236\\\", \\\"holdout_net_cny\\\": {\\\"B0\\\": 10715.0, \\\"B1\\\": 59289.0, \\\"output_control\\\": -457.0}, \\\"fills_checked\\\": 556}\\r\\n\",\"truncated\":false},\"stderr\":{\"text\":\"\",\"truncated\":false},\"sandbox\":{\"mode\":\"workspace-write\",\"denied\":false,\"enforcement\":\"partial\"}}}"
+      }
+    }
+  }
+}

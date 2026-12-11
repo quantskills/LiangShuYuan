@@ -1,0 +1,21 @@
+- insert:
+      - id: pandaai-suite-controller
+        name: '@panda-ai/dsh-suite'
+      - id: pandaai-authorization
+        name: '@deepseek-ai/dsh-authorization'
+        disabled: true
+      - id: pandaai-connect
+        name: '@panda-ai/dsh-connect'
+        disabled: true
+      - id: pandaai-data
+        name: '@panda-ai/dsh-data'
+        disabled: true
+      - id: pandaai-data-view
+        name: '@panda-ai/dsh-data-view'
+        disabled: true
+      - id: pandaai-experience
+        name: '@panda-ai/dsh-experience'
+        disabled: true
+      - id: pandaai-research
+        name: '@panda-ai/dsh-research'
+        disabled: true

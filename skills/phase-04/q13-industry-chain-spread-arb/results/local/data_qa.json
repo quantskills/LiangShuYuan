@@ -1,0 +1,25 @@
+{
+  "quote_rows": 19665,
+  "sessions": 2186,
+  "contracts_by_leg": {
+    "B": 30,
+    "M": 30,
+    "Y": 30
+  },
+  "outside_lifetime": 0,
+  "actual_open_rows_by_leg": {
+    "B": 5802,
+    "M": 6521,
+    "Y": 6496
+  },
+  "actual_close_rows_by_leg": {
+    "B": 5800,
+    "M": 6516,
+    "Y": 6489
+  },
+  "ratio_valid_sessions": 2186,
+  "signal_valid_sessions": 2126,
+  "margin_classified_on_valid_signal_sessions": 1906,
+  "first_session": "2017-01-03",
+  "last_session": "2025-12-31"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "skill-equity-nature-mapper",
+  "version": "1.0.0",
+  "description": "A股股权性质分类地图：拉取并标准化公司股权性质，供 agent/Alpha 查询与分组。",
+  "entry": "scripts/build.py",
+  "tags": ["quant", "build", "equity-nature", "corporate-action"],
+  "requires": {
+    "python": ">=3.10",
+    "packages": ["panda_data", "pandas", "pyarrow"]
+  },
+  "env": ["PANDA_DATA_USERNAME", "PANDA_DATA_PASSWORD"]
+}

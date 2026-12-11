@@ -1,0 +1,15 @@
+{
+  "name": "alpha-a2",
+  "description": "当需要开发、计算、验证首板低开低吸因子时，使用此 skill。支持数据获取、因子计算、沙漏检测、回测评估和信号输出。",
+  "tags": ["quant", "alpha", "development", "stock"],
+  "version": "1.0.0",
+  "author": "forest808",
+  "scripts": {
+    "factor": "scripts/factor.py",
+    "validate": "scripts/validate.py",
+    "backtest": "scripts/backtest.py"
+  },
+  "data_source": "panda_data",
+  "factor_id": "A2",
+  "asset_type": "stock"
+}

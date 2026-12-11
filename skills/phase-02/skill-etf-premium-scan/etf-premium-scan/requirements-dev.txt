@@ -1,0 +1,4 @@
+-r ../../requirements.txt
+
+# Re-generating production results also requires the internal PandaAI data SDK,
+# which must expose the `panda_data` Python module.

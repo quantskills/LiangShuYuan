@@ -1,0 +1,19 @@
+{
+  "platform": "QuantStudio",
+  "session": "session-7e909cbb-f0a0-44fc-b2be-e3a3621fb44e",
+  "prompt_event_seq": 119356,
+  "bash_call_event_seq": 119521,
+  "bash_result_event_seq": 119522,
+  "completed_utc": "2026-11-13T06:48:52.084000+00:00",
+  "bash": {
+    "command": "set -e\nrun_dir=\"$(mktemp -d /tmp/pta-iv-50mb-qs.XXXXXX)\"\nunzip -q /tmp/pta-iv-50mb-platform-input-20261113.zip -d \"$run_dir\"\ncd \"$run_dir\"\nshasum -a 256 -c --quiet SHA256SUMS\nshasum -a 256 -c --quiet REPLAY-SHA256SUMS\nPYTHONDONTWRITEBYTECODE=1 python3 workflow/replay.py \"$run_dir/replayed\"\ndiff -qr results/replay \"$run_dir/replayed\"\necho PTA_50MB_QUANTSTUDIO_REPLAY_OK",
+    "description": "Run 50MB portable replay with bit-identical diff",
+    "timeoutMs": 600000
+  },
+  "exit_code": 0,
+  "verified_frozen_inputs": 1645,
+  "verified_ledger_rows": 2646,
+  "verified_cost_scenarios": 48,
+  "byte_identical_result_files": 23,
+  "stdout_sha256": "ee0366643706cb8b32f57b4cff72eca5d8247192c471994ab9b101f8bfa73c49"
+}

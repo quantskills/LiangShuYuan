@@ -1,0 +1,1 @@
+PTA 2026 样本外｜行权后行情补充。请用 mcp__pandadata__call_pandadata 的 get_future_daily 查询 TA2608.CZC，start_date 20260714，end_date 20260717，fields 用 ["date","symbol","close","day_session_open","limit_up","limit_down"]，preview_rows 100。6 月 FOMC 持有组的看跌期权在 7 月 13 日到期，核算自动行权后的真实日盘开盘与限价。请保留原始工具回执，无需执行其他命令。

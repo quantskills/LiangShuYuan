@@ -1,0 +1,4 @@
+interface:
+  display_name: "全球上市公司诉讼与监管投资研究"
+  short_description: "检索全球上市公司诉讼、仲裁与监管事件并生成可审计投资研究"
+  default_prompt: "使用 $skill-litigation-arbitration-tracker 分析指定上市公司过去12个月的诉讼、仲裁与监管风险，并生成带来源和评分的研究报告。"

@@ -1,0 +1,20 @@
+{
+  "name": "failure-memory",
+  "version": "1.0.0",
+  "description": "Failure research memory / reduce repeated trial-and-error BUILD",
+  "author": "pandaAI-homework",
+  "tags": ["quant", "research", "memory", "failure", "experiment", "reproducibility", "build"],
+  "category": "build-research-efficiency",
+  "spec": {
+    "build_id": "FM",
+    "build_name": "failure-memory",
+    "build_type": "research-type",
+    "data_source": "内置版本化假设空间（seed=42）/ 用户版本化研究记录"
+  },
+  "scripts": {
+    "build": "开发产物/scripts/build.py",
+    "engine": "开发产物/scripts/memory.py",
+    "test": "开发产物/scripts/test.py",
+    "validate": "开发产物/scripts/validate_build.py"
+  }
+}

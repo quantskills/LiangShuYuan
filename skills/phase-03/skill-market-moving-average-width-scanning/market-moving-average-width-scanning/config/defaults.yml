@@ -1,0 +1,30 @@
+rule_version: breadth-rules-v1
+data_version: real-qfq-v1
+price_mode: qfq
+ma_windows: [5, 20, 60, 120]
+percentile_window: 250
+change_windows: [5, 20]
+min_listing_days: 60
+coverage:
+  block_below: 0.90
+  warn_below: 0.95
+state:
+  low_percentile: 0.10
+  high_percentile: 0.90
+  confirm_days: 2
+  arrangement_tolerance: 0.01
+peak:
+  lookback: 20
+  min_drop: 0.05
+benchmark_names:
+  all_a: 中证全指
+  hs300: 沪深300
+  zz500: 中证500
+  chinext: 创业板指
+  star50: 科创50
+benchmark_symbols:
+  all_a: 000985.CSI
+  hs300: 000300.SH
+  zz500: 000905.SH
+  chinext: 399006.SZ
+  star50: 000688.SH

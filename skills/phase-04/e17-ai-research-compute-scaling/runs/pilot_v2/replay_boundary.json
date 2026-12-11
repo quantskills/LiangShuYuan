@@ -1,0 +1,27 @@
+{
+  "replay_type": "等价回放（非期货模拟赛实盘核验）",
+  "boundary_statement": "当前未接入期货模拟赛下单接口，交易执行核验不在本次交付范围内。本回放仅比较研究决策信号质量（判分正确率）与成本，不等同于交易收益核验。",
+  "in_scope": [
+    "研究决策信号质量对比",
+    "计算成本对比",
+    "停止规则一致性"
+  ],
+  "out_of_scope": [
+    "期货实盘/模拟赛下单",
+    "成交滑点与手续费",
+    "资金曲线与夏普",
+    "策略容量"
+  ],
+  "full_load_strategy": {
+    "budget": "B4",
+    "accuracy": 0.8025,
+    "cost": 187.5
+  },
+  "stop_rule_strategy": {
+    "budget": "B2",
+    "accuracy": 0.7117,
+    "cost": 90.0
+  },
+  "decision_parity": false,
+  "requirement_to_close": "接入PandaAI期货模拟赛接口后，用同一冻结工作流输出的下单信号回测，补交易执行核验。"
+}

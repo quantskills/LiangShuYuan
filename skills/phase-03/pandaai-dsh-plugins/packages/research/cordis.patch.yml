@@ -1,0 +1,3 @@
+- insert:
+    - id: pandaai-research
+      name: '@panda-ai/dsh-research'

@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "study_id": "synthetic_rank_stable",
+  "python_version": "3.13.5",
+  "input_sha256": {
+    "config": "34a64ce7691e8e5d625e3b66450ac5878d335a5b1cb4ae23126bb04f0086d797",
+    "daily": "2ecabcf48c463e9ce94bec74b3cd1a81e0292f6569ed8cf011963fc32c070301"
+  },
+  "code_sha256": {
+    "rankflip.py": "17747bd3936b3b6257f0af8937efe038c36398329e9d235090f4fbcb3072369d",
+    "verify.py": "68ea10e59b8e4d89f6e43e5c7195d864891736d881015703c41b05ff88b70d84"
+  },
+  "output_sha256": {
+    "comparison.csv": "980bed61873849d2b934dd72b0079aecbe95fece8d02681ed7dadf663eb71d07",
+    "coverage.json": "20db628b087d71b08bebec17c05234af1fec95c359a3b75275b1be7e3805fb42",
+    "decision.json": "e77139ff6a3c2a9ede5195904ae69106536a60636d70948d426be5bf85f5a4c8",
+    "paired_daily.csv": "4c7b081b81451c1c2903611edf98dd13fb281e9ac8b55ea0f47164b65d2e935c",
+    "rankings.csv": "ae0d5311a4c1342ca3a659546e5565820a897c085fdfab93a681ccb3b9c9fc9d",
+    "summary.csv": "28e1a927f6320c4f0123702a2e2e44da314731d5fdc24d49396994380583ca89"
+  },
+  "source_evidence_refs": {
+    "old": "fixture-generated-old",
+    "new": "fixture-generated-new"
+  },
+  "claim_scope": "synthetic fixture testing framework plumbing; no actual strategy or market claim"
+}
