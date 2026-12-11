@@ -1,0 +1,3721 @@
+{
+  "overall": {
+    "generatedAt": "2026-12-11T04:41:46.987Z",
+    "publication": {
+      "state": "PUBLISHED",
+      "phase": null,
+      "phaseLabel": null
+    },
+    "cohorts": [
+      {
+        "id": "cohort_lsy05_production",
+        "code": "LSY-05",
+        "name": "量枢院五期",
+        "phase": "TOPIC_SELECTION",
+        "phaseLabel": "选题申报中"
+      },
+      {
+        "id": "cohort_lsy04_production",
+        "code": "LSY-04",
+        "name": "量枢院四期",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "cohort_lsy03_production",
+        "code": "LSY-03",
+        "name": "量枢院三期（2026年8月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-2",
+        "code": "LEGACY-2026-02",
+        "name": "量枢院二期（2026年7月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-1",
+        "code": "LEGACY-2026-01",
+        "name": "量枢院一期（2026年5月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    ],
+    "selectedCohortId": null,
+    "scope": {
+      "cohort": null
+    },
+    "ranking": [
+      {
+        "rank": 1,
+        "memberNumber": "M005",
+        "nickname": "易斋",
+        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
+        "points": 836,
+        "scoredResultCount": 11,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 2,
+        "memberNumber": "M006",
+        "nickname": "熊出来没",
+        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
+        "points": 720,
+        "scoredResultCount": 9,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 3,
+        "memberNumber": "M015",
+        "nickname": "了不起的阿斗",
+        "bio": "天空没有极限",
+        "points": 707,
+        "scoredResultCount": 9,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 4,
+        "memberNumber": "M016",
+        "nickname": "logan",
+        "bio": null,
+        "points": 685,
+        "scoredResultCount": 9,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 5,
+        "memberNumber": "M004",
+        "nickname": "Duzey",
+        "bio": null,
+        "points": 635,
+        "scoredResultCount": 9,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 6,
+        "memberNumber": "M014",
+        "nickname": "林木茂盛🌳",
+        "bio": "第一届因子大赛收益率榜冠军🏆",
+        "points": 584,
+        "scoredResultCount": 8,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 7,
+        "memberNumber": "M009",
+        "nickname": "Zenith_dj",
+        "bio": "AI+量化积极探索者",
+        "points": 559,
+        "scoredResultCount": 7,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 8,
+        "memberNumber": "M022",
+        "nickname": "甫子君",
+        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
+        "points": 479,
+        "scoredResultCount": 7,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 9,
+        "memberNumber": "M008",
+        "nickname": "德州扑大火🔥",
+        "bio": null,
+        "points": 462,
+        "scoredResultCount": 7,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 10,
+        "memberNumber": "M024",
+        "nickname": "Roland",
+        "bio": null,
+        "points": 437,
+        "scoredResultCount": 6,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 11,
+        "memberNumber": "M018",
+        "nickname": "房铎",
+        "bio": null,
+        "points": 391,
+        "scoredResultCount": 6,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 12,
+        "memberNumber": "M010",
+        "nickname": "李其鸿",
+        "bio": "牛来。",
+        "points": 360,
+        "scoredResultCount": 5,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 13,
+        "memberNumber": "MB-2026-03-021",
+        "nickname": "Xyy",
+        "bio": null,
+        "points": 331,
+        "scoredResultCount": 4,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 14,
+        "memberNumber": "M002",
+        "nickname": "Stephen_",
+        "bio": null,
+        "points": 323,
+        "scoredResultCount": 4,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 15,
+        "memberNumber": "M011",
+        "nickname": "直方大利",
+        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
+        "points": 315,
+        "scoredResultCount": 4,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 16,
+        "memberNumber": "M017",
+        "nickname": "Tibo今天按了吗",
+        "bio": "Tibo大善人",
+        "points": 307,
+        "scoredResultCount": 4,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 17,
+        "memberNumber": "M013",
+        "nickname": "王哲",
+        "bio": null,
+        "points": 262,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 18,
+        "memberNumber": "M030",
+        "nickname": "Jahseh",
+        "bio": null,
+        "points": 255,
+        "scoredResultCount": 4,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 19,
+        "memberNumber": "M012",
+        "nickname": "🍀Julie🍀",
+        "bio": null,
+        "points": 245,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 20,
+        "memberNumber": "M026",
+        "nickname": "Frocir",
+        "bio": "HIT软件工程，腾讯架构师同盟会员",
+        "points": 229,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 21,
+        "memberNumber": "MB-2026-03-010",
+        "nickname": "裴景峰",
+        "bio": null,
+        "points": 171,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 22,
+        "memberNumber": "MB-2026-03-017",
+        "nickname": "董宏伟",
+        "bio": null,
+        "points": 86,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 23,
+        "memberNumber": "MB-2026-03-024",
+        "nickname": "久思",
+        "bio": null,
+        "points": 84,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 24,
+        "memberNumber": "M003",
+        "nickname": "ELVES郭建林",
+        "bio": null,
+        "points": 63,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 25,
+        "memberNumber": "M019",
+        "nickname": "春和景明",
+        "bio": null,
+        "points": 63,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 26,
+        "memberNumber": "MB-2026-03-012",
+        "nickname": "Ö",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 27,
+        "memberNumber": "MB-2026-03-018",
+        "nickname": "Theobald",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 28,
+        "memberNumber": "MB-2026-03-019",
+        "nickname": "没有名字",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      }
+    ],
+    "publications": [
+      {
+        "id": "legacy-task-20260907-4",
+        "taskNumber": "A1",
+        "title": "龙虎榜资金追踪",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Duzey",
+        "memberNumber": "M004",
+        "totalScore": 86,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-39",
+        "taskNumber": "A2",
+        "title": "首板低开低吸",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 70,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-43",
+        "taskNumber": "A3",
+        "title": "连板龙头接力",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 65,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-36",
+        "taskNumber": "A5",
+        "title": "涨停炸板回封",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "王哲",
+        "memberNumber": "M013",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-23",
+        "taskNumber": "A6",
+        "title": "游资席位协同",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-60",
+        "taskNumber": "A7",
+        "title": "概念热度因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "春和景明",
+        "memberNumber": "M019",
+        "totalScore": 63,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-3",
+        "taskNumber": "A8",
+        "title": "隔夜集合竞价",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "ELVES郭建林",
+        "memberNumber": "M003",
+        "totalScore": 63,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-24",
+        "taskNumber": "B10",
+        "title": "IC测试与因子评估体系",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-20",
+        "taskNumber": "B12",
+        "title": "日内仓位动态管理",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "德州扑大火🔥",
+        "memberNumber": "M008",
+        "totalScore": 79,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-57",
+        "taskNumber": "B2",
+        "title": "复盘SKILL",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "房铎",
+        "memberNumber": "M018",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-27",
+        "taskNumber": "B4",
+        "title": "新闻助手（交易方向）",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "李其鸿",
+        "memberNumber": "M010",
+        "totalScore": 61,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-44",
+        "taskNumber": "B6",
+        "title": "涨停池动态管理",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-45",
+        "taskNumber": "B7",
+        "title": "龙虎榜监控+席位标签库",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 65,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-30",
+        "taskNumber": "F1",
+        "title": "前20席位净持仓突变",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "直方大利",
+        "memberNumber": "M011",
+        "totalScore": 70,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-54",
+        "taskNumber": "F11",
+        "title": "持仓集中度+席位类型复合因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 60,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-1",
+        "taskNumber": "F2",
+        "title": "席位多空分歧",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Stephen_",
+        "memberNumber": "M002",
+        "totalScore": 89,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-53",
+        "taskNumber": "F4",
+        "title": "持仓量-价格背离",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 72,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-13",
+        "taskNumber": "F5",
+        "title": "会员持仓集中度",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-14",
+        "taskNumber": "F6",
+        "title": "家人席位反向因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 77,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-33",
+        "taskNumber": "F7",
+        "title": "主力席位一致性因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "🍀Julie🍀",
+        "memberNumber": "M012",
+        "totalScore": 75,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-15",
+        "taskNumber": "F8",
+        "title": "家人vs主力分歧因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 82,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-8",
+        "taskNumber": "JUL-01",
+        "title": "财报季 Surprise / 暴雷猎手 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-9",
+        "taskNumber": "JUL-02",
+        "title": "公司治理综合评分 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-10",
+        "taskNumber": "JUL-03",
+        "title": "格雷厄姆深度价值 NCAV 筛选",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-11",
+        "taskNumber": "JUL-04",
+        "title": "邓普顿逆向全球价值",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 79,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-12",
+        "taskNumber": "JUL-05",
+        "title": "A 股定增折价解禁 Alpha",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 79,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-50",
+        "taskNumber": "JUL-06",
+        "title": "关联交易审计",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "logan",
+        "memberNumber": "M016",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-51",
+        "taskNumber": "JUL-07",
+        "title": "股权性质分类地图",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "logan",
+        "memberNumber": "M016",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-52",
+        "taskNumber": "JUL-08",
+        "title": "定期报告披露日历 & 预告一致性",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "logan",
+        "memberNumber": "M016",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-40",
+        "taskNumber": "JUL-09",
+        "title": "ETF 净申赎资金流雷达",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 2,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-41",
+        "taskNumber": "JUL-10",
+        "title": "Autoencoder 无监督异常检测",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 2,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-42",
+        "taskNumber": "JUL-11",
+        "title": "Black-Litterman 组合优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 2,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-46",
+        "taskNumber": "JUL-12",
+        "title": "举牌行为监控",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-47",
+        "taskNumber": "JUL-13",
+        "title": "财报 / 公告 RAG 问答系统 ⚠️",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-48",
+        "taskNumber": "JUL-14",
+        "title": "索罗斯反身性识别器",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-63",
+        "taskNumber": "JUL-15",
+        "title": "累计担保风险扫描",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "甫子君",
+        "memberNumber": "M022",
+        "totalScore": 88,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-64",
+        "taskNumber": "JUL-16",
+        "title": "重大合同 Alpha 信号",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "甫子君",
+        "memberNumber": "M022",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-65",
+        "taskNumber": "JUL-17",
+        "title": "证监会批文进度追踪",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "甫子君",
+        "memberNumber": "M022",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-31",
+        "taskNumber": "JUL-18",
+        "title": "风险平价组合优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "直方大利",
+        "memberNumber": "M011",
+        "totalScore": 100,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-32",
+        "taskNumber": "JUL-19",
+        "title": "CVaR 尾部风险优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "直方大利",
+        "memberNumber": "M011",
+        "totalScore": 94,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-25",
+        "taskNumber": "JUL-20",
+        "title": "巴菲特护城河 & 长期资本回报筛选",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-26",
+        "taskNumber": "JUL-21",
+        "title": "克拉曼特殊情况投资",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-28",
+        "taskNumber": "JUL-22",
+        "title": "全品类基金分类总览",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "李其鸿",
+        "memberNumber": "M010",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-29",
+        "taskNumber": "JUL-23",
+        "title": "优先股股息 / 评级 / 信用监控",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "李其鸿",
+        "memberNumber": "M010",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-67",
+        "taskNumber": "JUL-24",
+        "title": "宏观驱动行业轮动 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Frocir",
+        "memberNumber": "M026",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-68",
+        "taskNumber": "JUL-25",
+        "title": "多因子组合健康度守卫 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Frocir",
+        "memberNumber": "M026",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-21",
+        "taskNumber": "JUL-26",
+        "title": "财务报告审计意见扫描",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "德州扑大火🔥",
+        "memberNumber": "M008",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-22",
+        "taskNumber": "JUL-27",
+        "title": "GNN 股票关系图神经网络",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "德州扑大火🔥",
+        "memberNumber": "M008",
+        "totalScore": 88,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-61",
+        "taskNumber": "JUL-28",
+        "title": "短期收益率均值回归",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Xyy",
+        "memberNumber": "MB-2026-03-021",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-62",
+        "taskNumber": "JUL-29",
+        "title": "巴菲特护城河 & 长期资本回报筛选",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Xyy",
+        "memberNumber": "MB-2026-03-021",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-37",
+        "taskNumber": "JUL-30",
+        "title": "ETF 折溢价套利扫描",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "王哲",
+        "memberNumber": "M013",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-38",
+        "taskNumber": "JUL-31",
+        "title": "彼得林奇 PEG 成长股猎手",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "王哲",
+        "memberNumber": "M013",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-17",
+        "taskNumber": "JUL-33",
+        "title": "RL 组合权重优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-18",
+        "taskNumber": "JUL-34",
+        "title": "芒格多元思维模型交叉验证",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-55",
+        "taskNumber": "JUL-35",
+        "title": "Purged K-Fold + Embargo 时序交叉验证",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-56",
+        "taskNumber": "JUL-36",
+        "title": "TCN 短线时序卷积网络",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-34",
+        "taskNumber": "JUL-37",
+        "title": "港美股机构持股集中度",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "🍀Julie🍀",
+        "memberNumber": "M012",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-35",
+        "taskNumber": "JUL-38",
+        "title": "港美股标准化基本面因子面板",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "🍀Julie🍀",
+        "memberNumber": "M012",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-58",
+        "taskNumber": "JUL-39",
+        "title": "LLM + 遗传编程混合 alpha 表达式生成",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "房铎",
+        "memberNumber": "M018",
+        "totalScore": 88,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-59",
+        "taskNumber": "JUL-40",
+        "title": "分钟线 VWAP 偏离交易",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "房铎",
+        "memberNumber": "M018",
+        "totalScore": 74,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-5",
+        "taskNumber": "JUL-41",
+        "title": "达利欧全天候资产配置",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Duzey",
+        "memberNumber": "M004",
+        "totalScore": 75,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-6",
+        "taskNumber": "JUL-42",
+        "title": "西蒙斯风格统计套利配对交易",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Duzey",
+        "memberNumber": "M004",
+        "totalScore": 75,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-69",
+        "taskNumber": "JUL-43",
+        "title": "诉讼仲裁风险追踪",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Jahseh",
+        "memberNumber": "M030",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-66",
+        "taskNumber": "JUL-44",
+        "title": "基金隐含风格透视",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Roland",
+        "memberNumber": "M024",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-2",
+        "taskNumber": "JUL-45",
+        "title": "A 股除息前后套利",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Stephen_",
+        "memberNumber": "M002",
+        "totalScore": 89,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      }
+    ]
+  },
+  "LEGACY-2026-01": {
+    "generatedAt": "2026-12-11T04:41:47.116Z",
+    "publication": {
+      "state": "PUBLISHED",
+      "phase": "CLOSED",
+      "phaseLabel": "已结项"
+    },
+    "cohorts": [
+      {
+        "id": "cohort_lsy05_production",
+        "code": "LSY-05",
+        "name": "量枢院五期",
+        "phase": "TOPIC_SELECTION",
+        "phaseLabel": "选题申报中"
+      },
+      {
+        "id": "cohort_lsy04_production",
+        "code": "LSY-04",
+        "name": "量枢院四期",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "cohort_lsy03_production",
+        "code": "LSY-03",
+        "name": "量枢院三期（2026年8月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-2",
+        "code": "LEGACY-2026-02",
+        "name": "量枢院二期（2026年7月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-1",
+        "code": "LEGACY-2026-01",
+        "name": "量枢院一期（2026年5月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    ],
+    "selectedCohortId": "legacy-members-2026-1",
+    "scope": {
+      "cohort": {
+        "id": "legacy-members-2026-1",
+        "code": "LEGACY-2026-01",
+        "name": "量枢院一期（2026年5月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    },
+    "ranking": [
+      {
+        "rank": 1,
+        "memberNumber": "M006",
+        "nickname": "熊出来没",
+        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
+        "points": 250,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 2,
+        "memberNumber": "M015",
+        "nickname": "了不起的阿斗",
+        "bio": "天空没有极限",
+        "points": 210,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 3,
+        "memberNumber": "M009",
+        "nickname": "Zenith_dj",
+        "bio": "AI+量化积极探索者",
+        "points": 171,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 4,
+        "memberNumber": "M017",
+        "nickname": "Tibo今天按了吗",
+        "bio": "Tibo大善人",
+        "points": 132,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 5,
+        "memberNumber": "M002",
+        "nickname": "Stephen_",
+        "bio": null,
+        "points": 89,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 6,
+        "memberNumber": "M004",
+        "nickname": "Duzey",
+        "bio": null,
+        "points": 86,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 7,
+        "memberNumber": "M013",
+        "nickname": "王哲",
+        "bio": null,
+        "points": 80,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 8,
+        "memberNumber": "M018",
+        "nickname": "房铎",
+        "bio": null,
+        "points": 80,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 9,
+        "memberNumber": "M008",
+        "nickname": "德州扑大火🔥",
+        "bio": null,
+        "points": 79,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 10,
+        "memberNumber": "M012",
+        "nickname": "🍀Julie🍀",
+        "bio": null,
+        "points": 75,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 11,
+        "memberNumber": "M011",
+        "nickname": "直方大利",
+        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
+        "points": 70,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 12,
+        "memberNumber": "M014",
+        "nickname": "林木茂盛🌳",
+        "bio": "第一届因子大赛收益率榜冠军🏆",
+        "points": 70,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 13,
+        "memberNumber": "M003",
+        "nickname": "ELVES郭建林",
+        "bio": null,
+        "points": 63,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 14,
+        "memberNumber": "M019",
+        "nickname": "春和景明",
+        "bio": null,
+        "points": 63,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 15,
+        "memberNumber": "M010",
+        "nickname": "李其鸿",
+        "bio": "牛来。",
+        "points": 61,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 16,
+        "memberNumber": "M005",
+        "nickname": "易斋",
+        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 17,
+        "memberNumber": "M016",
+        "nickname": "logan",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      }
+    ],
+    "publications": [
+      {
+        "id": "legacy-task-20260907-4",
+        "taskNumber": "A1",
+        "title": "龙虎榜资金追踪",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Duzey",
+        "memberNumber": "M004",
+        "totalScore": 86,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-39",
+        "taskNumber": "A2",
+        "title": "首板低开低吸",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 70,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-43",
+        "taskNumber": "A3",
+        "title": "连板龙头接力",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 65,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-36",
+        "taskNumber": "A5",
+        "title": "涨停炸板回封",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "王哲",
+        "memberNumber": "M013",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-23",
+        "taskNumber": "A6",
+        "title": "游资席位协同",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-60",
+        "taskNumber": "A7",
+        "title": "概念热度因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "春和景明",
+        "memberNumber": "M019",
+        "totalScore": 63,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-3",
+        "taskNumber": "A8",
+        "title": "隔夜集合竞价",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "ELVES郭建林",
+        "memberNumber": "M003",
+        "totalScore": 63,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-24",
+        "taskNumber": "B10",
+        "title": "IC测试与因子评估体系",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-20",
+        "taskNumber": "B12",
+        "title": "日内仓位动态管理",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "德州扑大火🔥",
+        "memberNumber": "M008",
+        "totalScore": 79,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-57",
+        "taskNumber": "B2",
+        "title": "复盘SKILL",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "房铎",
+        "memberNumber": "M018",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-27",
+        "taskNumber": "B4",
+        "title": "新闻助手（交易方向）",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "李其鸿",
+        "memberNumber": "M010",
+        "totalScore": 61,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-44",
+        "taskNumber": "B6",
+        "title": "涨停池动态管理",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-45",
+        "taskNumber": "B7",
+        "title": "龙虎榜监控+席位标签库",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 65,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-30",
+        "taskNumber": "F1",
+        "title": "前20席位净持仓突变",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "直方大利",
+        "memberNumber": "M011",
+        "totalScore": 70,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-54",
+        "taskNumber": "F11",
+        "title": "持仓集中度+席位类型复合因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 60,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-1",
+        "taskNumber": "F2",
+        "title": "席位多空分歧",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Stephen_",
+        "memberNumber": "M002",
+        "totalScore": 89,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-53",
+        "taskNumber": "F4",
+        "title": "持仓量-价格背离",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 72,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-13",
+        "taskNumber": "F5",
+        "title": "会员持仓集中度",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-14",
+        "taskNumber": "F6",
+        "title": "家人席位反向因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 77,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-33",
+        "taskNumber": "F7",
+        "title": "主力席位一致性因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "🍀Julie🍀",
+        "memberNumber": "M012",
+        "totalScore": 75,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-15",
+        "taskNumber": "F8",
+        "title": "家人vs主力分歧因子",
+        "cohortName": "量枢院一期（2026年5月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 82,
+        "grade": null,
+        "publicationLabel": "2026-05",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      }
+    ]
+  },
+  "LEGACY-2026-02": {
+    "generatedAt": "2026-12-11T04:41:47.221Z",
+    "publication": {
+      "state": "PUBLISHED",
+      "phase": "CLOSED",
+      "phaseLabel": "已结项"
+    },
+    "cohorts": [
+      {
+        "id": "cohort_lsy05_production",
+        "code": "LSY-05",
+        "name": "量枢院五期",
+        "phase": "TOPIC_SELECTION",
+        "phaseLabel": "选题申报中"
+      },
+      {
+        "id": "cohort_lsy04_production",
+        "code": "LSY-04",
+        "name": "量枢院四期",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "cohort_lsy03_production",
+        "code": "LSY-03",
+        "name": "量枢院三期（2026年8月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-2",
+        "code": "LEGACY-2026-02",
+        "name": "量枢院二期（2026年7月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-1",
+        "code": "LEGACY-2026-01",
+        "name": "量枢院一期（2026年5月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    ],
+    "selectedCohortId": "legacy-members-2026-2",
+    "scope": {
+      "cohort": {
+        "id": "legacy-members-2026-2",
+        "code": "LEGACY-2026-02",
+        "name": "量枢院二期（2026年7月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    },
+    "ranking": [
+      {
+        "rank": 1,
+        "memberNumber": "M005",
+        "nickname": "易斋",
+        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
+        "points": 428,
+        "scoredResultCount": 5,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 2,
+        "memberNumber": "M016",
+        "nickname": "logan",
+        "bio": null,
+        "points": 282,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 3,
+        "memberNumber": "M014",
+        "nickname": "林木茂盛🌳",
+        "bio": "第一届因子大赛收益率榜冠军🏆",
+        "points": 274,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 4,
+        "memberNumber": "M015",
+        "nickname": "了不起的阿斗",
+        "bio": "天空没有极限",
+        "points": 273,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 5,
+        "memberNumber": "M022",
+        "nickname": "甫子君",
+        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
+        "points": 248,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 6,
+        "memberNumber": "M011",
+        "nickname": "直方大利",
+        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
+        "points": 194,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 7,
+        "memberNumber": "M009",
+        "nickname": "Zenith_dj",
+        "bio": "AI+量化积极探索者",
+        "points": 188,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 8,
+        "memberNumber": "M010",
+        "nickname": "李其鸿",
+        "bio": "牛来。",
+        "points": 185,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 9,
+        "memberNumber": "M026",
+        "nickname": "Frocir",
+        "bio": "HIT软件工程，腾讯架构师同盟会员",
+        "points": 185,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 10,
+        "memberNumber": "M008",
+        "nickname": "德州扑大火🔥",
+        "bio": null,
+        "points": 183,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 11,
+        "memberNumber": "MB-2026-03-021",
+        "nickname": "Xyy",
+        "bio": null,
+        "points": 183,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 12,
+        "memberNumber": "M013",
+        "nickname": "王哲",
+        "bio": null,
+        "points": 182,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 13,
+        "memberNumber": "M006",
+        "nickname": "熊出来没",
+        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
+        "points": 177,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 14,
+        "memberNumber": "M017",
+        "nickname": "Tibo今天按了吗",
+        "bio": "Tibo大善人",
+        "points": 175,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 15,
+        "memberNumber": "M012",
+        "nickname": "🍀Julie🍀",
+        "bio": null,
+        "points": 170,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 16,
+        "memberNumber": "M018",
+        "nickname": "房铎",
+        "bio": null,
+        "points": 162,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 17,
+        "memberNumber": "M004",
+        "nickname": "Duzey",
+        "bio": null,
+        "points": 150,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 18,
+        "memberNumber": "M030",
+        "nickname": "Jahseh",
+        "bio": null,
+        "points": 92,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 19,
+        "memberNumber": "M024",
+        "nickname": "Roland",
+        "bio": null,
+        "points": 90,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 20,
+        "memberNumber": "M002",
+        "nickname": "Stephen_",
+        "bio": null,
+        "points": 89,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      }
+    ],
+    "publications": [
+      {
+        "id": "legacy-task-20260907-8",
+        "taskNumber": "JUL-01",
+        "title": "财报季 Surprise / 暴雷猎手 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-9",
+        "taskNumber": "JUL-02",
+        "title": "公司治理综合评分 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-10",
+        "taskNumber": "JUL-03",
+        "title": "格雷厄姆深度价值 NCAV 筛选",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-11",
+        "taskNumber": "JUL-04",
+        "title": "邓普顿逆向全球价值",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 79,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-12",
+        "taskNumber": "JUL-05",
+        "title": "A 股定增折价解禁 Alpha",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "易斋",
+        "memberNumber": "M005",
+        "totalScore": 79,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-50",
+        "taskNumber": "JUL-06",
+        "title": "关联交易审计",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "logan",
+        "memberNumber": "M016",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-51",
+        "taskNumber": "JUL-07",
+        "title": "股权性质分类地图",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "logan",
+        "memberNumber": "M016",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-52",
+        "taskNumber": "JUL-08",
+        "title": "定期报告披露日历 & 预告一致性",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "logan",
+        "memberNumber": "M016",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-40",
+        "taskNumber": "JUL-09",
+        "title": "ETF 净申赎资金流雷达",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 2,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-41",
+        "taskNumber": "JUL-10",
+        "title": "Autoencoder 无监督异常检测",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 2,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-42",
+        "taskNumber": "JUL-11",
+        "title": "Black-Litterman 组合优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "林木茂盛🌳",
+        "memberNumber": "M014",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 2,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-46",
+        "taskNumber": "JUL-12",
+        "title": "举牌行为监控",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-47",
+        "taskNumber": "JUL-13",
+        "title": "财报 / 公告 RAG 问答系统 ⚠️",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-48",
+        "taskNumber": "JUL-14",
+        "title": "索罗斯反身性识别器",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "了不起的阿斗",
+        "memberNumber": "M015",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-63",
+        "taskNumber": "JUL-15",
+        "title": "累计担保风险扫描",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "甫子君",
+        "memberNumber": "M022",
+        "totalScore": 88,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-64",
+        "taskNumber": "JUL-16",
+        "title": "重大合同 Alpha 信号",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "甫子君",
+        "memberNumber": "M022",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-65",
+        "taskNumber": "JUL-17",
+        "title": "证监会批文进度追踪",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "甫子君",
+        "memberNumber": "M022",
+        "totalScore": 80,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-31",
+        "taskNumber": "JUL-18",
+        "title": "风险平价组合优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "直方大利",
+        "memberNumber": "M011",
+        "totalScore": 100,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-32",
+        "taskNumber": "JUL-19",
+        "title": "CVaR 尾部风险优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "直方大利",
+        "memberNumber": "M011",
+        "totalScore": 94,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-25",
+        "taskNumber": "JUL-20",
+        "title": "巴菲特护城河 & 长期资本回报筛选",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-26",
+        "taskNumber": "JUL-21",
+        "title": "克拉曼特殊情况投资",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Zenith_dj",
+        "memberNumber": "M009",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-28",
+        "taskNumber": "JUL-22",
+        "title": "全品类基金分类总览",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "李其鸿",
+        "memberNumber": "M010",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-29",
+        "taskNumber": "JUL-23",
+        "title": "优先股股息 / 评级 / 信用监控",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "李其鸿",
+        "memberNumber": "M010",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-67",
+        "taskNumber": "JUL-24",
+        "title": "宏观驱动行业轮动 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Frocir",
+        "memberNumber": "M026",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-68",
+        "taskNumber": "JUL-25",
+        "title": "多因子组合健康度守卫 Agent",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Frocir",
+        "memberNumber": "M026",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-21",
+        "taskNumber": "JUL-26",
+        "title": "财务报告审计意见扫描",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "德州扑大火🔥",
+        "memberNumber": "M008",
+        "totalScore": 95,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-22",
+        "taskNumber": "JUL-27",
+        "title": "GNN 股票关系图神经网络",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "德州扑大火🔥",
+        "memberNumber": "M008",
+        "totalScore": 88,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-61",
+        "taskNumber": "JUL-28",
+        "title": "短期收益率均值回归",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Xyy",
+        "memberNumber": "MB-2026-03-021",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-62",
+        "taskNumber": "JUL-29",
+        "title": "巴菲特护城河 & 长期资本回报筛选",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Xyy",
+        "memberNumber": "MB-2026-03-021",
+        "totalScore": 93,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-37",
+        "taskNumber": "JUL-30",
+        "title": "ETF 折溢价套利扫描",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "王哲",
+        "memberNumber": "M013",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-38",
+        "taskNumber": "JUL-31",
+        "title": "彼得林奇 PEG 成长股猎手",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "王哲",
+        "memberNumber": "M013",
+        "totalScore": 91,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-17",
+        "taskNumber": "JUL-33",
+        "title": "RL 组合权重优化",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-18",
+        "taskNumber": "JUL-34",
+        "title": "芒格多元思维模型交叉验证",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "熊出来没",
+        "memberNumber": "M006",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-55",
+        "taskNumber": "JUL-35",
+        "title": "Purged K-Fold + Embargo 时序交叉验证",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-56",
+        "taskNumber": "JUL-36",
+        "title": "TCN 短线时序卷积网络",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Tibo今天按了吗",
+        "memberNumber": "M017",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-34",
+        "taskNumber": "JUL-37",
+        "title": "港美股机构持股集中度",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "🍀Julie🍀",
+        "memberNumber": "M012",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-35",
+        "taskNumber": "JUL-38",
+        "title": "港美股标准化基本面因子面板",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "🍀Julie🍀",
+        "memberNumber": "M012",
+        "totalScore": 85,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-58",
+        "taskNumber": "JUL-39",
+        "title": "LLM + 遗传编程混合 alpha 表达式生成",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "房铎",
+        "memberNumber": "M018",
+        "totalScore": 88,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-59",
+        "taskNumber": "JUL-40",
+        "title": "分钟线 VWAP 偏离交易",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "房铎",
+        "memberNumber": "M018",
+        "totalScore": 74,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-5",
+        "taskNumber": "JUL-41",
+        "title": "达利欧全天候资产配置",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Duzey",
+        "memberNumber": "M004",
+        "totalScore": 75,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-6",
+        "taskNumber": "JUL-42",
+        "title": "西蒙斯风格统计套利配对交易",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Duzey",
+        "memberNumber": "M004",
+        "totalScore": 75,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-69",
+        "taskNumber": "JUL-43",
+        "title": "诉讼仲裁风险追踪",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Jahseh",
+        "memberNumber": "M030",
+        "totalScore": 92,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-66",
+        "taskNumber": "JUL-44",
+        "title": "基金隐含风格透视",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Roland",
+        "memberNumber": "M024",
+        "totalScore": 90,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      },
+      {
+        "id": "legacy-task-20260907-2",
+        "taskNumber": "JUL-45",
+        "title": "A 股除息前后套利",
+        "cohortName": "量枢院二期（2026年7月）",
+        "nickname": "Stephen_",
+        "memberNumber": "M002",
+        "totalScore": 89,
+        "grade": null,
+        "publicationLabel": "2026-07",
+        "fileCount": 1,
+        "url": null,
+        "publishedAt": null,
+        "historical": true
+      }
+    ]
+  },
+  "LSY-03": {
+    "generatedAt": "2026-12-11T04:41:47.347Z",
+    "publication": {
+      "state": "PUBLISHED",
+      "phase": "CLOSED",
+      "phaseLabel": "已结项"
+    },
+    "cohorts": [
+      {
+        "id": "cohort_lsy05_production",
+        "code": "LSY-05",
+        "name": "量枢院五期",
+        "phase": "TOPIC_SELECTION",
+        "phaseLabel": "选题申报中"
+      },
+      {
+        "id": "cohort_lsy04_production",
+        "code": "LSY-04",
+        "name": "量枢院四期",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "cohort_lsy03_production",
+        "code": "LSY-03",
+        "name": "量枢院三期（2026年8月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-2",
+        "code": "LEGACY-2026-02",
+        "name": "量枢院二期（2026年7月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-1",
+        "code": "LEGACY-2026-01",
+        "name": "量枢院一期（2026年5月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    ],
+    "selectedCohortId": "cohort_lsy03_production",
+    "scope": {
+      "cohort": {
+        "id": "cohort_lsy03_production",
+        "code": "LSY-03",
+        "name": "量枢院三期（2026年8月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    },
+    "ranking": [
+      {
+        "rank": 1,
+        "memberNumber": "M016",
+        "nickname": "logan",
+        "bio": null,
+        "points": 265,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 2,
+        "memberNumber": "M005",
+        "nickname": "易斋",
+        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
+        "points": 250,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 3,
+        "memberNumber": "M004",
+        "nickname": "Duzey",
+        "bio": null,
+        "points": 243,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 4,
+        "memberNumber": "M024",
+        "nickname": "Roland",
+        "bio": null,
+        "points": 187,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 5,
+        "memberNumber": "M006",
+        "nickname": "熊出来没",
+        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
+        "points": 182,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 6,
+        "memberNumber": "MB-2026-03-021",
+        "nickname": "Xyy",
+        "bio": null,
+        "points": 94,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 7,
+        "memberNumber": "M015",
+        "nickname": "了不起的阿斗",
+        "bio": "天空没有极限",
+        "points": 89,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 8,
+        "memberNumber": "M008",
+        "nickname": "德州扑大火🔥",
+        "bio": null,
+        "points": 88,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 9,
+        "memberNumber": "M002",
+        "nickname": "Stephen_",
+        "bio": null,
+        "points": 86,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 10,
+        "memberNumber": "MB-2026-03-017",
+        "nickname": "董宏伟",
+        "bio": null,
+        "points": 86,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 11,
+        "memberNumber": "M014",
+        "nickname": "林木茂盛🌳",
+        "bio": "第一届因子大赛收益率榜冠军🏆",
+        "points": 84,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 12,
+        "memberNumber": "M022",
+        "nickname": "甫子君",
+        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
+        "points": 84,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 13,
+        "memberNumber": "MB-2026-03-024",
+        "nickname": "久思",
+        "bio": null,
+        "points": 84,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 14,
+        "memberNumber": "M009",
+        "nickname": "Zenith_dj",
+        "bio": "AI+量化积极探索者",
+        "points": 81,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 15,
+        "memberNumber": "M018",
+        "nickname": "房铎",
+        "bio": null,
+        "points": 77,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 16,
+        "memberNumber": "M010",
+        "nickname": "李其鸿",
+        "bio": "牛来。",
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 17,
+        "memberNumber": "M013",
+        "nickname": "王哲",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 18,
+        "memberNumber": "M017",
+        "nickname": "Tibo今天按了吗",
+        "bio": "Tibo大善人",
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 19,
+        "memberNumber": "M026",
+        "nickname": "Frocir",
+        "bio": "HIT软件工程，腾讯架构师同盟会员",
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 20,
+        "memberNumber": "MB-2026-03-010",
+        "nickname": "裴景峰",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 21,
+        "memberNumber": "MB-2026-03-012",
+        "nickname": "Ö",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 22,
+        "memberNumber": "MB-2026-03-018",
+        "nickname": "Theobald",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 23,
+        "memberNumber": "MB-2026-03-019",
+        "nickname": "没有名字",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      }
+    ],
+    "publications": []
+  },
+  "LSY-04": {
+    "generatedAt": "2026-12-11T04:41:47.448Z",
+    "publication": {
+      "state": "PUBLISHED",
+      "phase": "CLOSED",
+      "phaseLabel": "已结项"
+    },
+    "cohorts": [
+      {
+        "id": "cohort_lsy05_production",
+        "code": "LSY-05",
+        "name": "量枢院五期",
+        "phase": "TOPIC_SELECTION",
+        "phaseLabel": "选题申报中"
+      },
+      {
+        "id": "cohort_lsy04_production",
+        "code": "LSY-04",
+        "name": "量枢院四期",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "cohort_lsy03_production",
+        "code": "LSY-03",
+        "name": "量枢院三期（2026年8月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-2",
+        "code": "LEGACY-2026-02",
+        "name": "量枢院二期（2026年7月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      },
+      {
+        "id": "legacy-members-2026-1",
+        "code": "LEGACY-2026-01",
+        "name": "量枢院一期（2026年5月）",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    ],
+    "selectedCohortId": "cohort_lsy04_production",
+    "scope": {
+      "cohort": {
+        "id": "cohort_lsy04_production",
+        "code": "LSY-04",
+        "name": "量枢院四期",
+        "phase": "CLOSED",
+        "phaseLabel": "已结项"
+      }
+    },
+    "ranking": [
+      {
+        "rank": 1,
+        "memberNumber": "MB-2026-03-010",
+        "nickname": "裴景峰",
+        "bio": null,
+        "points": 171,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 2,
+        "memberNumber": "M030",
+        "nickname": "Jahseh",
+        "bio": null,
+        "points": 163,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 3,
+        "memberNumber": "M024",
+        "nickname": "Roland",
+        "bio": null,
+        "points": 160,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 4,
+        "memberNumber": "M005",
+        "nickname": "易斋",
+        "bio": "因子皆会衰减，唯有自身的执行力与责任心是稳定Alpha。",
+        "points": 158,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 5,
+        "memberNumber": "M004",
+        "nickname": "Duzey",
+        "bio": null,
+        "points": 156,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 6,
+        "memberNumber": "M014",
+        "nickname": "林木茂盛🌳",
+        "bio": "第一届因子大赛收益率榜冠军🏆",
+        "points": 156,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 7,
+        "memberNumber": "M022",
+        "nickname": "甫子君",
+        "bio": "自己才是最大的风险，在概率中下注；在结果中保持平静，在时间中享受复利。",
+        "points": 147,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 8,
+        "memberNumber": "M016",
+        "nickname": "logan",
+        "bio": null,
+        "points": 138,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 9,
+        "memberNumber": "M015",
+        "nickname": "了不起的阿斗",
+        "bio": "天空没有极限",
+        "points": 135,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 10,
+        "memberNumber": "M009",
+        "nickname": "Zenith_dj",
+        "bio": "AI+量化积极探索者",
+        "points": 119,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 11,
+        "memberNumber": "M010",
+        "nickname": "李其鸿",
+        "bio": "牛来。",
+        "points": 114,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 12,
+        "memberNumber": "M008",
+        "nickname": "德州扑大火🔥",
+        "bio": null,
+        "points": 112,
+        "scoredResultCount": 3,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 13,
+        "memberNumber": "M006",
+        "nickname": "熊出来没",
+        "bio": "过去种种譬如昨日死，未来种种譬如今日生；行情是过去，Agent是未来！",
+        "points": 111,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "BUILDER_I",
+          "name": "建设者 I",
+          "threshold": 600
+        }
+      },
+      {
+        "rank": 14,
+        "memberNumber": "M018",
+        "nickname": "房铎",
+        "bio": null,
+        "points": 72,
+        "scoredResultCount": 2,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 15,
+        "memberNumber": "M002",
+        "nickname": "Stephen_",
+        "bio": null,
+        "points": 59,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 16,
+        "memberNumber": "MB-2026-03-021",
+        "nickname": "Xyy",
+        "bio": null,
+        "points": 54,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 17,
+        "memberNumber": "M011",
+        "nickname": "直方大利",
+        "bio": "山，刺破青天锷未残，天欲堕，赖以拄其间。",
+        "points": 51,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 18,
+        "memberNumber": "M026",
+        "nickname": "Frocir",
+        "bio": "HIT软件工程，腾讯架构师同盟会员",
+        "points": 44,
+        "scoredResultCount": 1,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 19,
+        "memberNumber": "M012",
+        "nickname": "🍀Julie🍀",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 20,
+        "memberNumber": "M013",
+        "nickname": "王哲",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_I",
+          "name": "探索者 I",
+          "threshold": 100
+        }
+      },
+      {
+        "rank": 21,
+        "memberNumber": "M017",
+        "nickname": "Tibo今天按了吗",
+        "bio": "Tibo大善人",
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "EXPLORER_II",
+          "name": "探索者 II",
+          "threshold": 300
+        }
+      },
+      {
+        "rank": 22,
+        "memberNumber": "MB-2026-03-012",
+        "nickname": "Ö",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 23,
+        "memberNumber": "MB-2026-03-017",
+        "nickname": "董宏伟",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 24,
+        "memberNumber": "MB-2026-03-018",
+        "nickname": "Theobald",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 25,
+        "memberNumber": "MB-2026-03-019",
+        "nickname": "没有名字",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      },
+      {
+        "rank": 26,
+        "memberNumber": "MB-2026-03-024",
+        "nickname": "久思",
+        "bio": null,
+        "points": 0,
+        "scoredResultCount": 0,
+        "achievement": {
+          "code": "START",
+          "name": "新芽",
+          "threshold": 0
+        }
+      }
+    ],
+    "publications": []
+  }
+}

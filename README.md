@@ -2,6 +2,7 @@
 
 > **量枢院（[lsy.quant789.com](https://lsy.quant789.com/)）往期量化 Skill & Agent 总归档与公开荣誉榜** · 隶属于 [QuantSkills](https://github.com/quantskills) 开源量化社区
 
+[![Showcase](https://img.shields.io/badge/在线策略展厅-QuantStudio%20%7C%20EVO%20%7C%20QUBE-0e6ba8)](https://quantskills.github.io/LiangShuYuan/)
 [![Org](https://img.shields.io/badge/Org-QuantSkills-1f6feb)](https://github.com/orgs/quantskills/repositories)
 [![Honors](https://img.shields.io/badge/公开荣誉榜-lsy.quant789.com%2Fhonors-f59e0b)](https://lsy.quant789.com/honors)
 [![Cohorts](https://img.shields.io/badge/覆盖期次-1～4期（共122项Skill）-10b981)](#往期-skill-总目录)
@@ -25,7 +26,7 @@
 - **补齐全部未公开/未建仓 Skill**：尚未在组织建仓的 **37 项**往期 Skill/Agent 成果，以及原位于组织 `PRIVATE` 仓库的 **11 项**成果，共 **48 项**经安全脱敏与大体积缓存瘦身后统一收录于本仓库 [`skills/`](./skills/) 目录（按 `phase-01` ～ `phase-04` 分期组织）。
 - **严格安全与合规边界**：入库前已完成全量源码脱敏与密钥扫描（剔除 `.env`、硬编码凭据、本地 IDE/缓存及超限视频/原始行情缓存），纯研究与教育用途，不构成投资建议。详细口径与清洗记录见 [`docs/COHORT_ARCHIVE_NOTES.md`](./docs/COHORT_ARCHIVE_NOTES.md)。
 
-**快速导航**：[🏆 公开荣誉榜](#公开荣誉榜) · [📚 往期 Skill 总目录](#往期-skill-总目录) · [📁 仓库结构](#仓库结构) · [📄 归档与清洗说明](./docs/COHORT_ARCHIVE_NOTES.md) · [🌐 量枢院官网](https://lsy.quant789.com/) · [🧭 QuantSkills 全景导航](https://github.com/quantskills/quantskills)
+**快速导航**：[🌐 三平台可跑通策略展厅（不含源码）](https://quantskills.github.io/LiangShuYuan/) · [🏆 公开荣誉榜](#公开荣誉榜) · [📚 往期 Skill 总目录](#往期-skill-总目录) · [📁 仓库结构](#仓库结构) · [📄 归档与清洗说明](./docs/COHORT_ARCHIVE_NOTES.md) · [🧭 QuantSkills 全景导航](https://github.com/quantskills/quantskills)
 
 ---
 
@@ -378,11 +379,20 @@
 ```text
 LiangShuYuan/
 ├── README.md                       # 公开荣誉榜 + 1～4 期 122 项 Skill 全景目录
+├── .github/workflows/
+│   └── deploy-pages.yml            # GitHub Pages 自动部署工作流
+├── site/                           # 三平台（QuantStudio / EVO / QUBE）可跑通策略展厅网页（不含源码）
+│   ├── index.html                  # 展厅主页面（实测策略矩阵 + 公开荣誉榜双视图）
+│   ├── styles.css
+│   ├── app.js
+│   └── data/
+│       ├── strategies.json         # 1～4 期 133 项三平台实测跑通策略公开档案（无源码）
+│       └── honors.json             # 公开荣誉榜快照
 ├── data/
 │   ├── honors.json                 # 同步自 https://lsy.quant789.com/api/v1/honors 的公开荣誉快照
 │   └── catalog.json                # 1～4 期全部 122 项 Skill 结构化元数据清单
 ├── scripts/
-│   └── sync_honors.py              # 一键刷新公开荣誉榜（零第三方依赖）
+│   └── sync_honors.py              # 一键刷新公开荣誉榜（同步更新 README.md 与 site/data/honors.json）
 ├── docs/
 │   └── COHORT_ARCHIVE_NOTES.md     # 已入组织清单对照、排除口径与脱敏瘦身说明
 └── skills/

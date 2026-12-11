@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>量枢院 · 三平台可跑通策略展厅（QuantStudio / EVO / QUBE）</title>
+  <meta name="description" content="量枢院（lsy.quant789.com）往期 1～4 期在 QuantStudio、EVO、QUBE 三大平台上实测跑通的量化策略档案展厅与公开荣誉榜（不含源码）。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#strategies" id="brandLink" aria-label="量枢院策略实测展厅">
+        <span class="brand-mark" aria-hidden="true">LSY</span>
+        <span class="brand-text">
+          <strong>量枢院 · 策略实测展厅</strong>
+          <small>Verified Strategy Atlas · QuantStudio / EVO / QUBE</small>
+        </span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="主视图切换">
+        <button type="button" class="nav-tab is-active" data-view="strategies" aria-pressed="true">
+          实测策略矩阵 <span class="tab-count" id="navStrategyCount">133</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="honors" aria-pressed="false">
+          公开荣誉榜 <span class="tab-count" id="navHonorsCount">28</span>
+        </button>
+      </nav>
+
+      <div class="topbar-meta">
+        <span class="policy-pill" title="本页面仅公开策略逻辑摘要、实测验证结论与适用边界，不含任何源码或下载链接">
+          <span class="dot" aria-hidden="true"></span>不含源码 · 仅展示实测档案
+        </span>
+        <a class="ext-link" href="https://lsy.quant789.com/honors" target="_blank" rel="noopener noreferrer">
+          量枢院官网 ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ==================== VIEW 1: STRATEGIES ==================== -->
+    <section id="viewStrategies" class="view-section">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-head">
+            <div class="hero-copy">
+              <div class="eyebrow">LIANGSHUYUAN · COHORTS 1–4 VERIFIED LEDGER</div>
+              <h1>三平台可跑通量化策略档案</h1>
+              <p class="hero-lead">
+                收录量枢院 1～4 期在 <strong>QuantStudio</strong>、<strong>EVO</strong> 与 <strong>QUBE</strong> 平台上经过实测验收通过的策略研究与交易工具。
+                每条条目均公开核心思路、平台验证方式与适用边界，<strong>不包含任何策略源码或附件下载</strong>。
+              </p>
+            </div>
+            <div class="hero-summary" id="heroSummary">
+              <div class="metric-box">
+                <span class="metric-label">累计实测通过</span>
+                <strong class="metric-value mono" id="statTotal">—</strong>
+                <span class="metric-sub">覆盖量枢院 1～4 期</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">S / A 级策略</span>
+                <strong class="metric-value mono" id="statTopGrade">—</strong>
+                <span class="metric-sub">80 分及以上评级</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">最近同步</span>
+                <strong class="metric-value mono" id="statUpdated">—</strong>
+                <span class="metric-sub">生产库实测口径</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Signature Component: Tri-Engine Verification Switcher -->
+          <div class="engine-grid" role="tablist" aria-label="按运行平台筛选">
+            <button type="button" class="engine-card is-active" data-platform="ALL" role="tab" aria-selected="true">
+              <div class="engine-top">
+                <span class="engine-badge badge-all">ALL ENGINES</span>
+                <span class="engine-count mono" id="cntAll">133</span>
+              </div>
+              <div class="engine-title">全部运行平台</div>
+              <p class="engine-desc">跨三引擎统一检索 1～4 期全部实测通过策略与研究工具。</p>
+            </button>
+
+            <button type="button" class="engine-card" data-platform="QuantStudio" role="tab" aria-selected="false">
+              <div class="engine-top">
+                <span class="engine-badge badge-qs">QuantStudio</span>
+                <span class="engine-count mono" id="cntQS">108</span>
+              </div>
+              <div class="engine-title">QuantStudio 工作台</div>
+              <p class="engine-desc">本地 AI 量化工作台策略与交易助手（含 3～4 期实测 42 项及 1～2 期共创 66 项）。</p>
+            </button>
+
+            <button type="button" class="engine-card" data-platform="EVO" role="tab" aria-selected="false">
+              <div class="engine-top">
+                <span class="engine-badge badge-evo">EVO</span>
+                <span class="engine-count mono" id="cntEVO">20</span>
+              </div>
+              <div class="engine-title">EVO 演化研究引擎</div>
+              <p class="engine-desc">AI 策略自动演化、红队失效检验、动态资金分配与成本失效边界实测策略。</p>
+            </button>
+
+            <button type="button" class="engine-card" data-platform="QUBE" role="tab" aria-selected="false">
+              <div class="engine-top">
+                <span class="engine-badge badge-qube">QUBE</span>
+                <span class="engine-count mono" id="cntQUBE">5</span>
+              </div>
+              <div class="engine-title">QUBE 原生回测仿真</div>
+              <p class="engine-desc">原生策略回测与仿真模块（三期 5 项通过；五期已增开 20 道新题待结期）。</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter & Search Controls -->
+      <section class="controls-bar" aria-label="筛选与搜索策略">
+        <div class="container controls-inner">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <input id="searchInput" type="search" placeholder="搜索策略标题、题号、逻辑关键词、实测结论（如：CTA、基差、红队、QUBE）…" autocomplete="off" />
+          </div>
+
+          <div class="filter-row">
+            <div class="cohort-pills" id="cohortPills" role="group" aria-label="按期次筛选">
+              <button type="button" class="pill is-active" data-cohort="ALL">全部期次</button>
+              <button type="button" class="pill" data-cohort="LSY-04">四期</button>
+              <button type="button" class="pill" data-cohort="LSY-03">三期</button>
+              <button type="button" class="pill" data-cohort="LEGACY-2026-02">二期</button>
+              <button type="button" class="pill" data-cohort="LEGACY-2026-01">一期</button>
+            </div>
+
+            <div class="select-group">
+              <label class="sr-only" for="domainSelect">按研究领域筛选</label>
+              <select id="domainSelect">
+                <option value="ALL">全部研究领域</option>
+              </select>
+
+              <label class="sr-only" for="gradeSelect">按评分等级筛选</label>
+              <select id="gradeSelect">
+                <option value="ALL">全部评级</option>
+                <option value="SA">仅 S / A 级（≥80分）</option>
+                <option value="B">B 级（70–79分）</option>
+                <option value="C">C 级及其他</option>
+              </select>
+
+              <label class="sr-only" for="sortSelect">排序方式</label>
+              <select id="sortSelect">
+                <option value="cohort_desc">最新期次优先</option>
+                <option value="score_desc">评分从高到低</option>
+                <option value="code_asc">按题号排序</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="result-bar">
+            <div class="result-meta" id="resultMeta">正在加载策略档案…</div>
+            <button type="button" class="reset-btn" id="resetBtn" hidden>重置全部筛选</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Strategy Grid -->
+      <section class="catalog-section">
+        <div class="container">
+          <div id="platformBanner" class="platform-banner" hidden></div>
+          <div id="strategyGrid" class="strategy-grid" aria-live="polite"></div>
+          <div id="emptyState" class="empty-state" hidden>
+            <p class="empty-title">当前筛选条件下没有匹配的策略</p>
+            <p class="empty-sub">可尝试清空关键词或切换到“全部运行平台 / 全部期次”。</p>
+            <button type="button" class="btn-primary" id="emptyResetBtn">恢复全部展示</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Phase 5 Upcoming Strip -->
+      <section class="upcoming-strip">
+        <div class="container">
+          <div class="upcoming-box">
+            <div class="upcoming-left">
+              <span class="upcoming-tag">NEXT COHORT · LSY-05</span>
+              <h2>量枢院五期（2026年12月）三平台新策略即将启动</h2>
+              <p>五期已同步开放 QuantStudio（40 题）、EVO（20 题）与 QUBE（20 题）三大原生赛道，将于 2026-12-17 正式开工。结期验收通过后将同步更新至本展厅。</p>
+            </div>
+            <div class="upcoming-stats">
+              <div class="up-pill up-qs"><span>QuantStudio</span><strong class="mono">40 题 · 25 已认领</strong></div>
+              <div class="up-pill up-evo"><span>EVO</span><strong class="mono">20 题 · 11 已认领</strong></div>
+              <div class="up-pill up-qube"><span>QUBE</span><strong class="mono">20 题 · 11 已认领</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 2: HONORS ==================== -->
+    <section id="viewHonors" class="view-section" hidden>
+      <section class="hero hero-honors">
+        <div class="container">
+          <div class="hero-head">
+            <div class="hero-copy">
+              <div class="eyebrow">PUBLIC HONORS · LIVE SNAPSHOT</div>
+              <h1>量枢院公开荣誉榜</h1>
+              <p class="hero-lead">
+                与 <a href="https://lsy.quant789.com/honors" target="_blank" rel="noopener noreferrer">lsy.quant789.com/honors</a> 保持同一公开脱敏口径，
+                仅展示已授权公开荣誉的在院成员累计积分与 1～4 期分期成绩。
+              </p>
+            </div>
+            <div class="hero-summary">
+              <div class="metric-box">
+                <span class="metric-label">公开上榜成员</span>
+                <strong class="metric-value mono" id="honorsMembers">—</strong>
+                <span class="metric-sub">已授权公开荣誉</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">累计公开积分</span>
+                <strong class="metric-value mono" id="honorsPoints">—</strong>
+                <span class="metric-sub">跨期累计结算</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">计分成果总数</span>
+                <strong class="metric-value mono" id="honorsResults">—</strong>
+                <span class="metric-sub" id="honorsDate">快照同步</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="honors-tabs" id="honorsTabs" role="tablist" aria-label="按期次切换荣誉榜">
+            <button type="button" class="pill is-active" data-honors-scope="overall">累计总榜</button>
+            <button type="button" class="pill" data-honors-scope="LSY-04">四期榜</button>
+            <button type="button" class="pill" data-honors-scope="LSY-03">三期榜</button>
+            <button type="button" class="pill" data-honors-scope="LEGACY-2026-02">二期榜</button>
+            <button type="button" class="pill" data-honors-scope="LEGACY-2026-01">一期榜</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="honors-body">
+        <div class="container">
+          <div id="honorsPodium" class="podium-grid"></div>
+          <div class="table-card">
+            <table class="honors-table">
+              <thead>
+                <tr>
+                  <th class="col-rank">排名</th>
+                  <th>成员昵称</th>
+                  <th>编号</th>
+                  <th id="thAchievement">成就等级</th>
+                  <th class="col-num">积分</th>
+                  <th class="col-num">计分成果</th>
+                  <th id="thBio">个人宣言</th>
+                </tr>
+              </thead>
+              <tbody id="honorsTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- ==================== STRATEGY DOSSIER DRAWER ==================== -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="strategyDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-header">
+      <div class="drawer-badges" id="drawerBadges"></div>
+      <div class="drawer-actions">
+        <button type="button" class="icon-btn" id="drawerPrev" title="上一条 (←)" aria-label="上一条">←</button>
+        <button type="button" class="icon-btn" id="drawerNext" title="下一条 (→)" aria-label="下一条">→</button>
+        <button type="button" class="icon-btn close-btn" id="drawerClose" title="关闭 (Esc)" aria-label="关闭">✕</button>
+      </div>
+    </div>
+    <div class="drawer-content" id="drawerContent"></div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>量枢院 · LiangShuYuan Verified Strategy Atlas</strong>
+        <p>本页面展示的策略均来自量枢院社区共创与平台实测验收记录，仅用于量化研究方法与能力边界展示，<strong>不含源码，不构成任何投资建议或收益承诺</strong>。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://lsy.quant789.com/honors" target="_blank" rel="noopener noreferrer">量枢院荣誉榜</a>
+        <a href="https://github.com/quantskills" target="_blank" rel="noopener noreferrer">QuantSkills 组织</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

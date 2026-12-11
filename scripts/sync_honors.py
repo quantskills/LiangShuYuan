@@ -9,6 +9,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "honors.json"
+SITE_DATA_FILE = ROOT / "site" / "data" / "honors.json"
 README_FILE = ROOT / "README.md"
 
 ENDPOINTS = {
@@ -124,7 +125,10 @@ def update_readme(honors: dict) -> None:
 
 def main() -> None:
     honors = fetch_honors()
-    DATA_FILE.write_text(json.dumps(honors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    serialized = json.dumps(honors, ensure_ascii=False, indent=2) + "\n"
+    DATA_FILE.write_text(serialized, encoding="utf-8")
+    if SITE_DATA_FILE.parent.exists():
+        SITE_DATA_FILE.write_text(serialized, encoding="utf-8")
     update_readme(honors)
     print(f"Synced honors successfully: overall={len(honors['overall']['ranking'])} members.")
 
