@@ -193,26 +193,6 @@ main { flex: 1; }
   gap: 12px;
 }
 
-.policy-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--ok);
-  background: var(--ok-soft);
-  border: 1px solid #bbf7d0;
-  padding: 5px 10px;
-  border-radius: 999px;
-}
-
-.policy-pill .dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--ok);
-}
-
 .ext-link {
   font-size: 13px;
   font-weight: 600;

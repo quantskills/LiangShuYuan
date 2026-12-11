@@ -1,5 +1,0 @@
-PTA 2026 样本外｜执行到期处理复核。冻结规则复跑识别到 6 月 FOMC 持有组的 TA2608 看跌期权在原成交量约束下持至到期。已保留严格执行失败日志。请在本 QuantStudio 会话使用 Bash 原样执行以下命令。期货和期权信号、正常成交参数不变，补充情景按到期实际结算和行权后 PandaData 日盘开盘核算，另输出均正常退出的配对结果。保留原始输出和退出状态。
-
-cd /Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/pta/pta-advanced-iv-oos-2026-20261112 && (PYTHONDONTWRITEBYTECODE=1 python3 receipts.py /Users/dmiwu/.dsh-quantstudio/sessions/--Users-dmiwu-Documents-QuantSkills--/session-7e909cbb-f0a0-44fc-b2be-e3a3621fb44e/session.jsonl.zstd && PYTHONDONTWRITEBYTECODE=1 python3 run_oos.py && python3 verify.py) > out/run.log 2>&1; rc=$?; cat out/run.log; exit $rc
-
-请保留 PTA_2026_OOS_OK 和 PTA_2026_AUDIT_OK 或原始异常。

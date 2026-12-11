@@ -1,3 +1,0 @@
-interface:
-  display_name: "Announcement Scoring"
-  short_description: "Score A-share announcements as bullish/bearish with rule + LLM channels."

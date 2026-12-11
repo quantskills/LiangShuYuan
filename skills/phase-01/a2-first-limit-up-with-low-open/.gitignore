@@ -1,7 +1,0 @@
-# Python cache files
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-接口文档.md
-Alpha因子开发与生产规则.md

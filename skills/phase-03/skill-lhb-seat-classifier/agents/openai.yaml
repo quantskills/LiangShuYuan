@@ -1,3 +1,0 @@
-interface:
-  display_name: "LHB Seat Classifier"
-  short_description: "Identify dragon-tiger list seats as institution vs famous hot-money, and backtest seat-nature → future returns."

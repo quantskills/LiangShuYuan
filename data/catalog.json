@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2026-12-11T04:23:54Z",
+  "generatedAt": "2026-12-11T06:09:55Z",
   "summary": {
     "cohortsCovered": 4,
     "totalSkills": 122,
-    "linkedPublicOrgRepos": 74,
-    "archivedInRepoTotal": 48,
-    "archivedFromPrivateOrg": 11,
-    "archivedUnpublished": 37,
+    "totalExternalRepos": 123,
+    "publicExternalRepos": 122,
+    "privateExternalRepos": 1,
+    "newlyPublishedPublicRepos": 37,
+    "openedFromPrivateRepos": 10,
+    "existingPublicReposUpdated": 75,
     "excludedNonSkillOrHeavyEvo": 11
   },
   "items": [
@@ -20,16 +22,14 @@
       "author": "Duzey",
       "score": 86,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-a1-lhb-tracking",
           "url": "https://github.com/quantskills/skill-a1-lhb-tracking",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-a1-lhb-tracking"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -41,16 +41,14 @@
       "author": "林木茂盛🌳",
       "score": 70,
       "grade": null,
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-01/a2-first-limit-up-with-low-open",
       "orgRepos": [
         {
           "name": "alpha-a2-first-limit-up-with-low-open",
           "url": "https://github.com/quantskills/alpha-a2-first-limit-up-with-low-open",
-          "visibility": "PRIVATE"
+          "visibility": "PRIVATE",
+          "origin": "keep_private_add_badge"
         }
-      ],
-      "upstreamUrl": null
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -62,16 +60,14 @@
       "author": "了不起的阿斗",
       "score": 65,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-alpha-a3-streak-leader-relay",
           "url": "https://github.com/quantskills/skill-alpha-a3-streak-leader-relay",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-alpha-a3-streak-leader-relay"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -83,10 +79,14 @@
       "author": "王哲",
       "score": 80,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-01/a5-limitup-reopen-alpha",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-a5-limitup-reopen-alpha",
+          "url": "https://github.com/quantskills/skill-lsy-a5-limitup-reopen-alpha",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -98,16 +98,14 @@
       "author": "Zenith_dj",
       "score": 80,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-alpha-a06-hotmoney-reversal",
           "url": "https://github.com/quantskills/skill-alpha-a06-hotmoney-reversal",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-alpha-a06-hotmoney-reversal"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -119,10 +117,14 @@
       "author": "春和景明",
       "score": 63,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-01/a7-concept-heat-factor",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-a7-concept-heat-factor",
+          "url": "https://github.com/quantskills/skill-lsy-a7-concept-heat-factor",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -134,10 +136,14 @@
       "author": "ELVES郭建林",
       "score": 63,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-01/a8-overnight-call-auction",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-a8-overnight-call-auction",
+          "url": "https://github.com/quantskills/skill-lsy-a8-overnight-call-auction",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -149,16 +155,14 @@
       "author": "房铎",
       "score": 80,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-trade-review",
           "url": "https://github.com/quantskills/skill-trade-review",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-trade-review"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -170,16 +174,14 @@
       "author": "李其鸿",
       "score": 61,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-news-sentiment-analyst",
           "url": "https://github.com/quantskills/skill-news-sentiment-analyst",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-news-sentiment-analyst"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -191,16 +193,14 @@
       "author": "了不起的阿斗",
       "score": 80,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-b6-limitup-pool",
           "url": "https://github.com/quantskills/skill-b6-limitup-pool",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-b6-limitup-pool"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -212,16 +212,14 @@
       "author": "了不起的阿斗",
       "score": 65,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-b7-lhb-monitor",
           "url": "https://github.com/quantskills/skill-b7-lhb-monitor",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-b7-lhb-monitor"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -233,16 +231,14 @@
       "author": "Zenith_dj",
       "score": 91,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-build-b10-factor-evaluation",
           "url": "https://github.com/quantskills/skill-build-b10-factor-evaluation",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-build-b10-factor-evaluation"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -254,16 +250,14 @@
       "author": "德州扑大火🔥",
       "score": null,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-b11-auto-stop-loss-take-profit",
           "url": "https://github.com/quantskills/skill-b11-auto-stop-loss-take-profit",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-b11-auto-stop-loss-take-profit"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -275,16 +269,14 @@
       "author": "德州扑大火🔥",
       "score": 79,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-b12-intraday-position-manager",
           "url": "https://github.com/quantskills/skill-b12-intraday-position-manager",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-b12-intraday-position-manager"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -296,16 +288,14 @@
       "author": "直方大利",
       "score": 70,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-alpha-f1-position-change",
           "url": "https://github.com/quantskills/skill-alpha-f1-position-change",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f1-position-change"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -317,16 +307,14 @@
       "author": "Stephen_",
       "score": 89,
       "grade": null,
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-01/f2-seat-long-short-disagreement",
       "orgRepos": [
         {
           "name": "alpha-f001-seat-long-short-disagreement",
           "url": "https://github.com/quantskills/alpha-f001-seat-long-short-disagreement",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": null
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -338,16 +326,14 @@
       "author": "Tibo今天按了吗",
       "score": 72,
       "grade": null,
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-01/f4-oi-price-divergence",
       "orgRepos": [
         {
           "name": "alpha-f4-oipd",
           "url": "https://github.com/quantskills/alpha-f4-oipd",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": null
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -359,16 +345,14 @@
       "author": "熊出来没",
       "score": 91,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-alpha-f5-member-position-concentration",
           "url": "https://github.com/quantskills/skill-alpha-f5-member-position-concentration",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f5-member-position-concentration"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -380,16 +364,14 @@
       "author": "熊出来没",
       "score": 77,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-alpha-f6-family-position-reverse",
           "url": "https://github.com/quantskills/skill-alpha-f6-family-position-reverse",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f6-family-position-reverse"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -401,16 +383,14 @@
       "author": "🍀Julie🍀",
       "score": 75,
       "grade": null,
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-01/f7-broker-pool-consensus",
       "orgRepos": [
         {
           "name": "F7_Lei",
           "url": "https://github.com/quantskills/F7_Lei",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": null
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -422,16 +402,14 @@
       "author": "熊出来没",
       "score": 82,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-alpha-f8-family-main-divergence",
           "url": "https://github.com/quantskills/skill-alpha-f8-family-main-divergence",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-alpha-f8-family-main-divergence"
+      ]
     },
     {
       "cohort": "LEGACY-2026-01",
@@ -443,16 +421,14 @@
       "author": "Tibo今天按了吗",
       "score": 60,
       "grade": null,
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-01/f11-seat-ensemble",
       "orgRepos": [
         {
           "name": "alpha-f11-seat-ensemble",
           "url": "https://github.com/quantskills/alpha-f11-seat-ensemble",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": null
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -464,16 +440,14 @@
       "author": "易斋",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-earnings-surprise-hunter",
           "url": "https://github.com/quantskills/agent-earnings-surprise-hunter",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-earnings-surprise-hunter"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -485,16 +459,14 @@
       "author": "易斋",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-corporate-governance-scanner",
           "url": "https://github.com/quantskills/agent-corporate-governance-scanner",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-corporate-governance-scanner"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -506,21 +478,20 @@
       "author": "易斋",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-graham-netnet-screener",
           "url": "https://github.com/quantskills/skill-graham-netnet-screener",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         },
         {
           "name": "skill-alpha-ncav-graham",
           "url": "https://github.com/quantskills/skill-alpha-ncav-graham",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-graham-netnet-screener"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -532,16 +503,14 @@
       "author": "易斋",
       "score": 79,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-templeton-global-contrarian",
           "url": "https://github.com/quantskills/skill-templeton-global-contrarian",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-templeton-global-contrarian"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -553,16 +522,14 @@
       "author": "易斋",
       "score": 79,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-a-share-placement-discount-alpha",
           "url": "https://github.com/quantskills/skill-a-share-placement-discount-alpha",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-a-share-placement-discount-alpha"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -574,10 +541,14 @@
       "author": "logan",
       "score": 95,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-related-party-transaction-audit",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-related-party-transaction-audit",
+          "url": "https://github.com/quantskills/skill-related-party-transaction-audit",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -589,10 +560,14 @@
       "author": "logan",
       "score": 92,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-equity-nature-mapper",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-equity-nature-mapper",
+          "url": "https://github.com/quantskills/skill-equity-nature-mapper",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -604,10 +579,14 @@
       "author": "logan",
       "score": 95,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-disclosure-calendar",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-disclosure-calendar",
+          "url": "https://github.com/quantskills/skill-disclosure-calendar",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -619,16 +598,14 @@
       "author": "林木茂盛🌳",
       "score": 92,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-etf-flow-radar",
           "url": "https://github.com/quantskills/skill-etf-flow-radar",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-etf-flow-radar"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -640,16 +617,14 @@
       "author": "林木茂盛🌳",
       "score": 92,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-dl-autoencoder-anomaly",
           "url": "https://github.com/quantskills/skill-dl-autoencoder-anomaly",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-dl-autoencoder-anomaly"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -661,16 +636,14 @@
       "author": "林木茂盛🌳",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-portfolio-blacklitterman",
           "url": "https://github.com/quantskills/skill-portfolio-blacklitterman",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-portfolio-blacklitterman"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -682,16 +655,14 @@
       "author": "了不起的阿斗",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-equity-placard-watchlist",
           "url": "https://github.com/quantskills/skill-equity-placard-watchlist",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-equity-placard-watchlist"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -699,20 +670,18 @@
       "phaseDir": "phase-02",
       "taskNumber": "JUL-13",
       "board": "Skill",
-      "title": "财报 / 公告 RAG 问答系统 ⚠️",
+      "title": "财报 / 公告 RAG 问答系统",
       "author": "了不起的阿斗",
       "score": 93,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-llm-rag-financial-qa",
           "url": "https://github.com/quantskills/skill-llm-rag-financial-qa",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-llm-rag-financial-qa"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -724,16 +693,14 @@
       "author": "了不起的阿斗",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-soros-reflexivity-detector",
           "url": "https://github.com/quantskills/skill-soros-reflexivity-detector",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-soros-reflexivity-detector"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -745,16 +712,14 @@
       "author": "甫子君",
       "score": 88,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-guarantee-risk-scan",
           "url": "https://github.com/quantskills/skill-guarantee-risk-scan",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-guarantee-risk-scan"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -766,16 +731,14 @@
       "author": "甫子君",
       "score": 80,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-material-contract-alpha",
           "url": "https://github.com/quantskills/skill-material-contract-alpha",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-material-contract-alpha"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -787,16 +750,14 @@
       "author": "甫子君",
       "score": 80,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-csrc-approval-pipeline",
           "url": "https://github.com/quantskills/skill-csrc-approval-pipeline",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-csrc-approval-pipeline"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -808,16 +769,14 @@
       "author": "直方大利",
       "score": 100,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-portfolio-risk-parity",
           "url": "https://github.com/quantskills/skill-portfolio-risk-parity",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-portfolio-risk-parity"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -829,16 +788,14 @@
       "author": "直方大利",
       "score": 94,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-portfolio-cvar-optim",
           "url": "https://github.com/quantskills/skill-portfolio-cvar-optim",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-portfolio-cvar-optim"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -850,16 +807,14 @@
       "author": "Zenith_dj",
       "score": 93,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-buffett-moat-screener",
           "url": "https://github.com/quantskills/skill-buffett-moat-screener",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-buffett-moat-screener"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -871,16 +826,14 @@
       "author": "Zenith_dj",
       "score": 95,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-klarman-special-situations",
           "url": "https://github.com/quantskills/skill-klarman-special-situations",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-klarman-special-situations"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -892,10 +845,14 @@
       "author": "李其鸿",
       "score": 90,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-fund-category-overview",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-fund-category-overview",
+          "url": "https://github.com/quantskills/skill-fund-category-overview",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -907,10 +864,14 @@
       "author": "李其鸿",
       "score": 95,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-preferred-stock-monitor",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-preferred-stock-monitor",
+          "url": "https://github.com/quantskills/skill-preferred-stock-monitor",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -922,16 +883,14 @@
       "author": "Frocir",
       "score": 92,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-macro-driven-rotation",
           "url": "https://github.com/quantskills/agent-macro-driven-rotation",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-macro-driven-rotation"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -943,16 +902,14 @@
       "author": "Frocir",
       "score": 93,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-alpha-portfolio-guardian",
           "url": "https://github.com/quantskills/agent-alpha-portfolio-guardian",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-alpha-portfolio-guardian"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -964,16 +921,14 @@
       "author": "德州扑大火🔥",
       "score": 95,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-audit-opinion-scanner",
           "url": "https://github.com/quantskills/skill-audit-opinion-scanner",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-audit-opinion-scanner"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -985,16 +940,14 @@
       "author": "德州扑大火🔥",
       "score": 88,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-dl-gnn-stock-graph",
           "url": "https://github.com/quantskills/skill-dl-gnn-stock-graph",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-dl-gnn-stock-graph"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1006,16 +959,14 @@
       "author": "Xyy",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-shortterm-mean-reversal",
           "url": "https://github.com/quantskills/skill-shortterm-mean-reversal",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-shortterm-mean-reversal"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1027,16 +978,14 @@
       "author": "Xyy",
       "score": 93,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-buffett-moat-screener-lavine-version",
           "url": "https://github.com/quantskills/skill-buffett-moat-screener-lavine-version",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-buffett-moat-screener-lavine-version"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1048,10 +997,14 @@
       "author": "王哲",
       "score": 91,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-etf-premium-scan",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-etf-premium-scan",
+          "url": "https://github.com/quantskills/skill-etf-premium-scan",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1063,10 +1016,14 @@
       "author": "王哲",
       "score": 91,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-lynch-peg-hunter",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lynch-peg-hunter",
+          "url": "https://github.com/quantskills/skill-lynch-peg-hunter",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1078,16 +1035,14 @@
       "author": "熊出来没",
       "score": 85,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-rl-portfolio-allocator",
           "url": "https://github.com/quantskills/skill-rl-portfolio-allocator",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-rl-portfolio-allocator"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1099,16 +1054,14 @@
       "author": "熊出来没",
       "score": 92,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-munger-mental-model",
           "url": "https://github.com/quantskills/skill-munger-mental-model",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-munger-mental-model"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1120,16 +1073,14 @@
       "author": "Tibo今天按了吗",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-ml-purged-cv",
           "url": "https://github.com/quantskills/skill-ml-purged-cv",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-ml-purged-cv"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1141,16 +1092,14 @@
       "author": "Tibo今天按了吗",
       "score": 85,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-dl-tcn-shortterm",
           "url": "https://github.com/quantskills/skill-dl-tcn-shortterm",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-dl-tcn-shortterm"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1162,16 +1111,14 @@
       "author": "🍀Julie🍀",
       "score": 85,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-hk-us-institutional-concentration",
           "url": "https://github.com/quantskills/skill-hk-us-institutional-concentration",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-hk-us-institutional-concentration"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1183,16 +1130,14 @@
       "author": "🍀Julie🍀",
       "score": 85,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-hk-us-fundamental-factor",
           "url": "https://github.com/quantskills/skill-hk-us-fundamental-factor",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-hk-us-fundamental-factor"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1204,16 +1149,14 @@
       "author": "房铎",
       "score": 88,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-llm-alpha-generator",
           "url": "https://github.com/quantskills/skill-llm-alpha-generator",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-llm-alpha-generator"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1225,16 +1168,14 @@
       "author": "房铎",
       "score": 74,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-microstructure-vwap-deviation",
           "url": "https://github.com/quantskills/skill-microstructure-vwap-deviation",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-microstructure-vwap-deviation"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1246,16 +1187,14 @@
       "author": "Duzey",
       "score": 75,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-dalio-all-weather",
           "url": "https://github.com/quantskills/skill-dalio-all-weather",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-dalio-all-weather"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1267,16 +1206,14 @@
       "author": "Duzey",
       "score": 75,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-simons-pairs-trading",
           "url": "https://github.com/quantskills/skill-simons-pairs-trading",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-simons-pairs-trading"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1288,10 +1225,14 @@
       "author": "Jahseh",
       "score": 92,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-litigation-arbitration-tracker",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-litigation-arbitration-tracker",
+          "url": "https://github.com/quantskills/skill-litigation-arbitration-tracker",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1303,16 +1244,14 @@
       "author": "Roland",
       "score": 90,
       "grade": null,
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-fund-holding-xray",
           "url": "https://github.com/quantskills/skill-fund-holding-xray",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-fund-holding-xray"
+      ]
     },
     {
       "cohort": "LEGACY-2026-02",
@@ -1324,10 +1263,14 @@
       "author": "Stephen_",
       "score": 89,
       "grade": null,
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-02/skill-a-share-dividend-arb",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-a-share-dividend-arb",
+          "url": "https://github.com/quantskills/skill-a-share-dividend-arb",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1339,16 +1282,14 @@
       "author": "熊出来没",
       "score": 89,
       "grade": "A",
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-03/skill-market-moving-average-width-scanning",
       "orgRepos": [
         {
           "name": "skill-market-moving-average-width-scanning",
           "url": "https://github.com/quantskills/skill-market-moving-average-width-scanning",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-market-moving-average-width-scanning"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1360,16 +1301,14 @@
       "author": "熊出来没",
       "score": 93,
       "grade": "A",
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-03/skill-sector-group-pocket-pivot",
       "orgRepos": [
         {
           "name": "skill-sector-group-pocket-pivot",
           "url": "https://github.com/quantskills/skill-sector-group-pocket-pivot",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-sector-group-pocket-pivot"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1381,10 +1320,14 @@
       "author": "Stephen_",
       "score": 86,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/skill-futures-trend-environment",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-futures-trend-environment",
+          "url": "https://github.com/quantskills/skill-futures-trend-environment",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1396,16 +1339,14 @@
       "author": "林木茂盛🌳",
       "score": 84,
       "grade": "A",
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-03/pandaai-dsh-plugins",
       "orgRepos": [
         {
           "name": "pandaai-dsh-plugins",
           "url": "https://github.com/quantskills/pandaai-dsh-plugins",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/pandaai-dsh-plugins"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1417,16 +1358,14 @@
       "author": "房铎",
       "score": 77,
       "grade": "B",
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-03/future-volatility-compression",
       "orgRepos": [
         {
           "name": "future-volatility-compression",
           "url": "https://github.com/quantskills/future-volatility-compression",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/future-volatility-compression"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1438,16 +1377,14 @@
       "author": "Duzey",
       "score": 80,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-factor-health-monitor",
           "url": "https://github.com/quantskills/skill-factor-health-monitor",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-factor-health-monitor"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1459,16 +1396,14 @@
       "author": "Duzey",
       "score": 84,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-factor-rl-weighting",
           "url": "https://github.com/quantskills/skill-factor-rl-weighting",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-factor-rl-weighting"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1480,16 +1415,14 @@
       "author": "易斋",
       "score": 85,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-dragon-head-hunter",
           "url": "https://github.com/quantskills/skill-dragon-head-hunter",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-dragon-head-hunter"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1501,16 +1434,14 @@
       "author": "易斋",
       "score": 86,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-investor-roundtable",
           "url": "https://github.com/quantskills/agent-investor-roundtable",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-investor-roundtable"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1522,16 +1453,14 @@
       "author": "易斋",
       "score": 79,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-student-index",
           "url": "https://github.com/quantskills/skill-student-index",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-student-index"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1543,10 +1472,14 @@
       "author": "logan",
       "score": 89,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/skill-lhb-seat-classifier",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lhb-seat-classifier",
+          "url": "https://github.com/quantskills/skill-lhb-seat-classifier",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1558,10 +1491,14 @@
       "author": "logan",
       "score": 87,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/skill-announcement-scoring",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-announcement-scoring",
+          "url": "https://github.com/quantskills/skill-announcement-scoring",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1573,10 +1510,14 @@
       "author": "logan",
       "score": 89,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/skill-strategy-scoring",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-strategy-scoring",
+          "url": "https://github.com/quantskills/skill-strategy-scoring",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1588,16 +1529,14 @@
       "author": "甫子君",
       "score": 84,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-cross-market-event-radar",
           "url": "https://github.com/quantskills/agent-cross-market-event-radar",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-cross-market-event-radar"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1609,16 +1548,14 @@
       "author": "Duzey",
       "score": 79,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-trading-behavior-diagnostics",
           "url": "https://github.com/quantskills/skill-trading-behavior-diagnostics",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-trading-behavior-diagnostics"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1630,10 +1567,14 @@
       "author": "Roland",
       "score": 93,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/agent-alpha-health-monitor",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "agent-alpha-health-monitor",
+          "url": "https://github.com/quantskills/agent-alpha-health-monitor",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1645,10 +1586,14 @@
       "author": "Roland",
       "score": 94,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/skill-research-dag-cache",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-research-dag-cache",
+          "url": "https://github.com/quantskills/skill-research-dag-cache",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1660,16 +1605,14 @@
       "author": "德州扑大火🔥",
       "score": 88,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-video-2-text",
           "url": "https://github.com/quantskills/skill-video-2-text",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-video-2-text"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1681,10 +1624,14 @@
       "author": "Xyy",
       "score": 94,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/skill-accounting-red-flag-detector",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/lavine888/Accounting-Red-Flag-Detector"
+      "orgRepos": [
+        {
+          "name": "skill-accounting-red-flag-detector",
+          "url": "https://github.com/quantskills/skill-accounting-red-flag-detector",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1696,16 +1643,14 @@
       "author": "了不起的阿斗",
       "score": 89,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-quant-failure-triage",
           "url": "https://github.com/quantskills/agent-quant-failure-triage",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-quant-failure-triage"
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1717,10 +1662,14 @@
       "author": "久思",
       "score": 84,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-03/skill-timeseries-stat-arb",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-timeseries-stat-arb",
+          "url": "https://github.com/quantskills/skill-timeseries-stat-arb",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-03",
@@ -1732,16 +1681,14 @@
       "author": "Zenith_dj",
       "score": 81,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-market-style-adaptive",
           "url": "https://github.com/quantskills/agent-market-style-adaptive",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-market-style-adaptive"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1753,16 +1700,14 @@
       "author": "易斋",
       "score": 82,
       "grade": "A",
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-04/q01-futures-cost-calibration",
       "orgRepos": [
         {
           "name": "futures-cost-calibration-ag-im-rb",
           "url": "https://github.com/quantskills/futures-cost-calibration-ag-im-rb",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/futures-cost-calibration-ag-im-rb"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1774,16 +1719,14 @@
       "author": "甫子君",
       "score": 76,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-q2-roll-cta",
           "url": "https://github.com/quantskills/skill-q2-roll-cta",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-q2-roll-cta"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1795,16 +1738,14 @@
       "author": "易斋",
       "score": 81,
       "grade": "A",
-      "inclusionMode": "archived_from_private_org",
-      "localPath": "skills/phase-04/q03-minute-signal-vwap-study",
       "orgRepos": [
         {
           "name": "minute-signal-vwap-study",
           "url": "https://github.com/quantskills/minute-signal-vwap-study",
-          "visibility": "PRIVATE"
+          "visibility": "PUBLIC",
+          "origin": "make_public_and_add_badge"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/minute-signal-vwap-study"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1816,16 +1757,14 @@
       "author": "甫子君",
       "score": 76,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-q4-seat-alpha",
           "url": "https://github.com/quantskills/skill-q4-seat-alpha",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-q4-seat-alpha"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1837,16 +1776,14 @@
       "author": "直方大利",
       "score": 80,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-delivery-regime-risk",
           "url": "https://github.com/quantskills/skill-delivery-regime-risk",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-delivery-regime-risk"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1858,16 +1795,14 @@
       "author": "甫子君",
       "score": 77,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-q6-risk-budget",
           "url": "https://github.com/quantskills/skill-q6-risk-budget",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-q6-risk-budget"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1879,16 +1814,14 @@
       "author": "了不起的阿斗",
       "score": 90,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-futures-capacity-boundary",
           "url": "https://github.com/quantskills/skill-futures-capacity-boundary",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-futures-capacity-boundary"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1900,16 +1833,14 @@
       "author": "Zenith_dj",
       "score": 89,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-factor-drift-closure",
           "url": "https://github.com/quantskills/skill-factor-drift-closure",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-factor-drift-closure"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1921,16 +1852,14 @@
       "author": "德州扑大火🔥",
       "score": 77,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-constraint-stress-test",
           "url": "https://github.com/quantskills/skill-constraint-stress-test",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-constraint-stress-test"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1942,16 +1871,14 @@
       "author": "德州扑大火🔥",
       "score": 73,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-jev-history-replay",
           "url": "https://github.com/quantskills/skill-jev-history-replay",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-jev-history-replay"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1963,10 +1890,14 @@
       "author": "熊出来没",
       "score": 84,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q11-pta-iv-position-sizing",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q11-pta-iv-position-sizing",
+          "url": "https://github.com/quantskills/skill-lsy-q11-pta-iv-position-sizing",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1978,16 +1909,14 @@
       "author": "Duzey",
       "score": 75,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-cross-market-executable-signal",
           "url": "https://github.com/quantskills/skill-cross-market-executable-signal",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-cross-market-executable-signal"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -1999,10 +1928,14 @@
       "author": "Stephen_",
       "score": 82,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q13-industry-chain-spread-arb",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q13-industry-chain-spread-arb",
+          "url": "https://github.com/quantskills/skill-lsy-q13-industry-chain-spread-arb",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2014,10 +1947,14 @@
       "author": "Xyy",
       "score": 85,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q14-oi-trend-ablation",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/lavine888/oi-trend-ablation"
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q14-oi-trend-ablation",
+          "url": "https://github.com/quantskills/skill-lsy-q14-oi-trend-ablation",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2029,10 +1966,14 @@
       "author": "房铎",
       "score": 80,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q15-ranking-flip-framework",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q15-ranking-flip-framework",
+          "url": "https://github.com/quantskills/skill-lsy-q15-ranking-flip-framework",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2044,10 +1985,14 @@
       "author": "裴景峰",
       "score": 86,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q16-futures-execution-regimes",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/zccajpe/futures-execution-regimes"
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q16-futures-execution-regimes",
+          "url": "https://github.com/quantskills/skill-lsy-q16-futures-execution-regimes",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2059,16 +2004,14 @@
       "author": "Frocir",
       "score": 77,
       "grade": "B",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-cfe-ctd-irr",
           "url": "https://github.com/quantskills/agent-cfe-ctd-irr",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-cfe-ctd-irr"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2080,10 +2023,14 @@
       "author": "林木茂盛🌳",
       "score": 88,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q23-futures-session-split",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/lxj808624/skill-futures-session-split"
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q23-futures-session-split",
+          "url": "https://github.com/quantskills/skill-lsy-q23-futures-session-split",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2095,10 +2042,14 @@
       "author": "林木茂盛🌳",
       "score": 86,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q26-weather-agri-chain",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/lxj808624/skill-weather-agri-chain"
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q26-weather-agri-chain",
+          "url": "https://github.com/quantskills/skill-lsy-q26-weather-agri-chain",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2110,10 +2061,14 @@
       "author": "熊出来没",
       "score": 80,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q27-causal-trend-denoising-cta",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q27-causal-trend-denoising-cta",
+          "url": "https://github.com/quantskills/skill-lsy-q27-causal-trend-denoising-cta",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2125,10 +2080,14 @@
       "author": "李其鸿",
       "score": 81,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q29-kelly-position-sizing",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q29-kelly-position-sizing",
+          "url": "https://github.com/quantskills/skill-lsy-q29-kelly-position-sizing",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2140,10 +2099,14 @@
       "author": "房铎",
       "score": 71,
       "grade": "B",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/q30-commodity-sector-rotation",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-q30-commodity-sector-rotation",
+          "url": "https://github.com/quantskills/skill-lsy-q30-commodity-sector-rotation",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2155,16 +2118,14 @@
       "author": "德州扑大火🔥",
       "score": 80,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-opinion-to-ruler",
           "url": "https://github.com/quantskills/skill-opinion-to-ruler",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-opinion-to-ruler"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2176,16 +2137,14 @@
       "author": "Duzey",
       "score": 87,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-cta-parameter-generalization",
           "url": "https://github.com/quantskills/skill-cta-parameter-generalization",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-cta-parameter-generalization"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2197,10 +2156,14 @@
       "author": "logan",
       "score": 75,
       "grade": "B",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/e05-skill-strategy-gate",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-e05-strategy-gate",
+          "url": "https://github.com/quantskills/skill-lsy-e05-strategy-gate",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2212,16 +2175,14 @@
       "author": "Zenith_dj",
       "score": 81,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-strategy-lifecycle",
           "url": "https://github.com/quantskills/skill-strategy-lifecycle",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-strategy-lifecycle"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2233,10 +2194,14 @@
       "author": "林木茂盛🌳",
       "score": 80,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/e12-skill-strategy-diversity",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/lxj808624/skill-strategy-diversity"
+      "orgRepos": [
+        {
+          "name": "skill-lsy-e12-strategy-diversity",
+          "url": "https://github.com/quantskills/skill-lsy-e12-strategy-diversity",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2248,16 +2213,14 @@
       "author": "了不起的阿斗",
       "score": 88,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "agent-strategy-red-team",
           "url": "https://github.com/quantskills/agent-strategy-red-team",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/agent-strategy-red-team"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2269,10 +2232,14 @@
       "author": "logan",
       "score": 75,
       "grade": "B",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/e14-skill-failure-memory",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-e14-failure-memory",
+          "url": "https://github.com/quantskills/skill-lsy-e14-failure-memory",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2284,10 +2251,14 @@
       "author": "logan",
       "score": 74,
       "grade": "B",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/e17-ai-research-compute-scaling",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-e17-ai-research-compute-scaling",
+          "url": "https://github.com/quantskills/skill-lsy-e17-ai-research-compute-scaling",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2299,16 +2270,14 @@
       "author": "Duzey",
       "score": 82,
       "grade": "A",
-      "inclusionMode": "linked_org_public",
-      "localPath": null,
       "orgRepos": [
         {
           "name": "skill-prompt-workflow-regression",
           "url": "https://github.com/quantskills/skill-prompt-workflow-regression",
-          "visibility": "PUBLIC"
+          "visibility": "PUBLIC",
+          "origin": "update_existing_public"
         }
-      ],
-      "upstreamUrl": "https://github.com/quantskills/skill-prompt-workflow-regression"
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2317,13 +2286,17 @@
       "taskNumber": "TS202610208D7213",
       "board": "LSY04-E20",
       "title": "从决策日志定位AI交易流程的盈亏来源",
-      "author": null,
+      "author": "沐泽",
       "score": 87,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/e20-evo-pnl-attribution-skill",
-      "orgRepos": [],
-      "upstreamUrl": null
+      "orgRepos": [
+        {
+          "name": "skill-lsy-e20-evo-pnl-attribution",
+          "url": "https://github.com/quantskills/skill-lsy-e20-evo-pnl-attribution",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2335,10 +2308,14 @@
       "author": "裴景峰",
       "score": 86,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/qs-rates-curve-on-demand",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/zccajpe/rates-curve-on-demand"
+      "orgRepos": [
+        {
+          "name": "skill-lsy-qs-rates-curve-on-demand",
+          "url": "https://github.com/quantskills/skill-lsy-qs-rates-curve-on-demand",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     },
     {
       "cohort": "LSY-04",
@@ -2350,10 +2327,14 @@
       "author": "裴景峰",
       "score": 85,
       "grade": "A",
-      "inclusionMode": "archived_in_repo",
-      "localPath": "skills/phase-04/qs-index-futures-basis-research",
-      "orgRepos": [],
-      "upstreamUrl": "https://github.com/zccajpe/index-futures-basis-research"
+      "orgRepos": [
+        {
+          "name": "skill-lsy-qs-index-futures-basis-research",
+          "url": "https://github.com/quantskills/skill-lsy-qs-index-futures-basis-research",
+          "visibility": "PUBLIC",
+          "origin": "create_new_public"
+        }
+      ]
     }
   ],
   "excluded": [
@@ -2363,7 +2344,7 @@
       "taskNumber": "TS-LSY03-005",
       "board": "QUBE",
       "title": "分时图横盘突破",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-03",
@@ -2371,7 +2352,7 @@
       "taskNumber": "TS-LSY03-026",
       "board": "EVO",
       "title": "A股港股AH折价溢价策略",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-03",
@@ -2379,7 +2360,7 @@
       "taskNumber": "TS-LSY03-034",
       "board": "QUBE",
       "title": "多周期K线形态识别与相似历史走势匹配工具",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2387,7 +2368,7 @@
       "taskNumber": "TS202610191DA3B4",
       "board": "LSY04-E1",
       "title": "同等预算下哪种AI研究分工更有效",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2395,7 +2376,7 @@
       "taskNumber": "TS202610192710A5",
       "board": "LSY04-E4",
       "title": "事件冲击从可见时间到商品交易结果的证据链",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2403,7 +2384,7 @@
       "taskNumber": "TS202610193BA4D4",
       "board": "LSY04-E10",
       "title": "组合保证金与尾部风险控制能否避免资金链断裂",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2411,7 +2392,7 @@
       "taskNumber": "TS202610195C28DE",
       "board": "LSY04-E2",
       "title": "AI策略搜索的迭代预算与样本外退化",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2419,7 +2400,7 @@
       "taskNumber": "TS202610196A60A4",
       "board": "LSY04-E9",
       "title": "已有AI策略的成本与执行延迟失效边界",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2427,7 +2408,7 @@
       "taskNumber": "TS20261019AAFEA6",
       "board": "LSY04-E8",
       "title": "策略经济解释能否经得起反例与机制检验",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2435,7 +2416,7 @@
       "taskNumber": "TS20261019FBD3F0",
       "board": "LSY04-E7",
       "title": "策略间动态资金分配何时优于静态配置",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     },
     {
       "cohort": "LSY-04",
@@ -2443,7 +2424,7 @@
       "taskNumber": "TS202610206A88FE",
       "board": "LSY04-E11",
       "title": "植入已知信号，测试AI研究发现率与误报率",
-      "reason": "非 Skill 纯 EVO/QUBE 策略、重型实验数据包或无效链接（按本仓 Skill/Agent 收录口径排除）"
+      "reason": "纯 EVO/QUBE 策略、重型实验数据包或无效链接（未单独建 Skill 仓，已在三平台实测展厅网页展示）"
     }
   ]
 }

@@ -1,9 +1,0 @@
-{
-  "factors": {
-    "financial_exposure": {"score": 2, "reason": "Synthetic low financial anchor.", "source_ids": ["source-a"]},
-    "regulatory_impact": {"score": 8, "reason": "Synthetic high regulatory anchor.", "source_ids": ["source-a"]},
-    "operational_dependency": {"score": 6, "reason": "Synthetic material operations anchor.", "source_ids": ["source-a"]},
-    "reputation_impact": {"score": 4, "reason": "Synthetic moderate reputation anchor.", "source_ids": ["source-a"]},
-    "investor_attention": {"score": 6, "reason": "Synthetic material investor-attention anchor.", "source_ids": ["source-a"]}
-  }
-}

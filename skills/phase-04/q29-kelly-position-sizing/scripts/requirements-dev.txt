@@ -1,4 +1,0 @@
-# 仅性质测试需要：用 SLSQP 独立求解内层，与解析 p* 交叉验证。
-# 不装也能跑，test_properties.py 会把这两项标 SKIP 并继续。
--r requirements.txt
-scipy>=1.10

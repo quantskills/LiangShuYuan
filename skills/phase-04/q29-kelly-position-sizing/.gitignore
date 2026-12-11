@@ -1,8 +1,0 @@
-# 运行产物：由 scripts/run.py 重新生成，不入包
-outputs/
-# Python 缓存
-__pycache__/
-*.pyc
-.pytest_cache/
-# 测试夹具（运行时生成，不入包）
-scripts/tests/fixtures/_data/

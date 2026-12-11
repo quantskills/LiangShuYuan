@@ -1,6 +1,0 @@
----
-description: Use strategy-scoring for trading strategy health checks (0-100 score + A/B/C/D rating).
-alwaysApply: false
----
-
-Read SKILL.md and references/api_guide.md, call score_strategy() or run build.py, or read the production parquet.

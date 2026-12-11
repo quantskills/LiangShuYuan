@@ -133,7 +133,7 @@
 
     const total = state.strategies.length;
     const platLabel = state.platform === "ALL" ? "全部平台" : state.platform;
-    $("resultMeta").innerHTML = `当前显示 <strong class="mono">${state.filtered.length}</strong> / <span class="mono">${total}</span> 项可跑通策略（${escapeHtml(platLabel)} · 不含源码）`;
+    $("resultMeta").innerHTML = `当前显示 <strong class="mono">${state.filtered.length}</strong> / <span class="mono">${total}</span> 项可跑通策略（${escapeHtml(platLabel)}）`;
 
     if (state.filtered.length === 0) {
       grid.innerHTML = "";
